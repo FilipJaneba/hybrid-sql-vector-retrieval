@@ -1,5 +1,37 @@
 # Semantically Enhanced SQL Queries for Enterprise Data Retrieval: replication package
 
+## Stručně česky
+
+Replikační balíček diplomové práce **Sémanticky rozšířené SQL dotazy pro vyhledávání v podnikových datech**
+(Bc. Filip Janeba, VŠE v Praze, Fakulta informatiky a statistiky, 2026). Práce porovnává čtyři přístupy ke kombinaci
+SQL dotazů s vektorovým vyhledáváním v PostgreSQL s rozšířením pgvector (základní přístup s fulltextem, předběžnou
+filtraci, dodatečnou filtraci a hybridní přístup RRF) na datové sadě WANDS pomocí metrik Precision@K a Recall@K.
+Kód a podrobná dokumentace níže jsou v angličtině.
+
+| Část práce | Kde v repozitáři |
+|---|---|
+| kap. 2 Metodika: testovací dotazy, očekávání E1–E5 | `queries/test_queries.csv`, `queries/expectations.md` |
+| kap. 3 Návrh a implementace: čtyři přístupy jako SQL | `src/retrieval/approaches.py`, `sql/01_schema.sql` |
+| kap. 4 Výsledky: tabulky, testy, obrázky 4.1 a 4.2 | `results/test-20261108T144042Z/` (`tables_cs.md`, `summary.csv`, `significance.csv`), `src/evaluation/figures.py` |
+| příloha C: hodnocení relevance a výsledky běhů | `results/test-20261108T144042Z/` |
+| příloha D: postup reprodukce a zmrazení | oddíl *Reproduce* níže, `FREEZE.md` |
+
+Statistické testy a tabulky kapitoly 4 lze přepočítat bez databáze (instalace závislostí včetně PyTorch trvá
+několik minut):
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python -m src.evaluation.significance results/test-20261108T144042Z
+.venv/bin/python -m src.evaluation.tables_cs results/test-20261108T144042Z
+git diff --stat
+```
+
+Přepočet dá stejné hodnoty jako v práci: `git diff` ukáže jen dva změněné řádky, a to hash commitu
+v `significance.json` a v hlavičce `tables_cs.md`.
+Celý postup včetně databáze popisuje oddíl *Reproduce*.
+
+## About
+
 Code, frozen test queries and results of the diploma thesis *Semantically Enhanced SQL Queries for Enterprise
 Data Retrieval* (Filip Janeba, Prague University of Economics and Business, Faculty of Informatics and Statistics,
 2026; thesis text in Czech). The thesis compares four ways of combining SQL keyword search with vector similarity
