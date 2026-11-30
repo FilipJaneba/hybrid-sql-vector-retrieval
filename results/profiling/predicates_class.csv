@@ -1,0 +1,274 @@
+query_id,query_text,query_class,exact,in_class,no_class,kept_share
+0,salon chair,Massage Chairs,39,24,0,0.6154
+1,smart coffee table,Coffee & Cocktail Tables,8,8,0,1.0
+2,dinosaur,Kids Wall Décor,151,34,2,0.2252
+3,turquoise pillows,Accent Pillows,55,52,1,0.9455
+4,chair and a half recliner,Recliners,23,22,0,0.9565
+5,sofa with ottoman,Sectionals,179,151,17,0.8436
+6,acrylic clear chair,Dining Chairs,43,25,3,0.5814
+7,driftwood mirror,Wall & Accent Mirrors,23,20,3,0.8696
+8,home sweet home sign,Wall Décor,25,21,1,0.84
+9,coffee table fire pit,Outdoor Fireplaces,74,66,8,0.8919
+10,king poster bed,Beds,21,18,3,0.8571
+11,ombre rug,Area Rugs,65,64,1,0.9846
+12,large spoon and fork wall decor,Wall Décor,27,18,4,0.6667
+13,outdoor privacy wall,Fencing & Accessories,46,43,1,0.9348
+14,beds that have leds,Beds,20,18,0,0.9
+17,closet storage with zipper,Storage Drawers,21,0,3,0.0
+18,chrome bathroom 4 light vanity light,Vanity Lighting,34,27,4,0.7941
+20,foutains with brick look,Wallpaper,12,0,1,0.0
+22,light and navy blue decorative pillow,Accent Pillows,22,22,0,1.0
+24,wood coffee table set by storage,Living Room Table Sets,84,42,14,0.5
+25,sunflower,Wall Art,227,34,8,0.1498
+26,leather chairs,Accent Chairs,876,307,97,0.3505
+27,outdoor welcome rug,Door Mats,100,0,3,0.0
+28,rooster decor,Decorative Objects,175,83,18,0.4743
+29,bathroom vanity knobs,Cabinet and Drawer Knobs,138,138,0,1.0
+30,3 1/2 inch drawer pull,Cabinet and Drawer Pulls,88,85,2,0.9659
+33,non slip shower floor tile,Floor & Wall Tile,125,120,5,0.96
+34,bar stool with backrest,Bar Stools,374,356,17,0.9519
+35,enclosed shoe rack,Shoe Storage,51,48,3,0.9412
+36,laundry basket with wheels,Hampers & Baskets,37,33,2,0.8919
+37,bar stool 24 inches height,Bar Stools,110,104,4,0.9455
+39,door jewelry organizer,Jewelry Armoires,31,23,6,0.7419
+40,elegant executive chair,Office Chairs,40,37,3,0.925
+41,closet pull out valet rod,Closet Organizer Accessories,19,7,5,0.3684
+43,solid teak end table,End Tables,22,18,3,0.8182
+44,chrome shower head and valve,Shower Faucets & Systems,33,29,1,0.8788
+45,70s inspired furniture,Wall Art,20,0,8,0.0
+46,beach blue headboard,Headboards,5,5,0,1.0
+50,tufted chair with gold legs,Accent Chairs,28,20,1,0.7143
+54,wayfair sleep zippered,Mattress Covers and Protectors,5,1,0,0.2
+58,medium size chandelier,Chandeliers,63,61,2,0.9683
+59,broadway lever,Door Levers,43,35,1,0.814
+62,7qt slow cooker,Crock Pots & Slow Cookers,9,0,1,0.0
+63,monthly calendar,Memo Boards,72,34,3,0.4722
+65,gnome fairy garden,Garden Accents,38,5,2,0.1316
+68,nautical platters,Serving Dishes & Platters,89,84,4,0.9438
+69,wall sconce with usb port,Wall Sconces,13,9,0,0.6923
+71,infant girl crib bedding,Crib Bedding Sets,47,38,7,0.8085
+72,fold in half table,Folding Tables,85,73,6,0.8588
+80,7 draw white dresser,Dressers & Chests,39,29,3,0.7436
+81,orren ellis l shape desk,Desks,75,35,37,0.4667
+82,bathroom vanity with counter space,Vanities,53,44,4,0.8302
+86,aloe vera plant pot,Faux Plants and Trees,15,9,1,0.6
+91,industrial pipe dining  table,Dining Tables,8,8,0,1.0
+93,outdoor sectional dining,Patio Sofas,58,46,6,0.7931
+95,entertainment stand end table,TV Stands & Entertainment Centers,49,43,5,0.8776
+96,bar room wall decor,Wall Décor,75,69,6,0.92
+100,tufted upholstered bed diamond,Beds,211,195,15,0.9242
+102,flamingo,Garden Statues,57,0,16,0.0
+103,kitchen anti fatigue mats,Kitchen Mats,230,222,8,0.9652
+104,flour and sugar containers,Canisters & Jars,12,8,2,0.6667
+105,outdoor movie screen,Projector Screens,62,58,2,0.9355
+106,bed risers,Bed Accessories,36,28,1,0.7778
+107,front porch furniture sets,Outdoor Conversation Sets,43,41,1,0.9535
+108,ayesha curry kitchen,Cookware Sets,81,3,10,0.037
+109,hillsby oriental rug,Area Rugs,39,39,0,1.0
+111,delta trinsic,Bathroom Sink Faucets,69,9,0,0.1304
+112,pineapple,Decorative Objects,266,47,16,0.1767
+113,led light strip,Under Cabinet Lighting,75,68,3,0.9067
+115,peacock,Wall Art,202,19,10,0.0941
+117,tall storage cabinet,Office Storage Cabinets,128,65,16,0.5078
+118,body pillow case,Sheets And Sheet Sets,94,83,2,0.883
+119,welcome sign,Outdoor Wall Decor,158,23,7,0.1456
+120,zodiac pillow,Accent Pillows,33,33,0,1.0
+121,upholstered bed,Beds,726,635,83,0.8747
+122,king size bed,Beds,375,322,34,0.8587
+123,entrance table,Sofa & Console Tables,187,172,14,0.9198
+124,unique coffee tables,Coffee & Cocktail Tables,324,287,23,0.8858
+126,leather dining chairs,Dining Chairs,241,228,13,0.9461
+127,wine bar,Bars & Bar Sets,159,136,20,0.8553
+128,block coffee table,Coffee & Cocktail Tables,113,95,16,0.8407
+129,wainscoting ideas,Molding & Millwork,28,27,0,0.9643
+130,entertainment console,TV Stands & Entertainment Centers,187,181,5,0.9679
+131,kids chair,Kids Chairs,173,149,8,0.8613
+132,farmhouse cabinet,Accent Chests / Cabinets,42,32,2,0.7619
+133,outdoor light fixtures,Outdoor Wall Lights,170,115,8,0.6765
+135,low profile loveseat recliner,Sofas,10,10,0,1.0
+137,orren ellis l shaped desk,Desks,80,47,30,0.5875
+138,glass doors for bath,Shower & Tub Doors,142,137,5,0.9648
+142,kitchen wooden stand,Specialty Serving,5,1,1,0.2
+144,rug plum,Area Rugs,116,112,4,0.9655
+145,liberty hardware francisco,Cabinet and Drawer Pulls,32,23,6,0.7188
+147,drum picture,Wall Art,12,9,2,0.75
+148,industrial,Wall & Accent Mirrors,194,17,9,0.0876
+149,mid century modern,Dressers & Chests,155,5,12,0.0323
+150,dumbbells,Free Weights,21,0,3,0.0
+151,leather chair,Accent Chairs,630,377,48,0.5984
+152,wishbone chair,Dining Chairs,46,28,6,0.6087
+153,bohemian,Area Rugs,145,49,3,0.3379
+155,floating bed,Beds,8,8,0,1.0
+156,papasan chair frame only,Accent Chairs,19,18,0,0.9474
+157,velvet chaise,Indoor Chaise Lounges,51,38,1,0.7451
+158,led nightstand,Nightstands,44,44,0,1.0
+159,meditation,Decorative Objects,93,29,3,0.3118
+160,marble,End Tables,226,6,19,0.0265
+161,accent chair recliner,Recliners,38,33,3,0.8684
+162,turquoise chair,Accent Chairs,23,14,2,0.6087
+163,dual monitor stand,Computer Mounts,47,36,2,0.766
+164,modern outdoor furniture,Outdoor Conversation Sets,128,114,3,0.8906
+165,kitchen storage shelves,Shelving & Racks,69,63,3,0.913
+166,feather wall art,Wall Art,26,17,3,0.6538
+167,camper,Sheets And Sheet Sets,87,2,3,0.023
+169,coffee bar buffet,Sideboards & Buffets,27,26,0,0.963
+170,zen,Wall Art,99,15,6,0.1515
+172,picasso,Wall Art,42,33,0,0.7857
+175,basket planter,Planters,70,56,3,0.8
+176,mexican art,Wall Art,23,17,0,0.7391
+177,rustic storage cabinet,Office Storage Cabinets,16,11,0,0.6875
+178,almost heaven sauna,Saunas,24,14,6,0.5833
+180,outdoor lounge cushions,Furniture Cushions,72,70,2,0.9722
+181,e12/candelabra,Light Bulbs,104,102,2,0.9808
+182,penny round tile,Floor & Wall Tile,58,57,1,0.9828
+183,farmhouse bread box,Food Storage & Dispensers,6,5,0,0.8333
+184,sugar canister,Canisters & Jars,59,54,4,0.9153
+185,lunch bag,Picnic Baskets & Coolers,34,25,2,0.7353
+188,"bedroom wall decor floral, multicolored with some teal (prints)",Wall Décor,8,0,0,0.0
+189,big basket for dirty cloths,Hampers & Baskets,31,24,6,0.7742
+190,benjiamino faux leather power lift chair,Recliners,5,1,0,0.2
+197,desk for kids tjat ate 10 year old,,23,0,2,0.0
+198,cake plates with tops,Specialty Serving,10,10,0,1.0
+202,full mattress padded liner,Mattress Toppers and Pads,45,42,2,0.9333
+203,ge top loading washer 4.5,Washing Machines,5,1,0,0.2
+204,fleur de lis living candle wall sconce bronze,Candle Holders,7,6,0,0.8571
+205,ines shag rug w003096809,Area Rugs,12,12,0,1.0
+210,love seat wide faux leather tuxedo arm sofa,Sofas,9,9,0,1.0
+215,king adjustable bed including mattress,Adjustable Beds,30,12,11,0.4
+216,music plug wall plate,Wall Plates,8,8,0,1.0
+220,sheets for twinxl,Sheets And Sheet Sets,52,52,0,1.0
+221,small space dining table and chairs sets,Dining Table Sets,73,66,5,0.9041
+222,small loving roomtables,,31,0,0,0.0
+224,twin over full bunk beds cool desins,,22,0,10,0.0
+226,power lift chair,Recliners,197,180,16,0.9137
+227,owl,Garden Statues,176,35,10,0.1989
+228,bee,Glassware & Barware,178,10,6,0.0562
+229,waterfall faucet,Bathroom Sink Faucets,133,123,5,0.9248
+230,gold,Decorative Objects,228,8,6,0.0351
+231,anti fatigue mat,Kitchen Mats,307,292,13,0.9511
+232,storage dresser,Dressers & Chests,423,365,28,0.8629
+233,kelly clarkson light fixtures,Flush Mount Lighting,81,16,4,0.1975
+234,artificial orchid arrangement,Faux Florals,107,103,3,0.9626
+235,bathroom wastebasket,Trash Cans & Recycling,133,69,3,0.5188
+236,3 piece rug set with runners,Area Rugs,29,27,1,0.931
+238,outdoor seat/back cushion,Furniture Cushions,54,49,4,0.9074
+239,bathroom single faucet,Bathroom Sink Faucets,146,141,5,0.9658
+240,eiffel tower wall art,Wall Art,33,30,0,0.9091
+241,decorative wall clocks,Wall Clocks,148,145,3,0.9797
+242,accent leather chair,Accent Chairs,175,144,11,0.8229
+243,indoor multi tiered plant stand,Plant & Telephone Tables,135,106,1,0.7852
+244,pull out sleeper loveseat,Sofas,9,5,1,0.5556
+245,anchor decor,Wall Décor,57,39,2,0.6842
+246,clear shower curtain,Shower Curtains,12,11,1,0.9167
+247,beaded curtains,Curtains & Drapes,40,25,15,0.625
+248,surge protector,Lighting Accessories,39,23,2,0.5897
+249,bistro table and chairs,Patio Dining Sets,124,114,2,0.9194
+250,multi color rug,Area Rugs,96,94,2,0.9792
+251,coffee container,Canisters & Jars,90,78,2,0.8667
+252,accent chairs living room,Accent Chairs,100,95,5,0.95
+253,antique brass faucet,Bathroom Sink Faucets,5,5,0,1.0
+254,comfortable accent chair,Accent Chairs,131,128,3,0.9771
+255,desk and chair set,Office Chairs,107,1,13,0.0093
+256,high weight capacity bunk beds,Kids Beds,68,47,21,0.6912
+257,living room coffee table sets,Living Room Table Sets,132,107,23,0.8106
+258,breakfast bar table,Dining Table Sets,58,41,1,0.7069
+260,retractable side awning,Awnings,26,26,0,1.0
+261,semi flush foyer light,Flush Mount Lighting,125,118,7,0.944
+262,bathroom freestanding cabinet,Bathroom Storage,87,81,6,0.931
+263,small curtain rods,Curtain Hardware & Accessories,75,73,2,0.9733
+264,cortez pillow,Accent Pillows,15,13,2,0.8667
+270,edge chair mat,Chairmats,42,42,0,1.0
+275,hinged square ottoman,Ottomans,13,13,0,1.0
+277,barstool patio sets,Patio Bar Stools,44,43,1,0.9773
+278,parakeet toy,Bird Play Stand & Playcenters,7,5,1,0.7143
+285,"48"" sliding single track , barn door for laundry",Barn Door Hardware,7,7,0,1.0
+287,cover set for outdoor furniture,Furniture Covers,45,45,0,1.0
+289,coma inducer comforter king set,Bedding Sets,27,27,0,1.0
+291,front door cabinet with doors,Accent Chests / Cabinets,15,15,0,1.0
+292,decorative white pillow,Accent Pillows,12,12,0,1.0
+293,wood floor protector mat,Chairmats,13,13,0,1.0
+295,end table between recliners,End Tables,6,6,0,1.0
+297,seat cushions desk,Chair Accessories,8,7,0,0.875
+298,small woven pouf,Ottomans,9,9,0,1.0
+302,mattress foam topper queen,Mattress Toppers and Pads,59,51,8,0.8644
+303,hawaii vintage art,Wall Art,8,7,1,0.875
+305,ligth bulb,Light Bulbs,193,175,8,0.9067
+307,real touch roses floral arrangements in glass vase,Faux Florals,6,6,0,1.0
+312,coat rack for bedroom,Coat Racks and Hooks,10,10,0,1.0
+314,body pillow and case,Sheets And Sheet Sets,11,0,0,0.0
+325,outdoor waterproof chest,Deck Boxes,46,43,2,0.9348
+327,kohler purist brushed bronze,Bathroom Sink Faucets,8,2,0,0.25
+331,upholstered girls bed,Beds,52,43,9,0.8269
+333,stainless steel colander set,"Strainers, Colanders, & Salad Spinners",21,21,0,1.0
+334,itchington butterfly,Dining Tables,6,2,0,0.3333
+335,canadian,Wreaths,42,1,0,0.0238
+339,ruckus chair,Accent Chairs,6,0,0,0.0
+341,canvas map art,Wall Art,22,19,0,0.8636
+346,nesting tray set,Decorative Trays,19,14,3,0.7368
+349,mud room sign,Wall Décor,5,1,0,0.2
+352,amarillo,Wall Art,29,4,0,0.1379
+355,argenteuil,Wall Art,30,29,1,0.9667
+357,tall free standing pet gate,Pet Gates,34,33,1,0.9706
+359,french molding,Molding & Millwork,8,7,1,0.875
+361,kisner,Wall Art,25,0,0,0.0
+365,gas detector,Smoke & CO Detectors,9,8,1,0.8889
+367,wooden chair outdoor,Patio Lounge Chairs,42,25,1,0.5952
+368,pasta tools,Cooking Utensils,81,28,1,0.3457
+371,milk cow chair,Accent Chairs,8,6,1,0.75
+380,gravity feeder,"Dog and Cat Bowls, Feeders & Accessories",6,6,0,1.0
+384,dining table vinyl cloth,Dining Linens,20,20,0,1.0
+389,brush nickel faucet bathroom,Bathroom Sink Faucets,157,150,6,0.9554
+391,"writing desk 48""",Desks,8,4,2,0.5
+398,super bright lights,Pendant Lights,19,0,1,0.0
+401,glass lsmp shades,Lighting Shades,18,17,0,0.9444
+402,modern farmhouse lighting semi flush mount,Flush Mount Lighting,7,7,0,1.0
+403,wood rack wide,Log Storage,31,31,0,1.0
+406,refrigerator with ice an water in door,Refrigerators,22,21,1,0.9545
+407,huge bookcase,Bookcases,11,10,0,0.9091
+408,girl reading statue,Garden Statues,31,28,0,0.9032
+409,teal chair,Accent Chairs,40,31,1,0.775
+410,pool floats,Lawn Games,58,25,4,0.431
+411,outdoor clock,Weather Instruments,85,40,5,0.4706
+414,shower hooks,Shower Curtain Hooks and Accessories,165,152,3,0.9212
+415,toilet paper stand,Toilet Paper Holders,75,70,2,0.9333
+417,twin bed frame,Bed Frames,188,84,33,0.4468
+418,writing desk,Desks,608,450,94,0.7401
+419,living room ideas,Living Room Sets,16,3,5,0.1875
+420,tile backsplash,Floor & Wall Tile,766,685,39,0.8943
+421,dining room tables,Dining Tables,649,560,34,0.8629
+422,ergonomic chair,Office Chairs,428,323,63,0.7547
+423,wall shelves,Wall Mounted Shelves,285,219,13,0.7684
+425,side table with storage,End Tables,56,52,1,0.9286
+426,outdoor storage,Deck Boxes,223,102,11,0.4574
+428,kitchen storage cabinet,Pantry Cabinets,66,47,0,0.7121
+429,gray dresser,Dressers & Chests,94,82,2,0.8723
+430,30 inch bathroom vanity,Vanities,98,82,3,0.8367
+431,shoe bench entryway,Shoe Storage,75,53,5,0.7067
+432,butcher block island,Kitchen Islands,42,39,2,0.9286
+433,trundle daybed,Daybeds & Guest Beds,113,102,7,0.9027
+434,bathroom lighting,Vanity Lighting,226,194,14,0.8584
+436,full bed with trundle,Kids Beds,46,13,11,0.2826
+437,kitchen islands with seating,Kitchen Islands,47,41,6,0.8723
+438,indoor water fountain,Fountains,101,99,1,0.9802
+439,parsons chairs,Dining Chairs,216,195,16,0.9028
+440,wood bar stools,Bar Stools,255,233,11,0.9137
+441,desk for kids,Kids Desks,78,50,11,0.641
+442,above toilet cabinet,Bathroom Storage,70,63,7,0.9
+443,patio design,Outdoor Conversation Sets,352,36,22,0.1023
+444,outdoor lounge chair,Patio Chaise Lounges,114,79,6,0.693
+445,chaise lounge couch,Sectionals,170,0,13,0.0
+446,card table,Folding Tables,57,4,2,0.0702
+448,bed side table,End Tables,81,10,1,0.1235
+449,living room designs,Living Room Sets,164,28,31,0.1707
+453,midcentury tv unit,TV Stands & Entertainment Centers,25,25,0,1.0
+456,wall design shelf,Wall Mounted Shelves,76,72,2,0.9474
+459,tye dye duvet cover,Bedding Sets,19,19,0,1.0
+460,small wardrobe grey,Armoires & Wardrobes,7,5,1,0.7143
+463,bistro sets patio,Patio Dining Sets,139,130,2,0.9353
+464,cake cutlery,Flatware Serving Pieces,85,0,2,0.0
+469,garage sports storage rack,Bike And Sport Racks,64,54,2,0.8438
+470,elephant framed,Wall Art,45,12,4,0.2667
+472,window wall accent,Wall Décor,47,42,2,0.8936
+473,chair pillow cushion,Furniture Cushions,126,112,6,0.8889
+476,hardwood beds,Beds,639,391,125,0.6119
+482,48 inch kitchen hood,Range Hoods,12,10,0,0.8333

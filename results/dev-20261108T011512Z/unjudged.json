@@ -1,0 +1,18 @@
+{
+  "decision": "D-028 v2",
+  "k_sheet": 10,
+  "budget": 1000,
+  "seed": 20261102,
+  "mean_unjudged10_by_approach": {
+    "keyword": 0.0,
+    "postfilter": 0.0,
+    "prefilter": 0.0,
+    "rrf": 0.0
+  },
+  "mode": "all",
+  "holes_total": 0,
+  "holes_on_sheet": 0,
+  "sample_query_ids": null,
+  "sheet_rows": 0,
+  "git_commit": "1ea848adb4db1c27b33021104acb6805cb4cc7b0-dirty"
+}

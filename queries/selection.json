@@ -1,0 +1,6602 @@
+{
+  "created_utc": "2026-11-02T20:08:55+00:00",
+  "git_commit": "96078190b5754bef996335f9553547c6805fc4a2-dirty",
+  "status": "proposal: review of classes_final (structured) and named_entity (all), then frozen (git tag)",
+  "rules": {
+    "min_exact": 5,
+    "mild_predicate": "p.average_rating >= 4.5",
+    "selective_predicate": "p.review_count >= 100",
+    "stemmer": "PostgreSQL to_tsvector('english')",
+    "synonyms": {
+      "grey": "gray",
+      "wooden": "wood",
+      "outdoor": "patio",
+      "couch": "sofa"
+    },
+    "filler": [
+      "room"
+    ],
+    "attribute_words": "hand lists in src/data/profile_predicates.py + catalogue words",
+    "catalogue_attribute_keys": "color|colour|finish|pattern|shape|style|material|size|woodtone, without keys matching details$ (+ names of yes/no attributes)",
+    "min_attribute_uses": 20,
+    "type_rule": "structured iff some class name contains every non-attribute lexeme of the query",
+    "mixed_rule": "semantic and >= 5 Exact under both predicates; runs in addition",
+    "decisions": [
+      "D-016",
+      "D-018",
+      "D-021",
+      "D-022",
+      "D-024",
+      "D-027"
+    ]
+  },
+  "funnel": {
+    "wands_queries": 480,
+    "without_dev_queries": 477,
+    "with_at_least_5_exact": 273,
+    "structured": 47,
+    "semantic": 226,
+    "semantic_also_mixed": 131
+  },
+  "class_names": 601,
+  "attribute_words": {
+    "hand": [
+      "acryl",
+      "aluminum",
+      "bamboo",
+      "beig",
+      "black",
+      "blue",
+      "bohemian",
+      "boho",
+      "brass",
+      "bronz",
+      "brown",
+      "canva",
+      "centuri",
+      "ceram",
+      "coastal",
+      "concret",
+      "contemporari",
+      "copper",
+      "cottag",
+      "cotton",
+      "countri",
+      "cream",
+      "eclect",
+      "farmhous",
+      "glam",
+      "glass",
+      "gold",
+      "gray",
+      "green",
+      "industri",
+      "iron",
+      "ivori",
+      "leather",
+      "linen",
+      "marbl",
+      "metal",
+      "modern",
+      "nautic",
+      "navi",
+      "oak",
+      "oliv",
+      "orang",
+      "pink",
+      "porcelain",
+      "purpl",
+      "rattan",
+      "red",
+      "resin",
+      "rustic",
+      "scandinavian",
+      "silver",
+      "steel",
+      "stone",
+      "tan",
+      "teak",
+      "teal",
+      "tradit",
+      "transit",
+      "tropic",
+      "turquois",
+      "velvet",
+      "victorian",
+      "vintag",
+      "vinyl",
+      "walnut",
+      "white",
+      "wicker",
+      "wood",
+      "wool",
+      "yellow"
+    ],
+    "catalogue": [
+      "ab",
+      "abstract",
+      "acacia",
+      "accentpillow",
+      "accessdoor",
+      "accessorytrayinclud",
+      "accommodatesfireplac",
+      "acousticallytranspar",
+      "acryl",
+      "additionalitem",
+      "additionalpartsrequir",
+      "adjustablebaseinclud",
+      "adjustablechairbackheight",
+      "adjustableconfigur",
+      "adjustabledoorstorag",
+      "adjustableexteriorshelv",
+      "adjustableflowr",
+      "adjustableheight",
+      "adjustableheightshelv",
+      "adjustableheightstool",
+      "adjustableinteriorshelv",
+      "adjustablelengthrod",
+      "adjustablelumbar",
+      "adjustablelumbarsupport",
+      "adjustableseatdepth",
+      "adjustableseatheight",
+      "adjustableshelfheight",
+      "adjustableshelv",
+      "adjustablespraypattern",
+      "adjustabletemperatur",
+      "adjustabletilttens",
+      "adjustablewaterflow",
+      "adjustablewidth",
+      "adultassemblyrequir",
+      "aeratorinclud",
+      "age",
+      "agnost",
+      "airventinclud",
+      "allweath",
+      "aluminium",
+      "aluminum",
+      "amber",
+      "american",
+      "americana",
+      "anchormountingmaterialsinclud",
+      "anim",
+      "animalthem",
+      "ann",
+      "anti",
+      "antimicrobi",
+      "antiqu",
+      "apex",
+      "appli",
+      "aproninclud",
+      "aqua",
+      "arabesqu",
+      "arch",
+      "arm",
+      "armlesschair",
+      "armlesschaircomponentinclud",
+      "armrest",
+      "articulatingarminclud",
+      "ash",
+      "assemblyandinstallationhardwareinclud",
+      "assemblyhardwareinclud",
+      "automaticicelevelcontrol",
+      "back",
+      "backangleadjust",
+      "backcushion",
+      "backinclud",
+      "backless",
+      "backmassag",
+      "backplateinclud",
+      "backsplashinclud",
+      "baffledboxstitch",
+      "ballglid",
+      "bamboo",
+      "barndoor",
+      "barnwood",
+      "baseinclud",
+      "baserequiredeuon",
+      "basic",
+      "basketstrainerinclud",
+      "bathrug",
+      "batteriesinclud",
+      "batteriesrequir",
+      "batteryoper",
+      "bead",
+      "bedbugdustmiteresist",
+      "bedbugresist",
+      "bedlight",
+      "beech",
+      "beig",
+      "benchinclud",
+      "bendablestem",
+      "bevel",
+      "beveledglass",
+      "birch",
+      "black",
+      "bladesinclud",
+      "blanketquilt",
+      "blanketquiltinclud",
+      "blend",
+      "block",
+      "blue",
+      "blush",
+      "boardbracketinclud",
+      "bodi",
+      "bohemian",
+      "boho",
+      "bold",
+      "boltdown",
+      "bone",
+      "bookcaseinclud",
+      "border",
+      "bottomopen",
+      "bowlsinclud",
+      "boxspr",
+      "boxspringinclud",
+      "boxspringrequir",
+      "bracket",
+      "bracketinclud",
+      "brakesinclud",
+      "brandspecificfeaturestechnolog",
+      "brass",
+      "breathableconstruct",
+      "brick",
+      "bright",
+      "bronz",
+      "brown",
+      "brushedsheet",
+      "built",
+      "bulbinclud",
+      "bulbnotincludedbutrequir",
+      "burgundi",
+      "burnish",
+      "butcher",
+      "cabinethardwareinclud",
+      "cabinetsinclud",
+      "cablemanagementsystem",
+      "cafecurtaininclud",
+      "calendarlayout",
+      "calendarplann",
+      "california",
+      "californiawaterregulationcompli",
+      "camel",
+      "camelback",
+      "canadaproductrestrict",
+      "canopyinclud",
+      "canthisheadboardbesoldonitsown",
+      "canva",
+      "capacitiesinclud",
+      "capacitygrad",
+      "cappuccino",
+      "caramel",
+      "carbon",
+      "cardboard",
+      "carrara",
+      "carryhandl",
+      "carthandl",
+      "cast",
+      "caster",
+      "castersrecommend",
+      "casterswheelsinclud",
+      "cedar",
+      "cement",
+      "centersupportleg",
+      "centralsupportleg",
+      "centuri",
+      "ceram",
+      "chairinclud",
+      "chairmadeofwovenwickerrattan",
+      "chairsinclud",
+      "chaisecomponentinclud",
+      "chaiseinclud",
+      "charcoal",
+      "chemicalsofconcerncompli",
+      "chenill",
+      "cherri",
+      "chestnut",
+      "chevron",
+      "chic",
+      "children",
+      "childrensproductcertificatecpc",
+      "chipresist",
+      "chlorid",
+      "chlorinefre",
+      "chocol",
+      "chrome",
+      "circl",
+      "circular",
+      "classic",
+      "clear",
+      "clearviewdoor",
+      "closedback",
+      "closetrodinclud",
+      "clothingrod",
+      "clothingrodinclud",
+      "coastal",
+      "cocoa",
+      "coffeet",
+      "cognac",
+      "coir",
+      "colorchang",
+      "combinationlock",
+      "commerciallaundryus",
+      "commercialmicrowavesaf",
+      "commercialorresidentialcertif",
+      "commercialwarranti",
+      "compatiblebehindelectricappli",
+      "compatiblebehindsink",
+      "compatibleinstallationmateri",
+      "compatibletiletrim",
+      "compatiblewithadjustableb",
+      "composit",
+      "concealedhing",
+      "concealedscrew",
+      "concret",
+      "cone",
+      "connectorinclud",
+      "consumersafetyspecificationforbunkb",
+      "containerinclud",
+      "containsflameretardantmateri",
+      "contemporari",
+      "controlpanelinclud",
+      "convert",
+      "convertstotwob",
+      "copper",
+      "coral",
+      "cord",
+      "cordedwindowcoveringsregul",
+      "cordinclud",
+      "corner",
+      "cornerchair",
+      "cornerchairinclud",
+      "cornerdesign",
+      "corrosionresist",
+      "cottag",
+      "cotton",
+      "counterdepth",
+      "counterworkspac",
+      "countri",
+      "coverinclud",
+      "coveringprotect",
+      "cpsc",
+      "cpustorag",
+      "crackresist",
+      "cream",
+      "cross",
+      "crystal",
+      "crystalcompon",
+      "cupccertifi",
+      "curtainrodhardwareinclud",
+      "curv",
+      "cushiontick",
+      "customizablepreset",
+      "customproduct",
+      "cylind",
+      "d",
+      "damask",
+      "damperinclud",
+      "dark",
+      "dcmotor",
+      "deckplateinclud",
+      "decorativehook",
+      "deep",
+      "delayshut",
+      "delaywash",
+      "denim",
+      "densiti",
+      "desert",
+      "deskreturn",
+      "deskreturninclud",
+      "detachableguardrail",
+      "diamond",
+      "diaperstack",
+      "diaperstackerinclud",
+      "dimmabl",
+      "dimmablelightinclud",
+      "dinnerpl",
+      "dishwashersaf",
+      "dishwashersafemeshorbafflefilt",
+      "distress",
+      "diverterrequir",
+      "divertervalveinclud",
+      "dome",
+      "doorajaralarm",
+      "doorinclud",
+      "doorlock",
+      "doorlockinclud",
+      "dormsku",
+      "dot",
+      "doubl",
+      "doubledoorinclud",
+      "doublerubtest",
+      "doublewalleddesign",
+      "dove",
+      "dovetaildrawerjoint",
+      "dovetailjoint",
+      "downlight",
+      "drainassemblyinclud",
+      "drainhoseinclud",
+      "drainoverflow",
+      "drainpluginclud",
+      "drawerhandlesinclud",
+      "drawersafetystop",
+      "drawersinclud",
+      "driftwood",
+      "drilledanchorhol",
+      "drilledholesslot",
+      "drillhol",
+      "driptrayinclud",
+      "driverinclud",
+      "dropleaf",
+      "drum",
+      "dryerinclud",
+      "dualevaporatedcoolingsystem",
+      "dusktodawn",
+      "dustmiteresist",
+      "dustrufflebedskirt",
+      "dustrufflebedskirtinclud",
+      "dustrufflecribskirt",
+      "dustrufflecribskirtinclud",
+      "duvetcornerti",
+      "duvetcoverinclud",
+      "earthenwar",
+      "eboni",
+      "eclect",
+      "edg",
+      "edgesupport",
+      "edisonbulb",
+      "eligibleforhardwarepack",
+      "embellishmentsspecialfinish",
+      "embroid",
+      "empir",
+      "enamel",
+      "endofcyclesign",
+      "endtabl",
+      "engin",
+      "entertainmentcent",
+      "ergonomicdesign",
+      "extend",
+      "extendablecollapsiblet",
+      "exteriordraw",
+      "exteriorshelv",
+      "exteriorshelvesinclud",
+      "externalwaterandicedispens",
+      "extra",
+      "extrabulbsfusesinclud",
+      "face",
+      "faderesist",
+      "farmhous",
+      "fatigu",
+      "faucethol",
+      "faucetinclud",
+      "fcccompliant",
+      "fdaapprov",
+      "feather",
+      "feetleg",
+      "feetlegsinclud",
+      "felt",
+      "feltlineddraw",
+      "fencepostcap",
+      "fiber",
+      "fiberglass",
+      "ficonnect",
+      "filingdraw",
+      "fillerinclud",
+      "film",
+      "filterinclud",
+      "filtrationsysteminclud",
+      "finialinclud",
+      "finish",
+      "firepitlidinclud",
+      "fireplaceemitsheat",
+      "fireplaceinclud",
+      "fittedsheetcompat",
+      "fittedsheetinclud",
+      "fitterinclud",
+      "flangeescutcheoninclud",
+      "flat",
+      "flatbutton",
+      "flatsheetinclud",
+      "flickeringflameeffect",
+      "flip",
+      "floorheatingsaf",
+      "floorinclud",
+      "floorus",
+      "foamcushionmat",
+      "fog",
+      "foldabl",
+      "foldableport",
+      "foldedt",
+      "foldingb",
+      "foodaccessdoor",
+      "foodcupsinclud",
+      "foot",
+      "footboard",
+      "footboardinclud",
+      "footrailinclud",
+      "footrestinclud",
+      "form",
+      "foundationneed",
+      "foundationrequir",
+      "four",
+      "free",
+      "freestand",
+      "freezersaf",
+      "french",
+      "fringetassel",
+      "front",
+      "fronttoback",
+      "frost",
+      "frostedbulb",
+      "frostresist",
+      "full",
+      "fullbackpl",
+      "fullyelasticizedfittedsheet",
+      "fullyextendabledraw",
+      "fur",
+      "galvan",
+      "gamingdesk",
+      "gel",
+      "genuin",
+      "geometr",
+      "glam",
+      "glassdoor",
+      "glassdoorsandenclosuresregul",
+      "glasspan",
+      "glasspaneldoor",
+      "glaze",
+      "glide",
+      "global",
+      "gloss",
+      "glossi",
+      "gold",
+      "golden",
+      "grade",
+      "grain",
+      "granit",
+      "graphit",
+      "gray",
+      "green",
+      "grid",
+      "grillegrateinclud",
+      "grommet",
+      "guardrailsinclud",
+      "gunmet",
+      "gunsaf",
+      "half",
+      "hand",
+      "handcraft",
+      "handheld",
+      "handleinclud",
+      "handlesinclud",
+      "handmad",
+      "handpaint",
+      "handshowerinclud",
+      "hdpe",
+      "headboardbracketcompat",
+      "headboardbracketinclud",
+      "headboardinclud",
+      "header",
+      "headerinclud",
+      "headrest",
+      "headrestinclud",
+      "heatresist",
+      "heatresistantco",
+      "heightadjust",
+      "heightadjustablearmrest",
+      "herringbon",
+      "hexagon",
+      "hiddenfueltank",
+      "hiddenstoragecompart",
+      "high",
+      "hingedtop",
+      "hingesinclud",
+      "hollow",
+      "homeserviceselig",
+      "hone",
+      "honey",
+      "honeycomb",
+      "hooksinclud",
+      "hooksrequir",
+      "hoseinclud",
+      "hotcoldind",
+      "hutch",
+      "hutchinclud",
+      "icemakerinclud",
+      "icemakerkitinclud",
+      "ikat",
+      "impactresist",
+      "independentdrawerdoor",
+      "independentlight",
+      "indicatorlight",
+      "indigo",
+      "individualcompart",
+      "industri",
+      "industrialpipeclothingrack",
+      "ink",
+      "inladderinclud",
+      "inlay",
+      "inlight",
+      "insertinclud",
+      "inspir",
+      "instairsinclud",
+      "installationhardwareinclud",
+      "insul",
+      "integratedl",
+      "interiordesignerapprov",
+      "interiorlight",
+      "interiorlin",
+      "interiorshelv",
+      "interiorshelvesinclud",
+      "interiorstorageinclud",
+      "internalon",
+      "invalveinclud",
+      "ironsaf",
+      "irregular",
+      "isthisamodularsectionalcompon",
+      "isthisasectionalcomponentorpieceofasect",
+      "isthisrugavailableindifferentcolor",
+      "ivori",
+      "java",
+      "joint",
+      "keyboardtray",
+      "keyrequir",
+      "khaki",
+      "king",
+      "kitchenmatset",
+      "knit",
+      "l",
+      "lacquer",
+      "ladder",
+      "lamin",
+      "laminarflow",
+      "landscapelightingpack",
+      "latchinclud",
+      "lead",
+      "leaf",
+      "leafinclud",
+      "leakresist",
+      "leather",
+      "ledlight",
+      "leg",
+      "legglid",
+      "legsbas",
+      "legsinclud",
+      "less",
+      "levelingbas",
+      "levelingleg",
+      "licensedproduct",
+      "lidsinclud",
+      "liftassist",
+      "lifttop",
+      "lightdiffusingpanel",
+      "lightedheadboard",
+      "lightinginclud",
+      "lightkitinclud",
+      "lightweight",
+      "line",
+      "linear",
+      "linerinclud",
+      "linerorbackinginclud",
+      "linerrequir",
+      "linkabl",
+      "lintfre",
+      "lip",
+      "litbulb",
+      "lockabl",
+      "lockabledoor",
+      "lockinclud",
+      "lockingbackangleadjust",
+      "lockingcast",
+      "lockingdoor",
+      "lockingdraw",
+      "lockingfeatur",
+      "lodg",
+      "long",
+      "loveseatcomponentsinclud",
+      "loveseatinclud",
+      "low",
+      "lowmotiontransf",
+      "lownois",
+      "lumbarsupport",
+      "machinewash",
+      "machinewashablecov",
+      "machinewashablelinerorbag",
+      "madetoord",
+      "magazinerack",
+      "magneticsurfac",
+      "mahogani",
+      "maindraw",
+      "mango",
+      "manufactur",
+      "mapl",
+      "marbl",
+      "match",
+      "materi",
+      "matt",
+      "mattresscompatiblewithadjustablebas",
+      "mattressinabox",
+      "mattressinclud",
+      "mattresspadortopperinclud",
+      "mdf",
+      "mediastorag",
+      "medium",
+      "melamin",
+      "mercuryfre",
+      "mesh",
+      "metal",
+      "metalaccentstrim",
+      "micro",
+      "microbi",
+      "microfib",
+      "microhooktechnolog",
+      "microsued",
+      "microwavesaf",
+      "microwaveshelf",
+      "mid",
+      "midnight",
+      "midsiz",
+      "midway",
+      "mildewresist",
+      "minibar",
+      "mint",
+      "mirrorinclud",
+      "mocha",
+      "modern",
+      "modular",
+      "modulardesign",
+      "moistur",
+      "moisturesensor",
+      "moisturewick",
+      "moldresist",
+      "monitor",
+      "moon",
+      "mountabl",
+      "mountain",
+      "mountinganchoringkitinclud",
+      "mountingarm",
+      "mountingarminclud",
+      "mountingbracketinclud",
+      "mountingdirectlyintostudrequir",
+      "mountingequipmentinclud",
+      "mountingkitinclud",
+      "mountingmaterialsinclud",
+      "mountingpostsinclud",
+      "multicolor",
+      "multipack",
+      "multipieceart",
+      "multipl",
+      "multiplecontainersinclud",
+      "multipledrawers",
+      "mushroom",
+      "natur",
+      "nautic",
+      "navi",
+      "neutral",
+      "newyorkcitywaterregulationcompli",
+      "nfsicertifi",
+      "nickel",
+      "noisereduc",
+      "non",
+      "none",
+      "nonstick",
+      "nonwalldamag",
+      "nylon",
+      "oak",
+      "oatmeal",
+      "octagon",
+      "odorresist",
+      "officechairinclud",
+      "oil",
+      "olefin",
+      "oliv",
+      "ombr",
+      "onekit",
+      "opal",
+      "openbas",
+      "openshelfbas",
+      "openstorag",
+      "orang",
+      "orient",
+      "ornamenthangerinclud",
+      "ornat",
+      "oshacompli",
+      "otheritemsinclud",
+      "ottomancomponentinclud",
+      "ottomaninclud",
+      "outdoorgamedetail",
+      "outdoorsaf",
+      "outdoorus",
+      "outgoingmailslot",
+      "outofplumbadjust",
+      "outofplumbwidthadjust",
+      "oval",
+      "overflowhol",
+      "overs",
+      "paddedarmrest",
+      "paddedheadrest",
+      "padlockcompatibledoor",
+      "paint",
+      "paintabl",
+      "paisley",
+      "panoram",
+      "patchwork",
+      "patina",
+      "pattern",
+      "patterns",
+      "pe",
+      "pearl",
+      "pebbl",
+      "pecan",
+      "penni",
+      "pent",
+      "perchinclud",
+      "perform",
+      "person",
+      "pewter",
+      "pfoafre",
+      "phthalatefre",
+      "pierbookcaseinclud",
+      "pill",
+      "pillowcas",
+      "pillowcaseinclud",
+      "pillowcasesinclud",
+      "pillowinclud",
+      "pillowset",
+      "pillowshamsinclud",
+      "pillowsinclud",
+      "pillowtop",
+      "pine",
+      "pink",
+      "plaid",
+      "plantcompat",
+      "plastic",
+      "platinum",
+      "plexiglass",
+      "plug",
+      "plugplayopt",
+      "plum",
+      "plush",
+      "plywood",
+      "pneumatichydrauliclift",
+      "poli",
+      "polish",
+      "polka",
+      "polycarbon",
+      "polyest",
+      "polyethylen",
+      "polyfil",
+      "polymarbl",
+      "polypropylen",
+      "polyresin",
+      "polystyren",
+      "polyurethan",
+      "polyvinyl",
+      "pop",
+      "porcelain",
+      "portman",
+      "positionlock",
+      "postsinclud",
+      "potholdersinclud",
+      "pound",
+      "powder",
+      "power",
+      "powercordinclud",
+      "pre",
+      "presetbedposit",
+      "print",
+      "productstabilityulverifi",
+      "professionalinstallationrequir",
+      "programm",
+      "prohibitionofchildren",
+      "proofshelv",
+      "protectivebump",
+      "protectivefeet",
+      "pulloutgrillegr",
+      "pullouttray",
+      "pumpinclud",
+      "pumprequir",
+      "pure",
+      "purpl",
+      "pvc",
+      "qualiti",
+      "quartz",
+      "queen",
+      "queenanneleg",
+      "quietmotor",
+      "quietoper",
+      "quilt",
+      "quiltcoverletbedspread",
+      "quiltcoverletbedspreadinclud",
+      "rackinclud",
+      "random",
+      "randoms",
+      "rattan",
+      "rayon",
+      "realcryst",
+      "rechargeablebatteri",
+      "recirculatingpump",
+      "reclaim",
+      "reclinesfullyflat",
+      "rectangl",
+      "rectangular",
+      "red",
+      "refrigeratorsaf",
+      "regular",
+      "reinforcededg",
+      "reinforcedseam",
+      "reinforcedtophem",
+      "remotebacklight",
+      "remotecontrolinclud",
+      "remoteinclud",
+      "remotepoweredbybatteri",
+      "remov",
+      "removablearm",
+      "removablebackpanel",
+      "removablebasket",
+      "removableblad",
+      "removableclothingrod",
+      "removablecookingpotinsert",
+      "removablecov",
+      "removablecushion",
+      "removabledriptray",
+      "removablehandl",
+      "removableknob",
+      "removableleg",
+      "removablelinerorbaginclud",
+      "removablepart",
+      "removablepoleneck",
+      "removablewinerack",
+      "removeabledraw",
+      "removeablehardwar",
+      "resin",
+      "resistantfinish",
+      "retract",
+      "retro",
+      "reusabl",
+      "revers",
+      "reversibleblad",
+      "reversiblecushion",
+      "reversibledoor",
+      "reversiblemotor",
+      "reversibleorient",
+      "revolut",
+      "rich",
+      "rim",
+      "rodinclud",
+      "rohscompli",
+      "rollablefold",
+      "roof",
+      "room",
+      "rose",
+      "rough",
+      "round",
+      "royal",
+      "rub",
+      "rubber",
+      "rubbergatepad",
+      "rubberwood",
+      "rugpadrecommend",
+      "rugsampleavail",
+      "rugset",
+      "runner",
+      "rust",
+      "rustic",
+      "sabbathmod",
+      "saddl",
+      "safetydatasheetforhazardousmateri",
+      "safetylock",
+      "safetystandardforoutdoorfurnitur",
+      "sage",
+      "sampleavail",
+      "satin",
+      "scandinavian",
+      "screwless",
+      "screwsinclud",
+      "scuffresist",
+      "sdwacompli",
+      "sealingrequir",
+      "seashel",
+      "seatangleadjust",
+      "seatback",
+      "seatcushion",
+      "seatdepthadjust",
+      "seatglidemechan",
+      "seatheightadjust",
+      "seatingbenchinclud",
+      "secondaryaccentmateri",
+      "sectionalinclud",
+      "self",
+      "selfwat",
+      "semi",
+      "shadeinclud",
+      "shaderequir",
+      "sham",
+      "shape",
+      "shatterproof",
+      "shatterresist",
+      "shedinclud",
+      "sheetsinclud",
+      "shelf",
+      "shell",
+      "shelvesinclud",
+      "shelvinginclud",
+      "shoestorageinclud",
+      "showerarminclud",
+      "showerheadinclud",
+      "shrunk",
+      "shutoffvalveinclud",
+      "silentnon",
+      "silicon",
+      "silk",
+      "silver",
+      "singlecontainercapacityinclud",
+      "sinkgridinclud",
+      "sinkinclud",
+      "skid",
+      "sky",
+      "slat",
+      "slate",
+      "slatsinclud",
+      "sled",
+      "sleek",
+      "sleepersectionalinclud",
+      "sleepersofa",
+      "slender",
+      "slidebarinclud",
+      "slideinclud",
+      "slidingdoor",
+      "slingseat",
+      "slipback",
+      "slipresist",
+      "slipresistantskirt",
+      "sliver",
+      "slope",
+      "slopedceilingcompat",
+      "small",
+      "smarten",
+      "smudg",
+      "snore",
+      "soapdishinclud",
+      "soaporlotiondispenserinclud",
+      "sofacomponentinclud",
+      "sofainclud",
+      "softclosedrawerglid",
+      "softclosehing",
+      "softcloseorselfclosedoor",
+      "softcloseselfclos",
+      "softorselfclosedraw",
+      "soldincarton",
+      "solid",
+      "soundbarshelf",
+      "sounddampen",
+      "southwestern",
+      "spatulasturnersinclud",
+      "specialtyfoaminfus",
+      "speedcontrol",
+      "sphere",
+      "spill",
+      "spong",
+      "sprayinclud",
+      "sproductscontaininglead",
+      "squar",
+      "squarefeetinclud",
+      "ssafeproductact",
+      "stack",
+      "stainless",
+      "stainresist",
+      "stairplac",
+      "stake",
+      "standarddoorprepar",
+      "standinclud",
+      "standorrackinclud",
+      "star",
+      "stay",
+      "steel",
+      "steep",
+      "stemless",
+      "stemwarestorag",
+      "sterl",
+      "stitchreinforcedhookhol",
+      "stonewar",
+      "stoolsinclud",
+      "storagecabinetsinclud",
+      "storagejarorcontainerinclud",
+      "storagespac",
+      "storagespaceinclud",
+      "stovetopsaf",
+      "stoysandchildcarearticlescontainingspecifiedphthal",
+      "straight",
+      "stretcher",
+      "stretchskirt",
+      "strikeinclud",
+      "stripe",
+      "style",
+      "submers",
+      "submersiblepump",
+      "subway",
+      "sued",
+      "suitableforbathroomvanityarea",
+      "suitableforhighus",
+      "sunbrella",
+      "supplylinesinclud",
+      "surfac",
+      "surfacecoatingmaterialsregul",
+      "switchinclud",
+      "swivel",
+      "swivelspout",
+      "symmetr",
+      "synthet",
+      "tableinclud",
+      "tablesinclud",
+      "tan",
+      "taper",
+      "taup",
+      "teak",
+      "teal",
+      "tearresist",
+      "techniqu",
+      "temper",
+      "temperaturecontrolleddraw",
+      "terracotta",
+      "textil",
+      "textur",
+      "thermalinsul",
+      "threeseat",
+      "throwdecorativepillowsinclud",
+      "tick",
+      "tie",
+      "tier",
+      "tight",
+      "tilemount",
+      "tiltlock",
+      "tiltmechan",
+      "timer",
+      "timeremainingind",
+      "timerinclud",
+      "tipoverrestraintdeviceinclud",
+      "tissueboxcoverinclud",
+      "tobacco",
+      "tone",
+      "toothbrushholderinclud",
+      "toptilepick",
+      "tosspillowsinclud",
+      "towelbarinclud",
+      "towelrackinclud",
+      "toxic",
+      "toysafetywarningrequir",
+      "tradit",
+      "traffic",
+      "transit",
+      "transpar",
+      "trayinclud",
+      "traytop",
+      "triangl",
+      "tropic",
+      "trundleb",
+      "trundlebedinclud",
+      "trunkstorag",
+      "tube",
+      "tubwasteinclud",
+      "tuft",
+      "tuftedcushion",
+      "tumblerholderinclud",
+      "tumblerinclud",
+      "turquois",
+      "tvstand",
+      "twin",
+      "twopersonaccommod",
+      "twoseat",
+      "u",
+      "ultra",
+      "unavail",
+      "underbedstorag",
+      "unfinish",
+      "uniformpackagingandlabelingregulationsuplrcompli",
+      "universalmount",
+      "uparmrest",
+      "upccertifi",
+      "upholst",
+      "upholsteredarm",
+      "upholsteredback",
+      "upholsteredchair",
+      "upholsteredseat",
+      "upholsteredseatcushioninclud",
+      "urethan",
+      "usbport",
+      "use",
+      "uspsapprov",
+      "util",
+      "uvprotectivefinish",
+      "uvresist",
+      "valanceinclud",
+      "valvecartridgeinclud",
+      "vanilla",
+      "vari",
+      "velvet",
+      "veneer",
+      "venetian",
+      "vent",
+      "ventilationfeatur",
+      "ventilationinclud",
+      "ventinclud",
+      "vesacompli",
+      "vibrant",
+      "vibrat",
+      "vintag",
+      "viscos",
+      "vitreous",
+      "w",
+      "wallhook",
+      "wallhugg",
+      "wallmount",
+      "wallmountingbracketsinclud",
+      "wallmountinghardwar",
+      "wallmountinghardwareinclud",
+      "wallsupplyelbowinclud",
+      "walnut",
+      "warm",
+      "warpresist",
+      "washablefilt",
+      "washercyclefinishedalert",
+      "washerinclud",
+      "washingtonchildren",
+      "wastebasketinclud",
+      "watereffici",
+      "waterfallseat",
+      "waterproof",
+      "waterrepel",
+      "wedg",
+      "weeerecyclingrequir",
+      "weng",
+      "western",
+      "wheel",
+      "white",
+      "whitewash",
+      "wi",
+      "wick",
+      "wicker",
+      "wickerrattanuvinhibitor",
+      "windowsinclud",
+      "windowtreat",
+      "windowtreatmentsinclud",
+      "wineglassstorag",
+      "winerack",
+      "winerackinclud",
+      "winestorag",
+      "wire",
+      "wireless",
+      "wirelessremot",
+      "wood",
+      "woodandupholst",
+      "wool",
+      "woven",
+      "wovenwickerrattan",
+      "wrinkl",
+      "wrinkleprotect",
+      "wrinkleresist",
+      "wrought",
+      "x",
+      "xl",
+      "yearroundus",
+      "yellow",
+      "yes",
+      "youth",
+      "zerograv",
+      "zinc",
+      "zipper",
+      "zipperclosur"
+    ],
+    "catalogue_dropped_as_class_words": [
+      "accent",
+      "adjust",
+      "bar",
+      "barrel",
+      "base",
+      "basket",
+      "beach",
+      "bean",
+      "bell",
+      "bench",
+      "board",
+      "bowl",
+      "brush",
+      "bucket",
+      "cabinet",
+      "candl",
+      "case",
+      "chair",
+      "champagn",
+      "china",
+      "clock",
+      "coat",
+      "coffe",
+      "color",
+      "cover",
+      "crib",
+      "cushion",
+      "door",
+      "drawer",
+      "dri",
+      "ergonom",
+      "espresso",
+      "fabric",
+      "faux",
+      "fill",
+      "floral",
+      "foam",
+      "fold",
+      "frame",
+      "glass",
+      "globe",
+      "handl",
+      "hanger",
+      "hardwood",
+      "heat",
+      "iron",
+      "knob",
+      "larg",
+      "latex",
+      "lever",
+      "light",
+      "linen",
+      "lock",
+      "loveseat",
+      "massag",
+      "memori",
+      "mini",
+      "mirror",
+      "mix",
+      "multi",
+      "novelti",
+      "ottoman",
+      "pad",
+      "panel",
+      "paper",
+      "pillow",
+      "plate",
+      "portabl",
+      "pull",
+      "rain",
+      "reclin",
+      "rock",
+      "rocker",
+      "rod",
+      "roll",
+      "sand",
+      "scoop",
+      "seat",
+      "section",
+      "shade",
+      "sheet",
+      "shelv",
+      "singl",
+      "slide",
+      "slipcov",
+      "smoke",
+      "sofa",
+      "soft",
+      "specialti",
+      "stain",
+      "standard",
+      "stone",
+      "stool",
+      "tabl",
+      "tabletop",
+      "teen",
+      "top",
+      "treatment",
+      "vaniti",
+      "vinyl",
+      "wagon",
+      "wall",
+      "wash",
+      "weather"
+    ]
+  },
+  "test_queries": {
+    "structured": [
+      3,
+      6,
+      7,
+      11,
+      17,
+      26,
+      43,
+      50,
+      68,
+      72,
+      100,
+      103,
+      121,
+      126,
+      127,
+      128,
+      131,
+      132,
+      144,
+      147,
+      151,
+      157,
+      162,
+      166,
+      177,
+      182,
+      231,
+      242,
+      246,
+      247,
+      253,
+      263,
+      359,
+      367,
+      402,
+      409,
+      414,
+      417,
+      420,
+      421,
+      423,
+      429,
+      432,
+      440,
+      441,
+      444,
+      460
+    ],
+    "semantic": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      18,
+      20,
+      22,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      33,
+      34,
+      35,
+      36,
+      37,
+      39,
+      40,
+      41,
+      44,
+      45,
+      46,
+      54,
+      58,
+      59,
+      62,
+      63,
+      65,
+      69,
+      71,
+      80,
+      81,
+      82,
+      86,
+      91,
+      93,
+      95,
+      96,
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      111,
+      112,
+      113,
+      115,
+      117,
+      118,
+      119,
+      120,
+      122,
+      123,
+      124,
+      129,
+      130,
+      133,
+      135,
+      137,
+      138,
+      142,
+      145,
+      148,
+      149,
+      150,
+      152,
+      153,
+      155,
+      156,
+      158,
+      159,
+      160,
+      161,
+      163,
+      164,
+      165,
+      167,
+      169,
+      170,
+      172,
+      175,
+      176,
+      178,
+      180,
+      181,
+      183,
+      184,
+      185,
+      188,
+      189,
+      190,
+      197,
+      198,
+      202,
+      203,
+      204,
+      205,
+      210,
+      215,
+      216,
+      220,
+      221,
+      222,
+      224,
+      226,
+      227,
+      228,
+      229,
+      230,
+      232,
+      233,
+      234,
+      235,
+      236,
+      238,
+      239,
+      240,
+      241,
+      243,
+      244,
+      245,
+      248,
+      249,
+      250,
+      251,
+      252,
+      254,
+      255,
+      256,
+      257,
+      258,
+      260,
+      261,
+      262,
+      264,
+      270,
+      275,
+      277,
+      278,
+      285,
+      287,
+      289,
+      291,
+      292,
+      293,
+      295,
+      297,
+      298,
+      302,
+      303,
+      305,
+      307,
+      312,
+      314,
+      325,
+      327,
+      331,
+      333,
+      334,
+      335,
+      339,
+      341,
+      346,
+      349,
+      352,
+      355,
+      357,
+      361,
+      365,
+      368,
+      371,
+      380,
+      384,
+      389,
+      391,
+      398,
+      401,
+      403,
+      406,
+      407,
+      408,
+      410,
+      411,
+      415,
+      418,
+      419,
+      422,
+      425,
+      426,
+      428,
+      430,
+      431,
+      433,
+      434,
+      436,
+      437,
+      438,
+      439,
+      442,
+      443,
+      445,
+      446,
+      448,
+      449,
+      453,
+      456,
+      459,
+      463,
+      464,
+      469,
+      470,
+      472,
+      473,
+      476,
+      482
+    ],
+    "mixed": [
+      1,
+      4,
+      5,
+      9,
+      13,
+      14,
+      18,
+      22,
+      24,
+      25,
+      27,
+      29,
+      30,
+      33,
+      34,
+      35,
+      36,
+      37,
+      40,
+      58,
+      65,
+      80,
+      81,
+      82,
+      93,
+      95,
+      107,
+      108,
+      109,
+      111,
+      112,
+      115,
+      117,
+      118,
+      119,
+      122,
+      123,
+      124,
+      130,
+      133,
+      137,
+      138,
+      145,
+      148,
+      149,
+      153,
+      158,
+      159,
+      160,
+      161,
+      164,
+      165,
+      169,
+      170,
+      180,
+      181,
+      189,
+      202,
+      203,
+      205,
+      215,
+      220,
+      221,
+      222,
+      224,
+      226,
+      227,
+      228,
+      229,
+      230,
+      232,
+      233,
+      234,
+      235,
+      238,
+      239,
+      241,
+      243,
+      249,
+      250,
+      251,
+      252,
+      254,
+      255,
+      256,
+      257,
+      258,
+      261,
+      262,
+      270,
+      275,
+      277,
+      291,
+      292,
+      302,
+      305,
+      312,
+      325,
+      331,
+      357,
+      368,
+      384,
+      389,
+      398,
+      406,
+      411,
+      415,
+      418,
+      422,
+      425,
+      426,
+      428,
+      430,
+      431,
+      433,
+      434,
+      436,
+      437,
+      438,
+      439,
+      442,
+      443,
+      445,
+      448,
+      449,
+      453,
+      456,
+      463,
+      469,
+      473,
+      476
+    ]
+  },
+  "to_review": [
+    6,
+    7,
+    11,
+    17,
+    26,
+    43,
+    50,
+    68,
+    72,
+    100,
+    103,
+    121,
+    126,
+    128,
+    144,
+    147,
+    166,
+    182,
+    231,
+    246,
+    247,
+    253,
+    263,
+    359,
+    367,
+    402,
+    409,
+    417,
+    421,
+    432,
+    444,
+    460
+  ],
+  "all_eligible": [
+    {
+      "query_id": 0,
+      "query_text": "salon chair",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "salon",
+        "chair"
+      ],
+      "product_lexemes": [
+        "salon",
+        "chair"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 1,
+      "query_text": "smart coffee table",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "smart",
+        "coffe",
+        "tabl"
+      ],
+      "product_lexemes": [
+        "smart",
+        "coffe",
+        "tabl"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 2,
+      "query_text": "dinosaur",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "dinosaur"
+      ],
+      "product_lexemes": [
+        "dinosaur"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 3,
+      "query_text": "turquoise pillows",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "turquois",
+        "pillow"
+      ],
+      "product_lexemes": [
+        "pillow"
+      ],
+      "classes": [
+        "Accent Pillows",
+        "Standard Bed Pillows",
+        "Teen Accent Pillows"
+      ]
+    },
+    {
+      "query_id": 4,
+      "query_text": "chair and a half recliner",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "chair",
+        "half",
+        "reclin"
+      ],
+      "product_lexemes": [
+        "chair",
+        "reclin"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 5,
+      "query_text": "sofa with ottoman",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "sofa",
+        "ottoman"
+      ],
+      "product_lexemes": [
+        "sofa",
+        "ottoman"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 6,
+      "query_text": "acrylic clear chair",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "acryl",
+        "clear",
+        "chair"
+      ],
+      "product_lexemes": [
+        "chair"
+      ],
+      "classes": [
+        "Accent Chairs",
+        "Adirondack Chairs",
+        "Chair Accessories",
+        "Classroom Chairs",
+        "Commercial Office Chairs",
+        "Dining Chairs",
+        "Folding Chairs",
+        "Game Chairs",
+        "Kids Chairs",
+        "Lawn and Beach Chairs",
+        "Massage Chairs",
+        "Office Chairs",
+        "Patio Dining Chairs",
+        "Patio Lounge Chairs",
+        "Reception Seating Chairs",
+        "Rocking Chairs",
+        "Stackable Chairs",
+        "Teen Desk Chairs",
+        "Waiting Room Chairs"
+      ]
+    },
+    {
+      "query_id": 7,
+      "query_text": "driftwood mirror",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "driftwood",
+        "mirror"
+      ],
+      "product_lexemes": [
+        "mirror"
+      ],
+      "classes": [
+        "Wall & Accent Mirrors"
+      ]
+    },
+    {
+      "query_id": 8,
+      "query_text": "home sweet home sign",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "home",
+        "sweet",
+        "sign"
+      ],
+      "product_lexemes": [
+        "home",
+        "sweet",
+        "sign"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 9,
+      "query_text": "coffee table fire pit",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "coffe",
+        "tabl",
+        "fire",
+        "pit"
+      ],
+      "product_lexemes": [
+        "coffe",
+        "tabl",
+        "fire",
+        "pit"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 10,
+      "query_text": "king poster bed",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "king",
+        "poster",
+        "bed"
+      ],
+      "product_lexemes": [
+        "poster",
+        "bed"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 11,
+      "query_text": "ombre rug",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "ombr",
+        "rug"
+      ],
+      "product_lexemes": [
+        "rug"
+      ],
+      "classes": [
+        "Area Rugs",
+        "Bath Rugs & Mats",
+        "Rug Pads"
+      ]
+    },
+    {
+      "query_id": 12,
+      "query_text": "large spoon and fork wall decor",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "larg",
+        "spoon",
+        "fork",
+        "wall",
+        "decor"
+      ],
+      "product_lexemes": [
+        "larg",
+        "spoon",
+        "fork",
+        "wall",
+        "decor"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 13,
+      "query_text": "outdoor privacy wall",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "patio",
+        "privaci",
+        "wall"
+      ],
+      "product_lexemes": [
+        "patio",
+        "privaci",
+        "wall"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 14,
+      "query_text": "beds that have leds",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "bed",
+        "led"
+      ],
+      "product_lexemes": [
+        "bed",
+        "led"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 17,
+      "query_text": "closet storage with zipper",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "closet",
+        "storag",
+        "zipper"
+      ],
+      "product_lexemes": [
+        "closet",
+        "storag"
+      ],
+      "classes": [
+        "Closet Storage & Organization"
+      ]
+    },
+    {
+      "query_id": 18,
+      "query_text": "chrome bathroom 4 light vanity light",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "chrome",
+        "bathroom",
+        "4",
+        "light",
+        "vaniti"
+      ],
+      "product_lexemes": [
+        "bathroom",
+        "4",
+        "light",
+        "vaniti"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 20,
+      "query_text": "foutains with brick look",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "foutain",
+        "brick",
+        "look"
+      ],
+      "product_lexemes": [
+        "foutain",
+        "look"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 22,
+      "query_text": "light and navy blue decorative pillow",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "light",
+        "navi",
+        "blue",
+        "decor",
+        "pillow"
+      ],
+      "product_lexemes": [
+        "light",
+        "decor",
+        "pillow"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 24,
+      "query_text": "wood coffee table set by storage",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "wood",
+        "coffe",
+        "tabl",
+        "set",
+        "storag"
+      ],
+      "product_lexemes": [
+        "coffe",
+        "tabl",
+        "set",
+        "storag"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 25,
+      "query_text": "sunflower",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "sunflow"
+      ],
+      "product_lexemes": [
+        "sunflow"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 26,
+      "query_text": "leather chairs",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "leather",
+        "chair"
+      ],
+      "product_lexemes": [
+        "chair"
+      ],
+      "classes": [
+        "Accent Chairs",
+        "Adirondack Chairs",
+        "Chair Accessories",
+        "Classroom Chairs",
+        "Commercial Office Chairs",
+        "Dining Chairs",
+        "Folding Chairs",
+        "Game Chairs",
+        "Kids Chairs",
+        "Lawn and Beach Chairs",
+        "Massage Chairs",
+        "Office Chairs",
+        "Patio Dining Chairs",
+        "Patio Lounge Chairs",
+        "Reception Seating Chairs",
+        "Rocking Chairs",
+        "Stackable Chairs",
+        "Teen Desk Chairs",
+        "Waiting Room Chairs"
+      ]
+    },
+    {
+      "query_id": 27,
+      "query_text": "outdoor welcome rug",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "patio",
+        "welcom",
+        "rug"
+      ],
+      "product_lexemes": [
+        "patio",
+        "welcom",
+        "rug"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 28,
+      "query_text": "rooster decor",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "rooster",
+        "decor"
+      ],
+      "product_lexemes": [
+        "rooster",
+        "decor"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 29,
+      "query_text": "bathroom vanity knobs",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "bathroom",
+        "vaniti",
+        "knob"
+      ],
+      "product_lexemes": [
+        "bathroom",
+        "vaniti",
+        "knob"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 30,
+      "query_text": "3 1/2 inch drawer pull",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "3",
+        "1/2",
+        "inch",
+        "drawer",
+        "pull"
+      ],
+      "product_lexemes": [
+        "3",
+        "1/2",
+        "inch",
+        "drawer",
+        "pull"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 33,
+      "query_text": "non slip shower floor tile",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "non",
+        "slip",
+        "shower",
+        "floor",
+        "tile"
+      ],
+      "product_lexemes": [
+        "slip",
+        "shower",
+        "floor",
+        "tile"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 34,
+      "query_text": "bar stool with backrest",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "bar",
+        "stool",
+        "backrest"
+      ],
+      "product_lexemes": [
+        "bar",
+        "stool",
+        "backrest"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 35,
+      "query_text": "enclosed shoe rack",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "enclos",
+        "shoe",
+        "rack"
+      ],
+      "product_lexemes": [
+        "enclos",
+        "shoe",
+        "rack"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 36,
+      "query_text": "laundry basket with wheels",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "laundri",
+        "basket",
+        "wheel"
+      ],
+      "product_lexemes": [
+        "laundri",
+        "basket"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 37,
+      "query_text": "bar stool 24 inches height",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "bar",
+        "stool",
+        "24",
+        "inch",
+        "height"
+      ],
+      "product_lexemes": [
+        "bar",
+        "stool",
+        "24",
+        "inch",
+        "height"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 39,
+      "query_text": "door jewelry organizer",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "door",
+        "jewelri",
+        "organ"
+      ],
+      "product_lexemes": [
+        "door",
+        "jewelri",
+        "organ"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 40,
+      "query_text": "elegant executive chair",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "eleg",
+        "execut",
+        "chair"
+      ],
+      "product_lexemes": [
+        "eleg",
+        "execut",
+        "chair"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 41,
+      "query_text": "closet pull out valet rod",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "closet",
+        "pull",
+        "valet",
+        "rod"
+      ],
+      "product_lexemes": [
+        "closet",
+        "pull",
+        "valet",
+        "rod"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 43,
+      "query_text": "solid teak end table",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "solid",
+        "teak",
+        "end",
+        "tabl"
+      ],
+      "product_lexemes": [
+        "end",
+        "tabl"
+      ],
+      "classes": [
+        "End Tables"
+      ]
+    },
+    {
+      "query_id": 44,
+      "query_text": "chrome shower head and valve",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "chrome",
+        "shower",
+        "head",
+        "valv"
+      ],
+      "product_lexemes": [
+        "shower",
+        "head",
+        "valv"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 45,
+      "query_text": "70s inspired furniture",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "70s",
+        "inspir",
+        "furnitur"
+      ],
+      "product_lexemes": [
+        "70s",
+        "furnitur"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 46,
+      "query_text": "beach blue headboard",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "beach",
+        "blue",
+        "headboard"
+      ],
+      "product_lexemes": [
+        "beach",
+        "headboard"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 50,
+      "query_text": "tufted chair with gold legs",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "tuft",
+        "chair",
+        "gold",
+        "leg"
+      ],
+      "product_lexemes": [
+        "chair"
+      ],
+      "classes": [
+        "Accent Chairs",
+        "Adirondack Chairs",
+        "Chair Accessories",
+        "Classroom Chairs",
+        "Commercial Office Chairs",
+        "Dining Chairs",
+        "Folding Chairs",
+        "Game Chairs",
+        "Kids Chairs",
+        "Lawn and Beach Chairs",
+        "Massage Chairs",
+        "Office Chairs",
+        "Patio Dining Chairs",
+        "Patio Lounge Chairs",
+        "Reception Seating Chairs",
+        "Rocking Chairs",
+        "Stackable Chairs",
+        "Teen Desk Chairs",
+        "Waiting Room Chairs"
+      ]
+    },
+    {
+      "query_id": 54,
+      "query_text": "wayfair sleep zippered",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "wayfair",
+        "sleep",
+        "zipper"
+      ],
+      "product_lexemes": [
+        "wayfair",
+        "sleep"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 58,
+      "query_text": "medium size chandelier",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "medium",
+        "size",
+        "chandeli"
+      ],
+      "product_lexemes": [
+        "size",
+        "chandeli"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 59,
+      "query_text": "broadway lever",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "broadway",
+        "lever"
+      ],
+      "product_lexemes": [
+        "broadway",
+        "lever"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 62,
+      "query_text": "7qt slow cooker",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "7qt",
+        "slow",
+        "cooker"
+      ],
+      "product_lexemes": [
+        "7qt",
+        "slow",
+        "cooker"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 63,
+      "query_text": "monthly calendar",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "month",
+        "calendar"
+      ],
+      "product_lexemes": [
+        "month",
+        "calendar"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 65,
+      "query_text": "gnome fairy garden",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "gnome",
+        "fairi",
+        "garden"
+      ],
+      "product_lexemes": [
+        "gnome",
+        "fairi",
+        "garden"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 68,
+      "query_text": "nautical platters",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "nautic",
+        "platter"
+      ],
+      "product_lexemes": [
+        "platter"
+      ],
+      "classes": [
+        "Serving Dishes & Platters"
+      ]
+    },
+    {
+      "query_id": 69,
+      "query_text": "wall sconce with usb port",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "wall",
+        "sconc",
+        "usb",
+        "port"
+      ],
+      "product_lexemes": [
+        "wall",
+        "sconc",
+        "usb",
+        "port"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 71,
+      "query_text": "infant girl crib bedding",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "infant",
+        "girl",
+        "crib",
+        "bed"
+      ],
+      "product_lexemes": [
+        "infant",
+        "girl",
+        "crib",
+        "bed"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 72,
+      "query_text": "fold in half table",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "fold",
+        "half",
+        "tabl"
+      ],
+      "product_lexemes": [
+        "fold",
+        "tabl"
+      ],
+      "classes": [
+        "Folding Tables"
+      ]
+    },
+    {
+      "query_id": 80,
+      "query_text": "7 draw white dresser",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "7",
+        "draw",
+        "white",
+        "dresser"
+      ],
+      "product_lexemes": [
+        "7",
+        "draw",
+        "dresser"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 81,
+      "query_text": "orren ellis l shape desk",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "orren",
+        "elli",
+        "l",
+        "shape",
+        "desk"
+      ],
+      "product_lexemes": [
+        "orren",
+        "elli",
+        "desk"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 82,
+      "query_text": "bathroom vanity with counter space",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "bathroom",
+        "vaniti",
+        "counter",
+        "space"
+      ],
+      "product_lexemes": [
+        "bathroom",
+        "vaniti",
+        "counter",
+        "space"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 86,
+      "query_text": "aloe vera plant pot",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "alo",
+        "vera",
+        "plant",
+        "pot"
+      ],
+      "product_lexemes": [
+        "alo",
+        "vera",
+        "plant",
+        "pot"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 91,
+      "query_text": "industrial pipe dining  table",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "industri",
+        "pipe",
+        "dine",
+        "tabl"
+      ],
+      "product_lexemes": [
+        "pipe",
+        "dine",
+        "tabl"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 93,
+      "query_text": "outdoor sectional dining",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "patio",
+        "section",
+        "dine"
+      ],
+      "product_lexemes": [
+        "patio",
+        "section",
+        "dine"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 95,
+      "query_text": "entertainment stand end table",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "entertain",
+        "stand",
+        "end",
+        "tabl"
+      ],
+      "product_lexemes": [
+        "entertain",
+        "stand",
+        "end",
+        "tabl"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 96,
+      "query_text": "bar room wall decor",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "bar",
+        "wall",
+        "decor"
+      ],
+      "product_lexemes": [
+        "bar",
+        "wall",
+        "decor"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 100,
+      "query_text": "tufted upholstered bed diamond",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "tuft",
+        "upholst",
+        "bed",
+        "diamond"
+      ],
+      "product_lexemes": [
+        "bed"
+      ],
+      "classes": [
+        "Adjustable Beds",
+        "Bed Accessories",
+        "Bed Frames",
+        "Bed Skirts",
+        "Bedding Accessories",
+        "Bedding Sets",
+        "Beds",
+        "Cat Beds",
+        "Crib Bedding Accessories",
+        "Crib Bedding Sets",
+        "Daybeds & Guest Beds",
+        "Dog Beds & Mats",
+        "Kids Beds",
+        "Standard Bed Pillows",
+        "Teen Bedding",
+        "Teen Beds",
+        "Toddler Bedding"
+      ]
+    },
+    {
+      "query_id": 102,
+      "query_text": "flamingo",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "flamingo"
+      ],
+      "product_lexemes": [
+        "flamingo"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 103,
+      "query_text": "kitchen anti fatigue mats",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "kitchen",
+        "anti",
+        "fatigu",
+        "mat"
+      ],
+      "product_lexemes": [
+        "kitchen",
+        "mat"
+      ],
+      "classes": [
+        "Kitchen Mats"
+      ]
+    },
+    {
+      "query_id": 104,
+      "query_text": "flour and sugar containers",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "flour",
+        "sugar",
+        "contain"
+      ],
+      "product_lexemes": [
+        "flour",
+        "sugar",
+        "contain"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 105,
+      "query_text": "outdoor movie screen",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "patio",
+        "movi",
+        "screen"
+      ],
+      "product_lexemes": [
+        "patio",
+        "movi",
+        "screen"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 106,
+      "query_text": "bed risers",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "bed",
+        "riser"
+      ],
+      "product_lexemes": [
+        "bed",
+        "riser"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 107,
+      "query_text": "front porch furniture sets",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "front",
+        "porch",
+        "furnitur",
+        "set"
+      ],
+      "product_lexemes": [
+        "porch",
+        "furnitur",
+        "set"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 108,
+      "query_text": "ayesha curry kitchen",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "ayesha",
+        "curri",
+        "kitchen"
+      ],
+      "product_lexemes": [
+        "ayesha",
+        "curri",
+        "kitchen"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 109,
+      "query_text": "hillsby oriental rug",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "hillsbi",
+        "orient",
+        "rug"
+      ],
+      "product_lexemes": [
+        "hillsbi",
+        "rug"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 111,
+      "query_text": "delta trinsic",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "delta",
+        "trinsic"
+      ],
+      "product_lexemes": [
+        "delta",
+        "trinsic"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 112,
+      "query_text": "pineapple",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "pineappl"
+      ],
+      "product_lexemes": [
+        "pineappl"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 113,
+      "query_text": "led light strip",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "led",
+        "light",
+        "strip"
+      ],
+      "product_lexemes": [
+        "led",
+        "light",
+        "strip"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 115,
+      "query_text": "peacock",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "peacock"
+      ],
+      "product_lexemes": [
+        "peacock"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 117,
+      "query_text": "tall storage cabinet",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "tall",
+        "storag",
+        "cabinet"
+      ],
+      "product_lexemes": [
+        "tall",
+        "storag",
+        "cabinet"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 118,
+      "query_text": "body pillow case",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "bodi",
+        "pillow",
+        "case"
+      ],
+      "product_lexemes": [
+        "pillow",
+        "case"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 119,
+      "query_text": "welcome sign",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "welcom",
+        "sign"
+      ],
+      "product_lexemes": [
+        "welcom",
+        "sign"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 120,
+      "query_text": "zodiac pillow",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "zodiac",
+        "pillow"
+      ],
+      "product_lexemes": [
+        "zodiac",
+        "pillow"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 121,
+      "query_text": "upholstered bed",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "upholst",
+        "bed"
+      ],
+      "product_lexemes": [
+        "bed"
+      ],
+      "classes": [
+        "Adjustable Beds",
+        "Bed Accessories",
+        "Bed Frames",
+        "Bed Skirts",
+        "Bedding Accessories",
+        "Bedding Sets",
+        "Beds",
+        "Cat Beds",
+        "Crib Bedding Accessories",
+        "Crib Bedding Sets",
+        "Daybeds & Guest Beds",
+        "Dog Beds & Mats",
+        "Kids Beds",
+        "Standard Bed Pillows",
+        "Teen Bedding",
+        "Teen Beds",
+        "Toddler Bedding"
+      ]
+    },
+    {
+      "query_id": 122,
+      "query_text": "king size bed",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "king",
+        "size",
+        "bed"
+      ],
+      "product_lexemes": [
+        "size",
+        "bed"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 123,
+      "query_text": "entrance table",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "entranc",
+        "tabl"
+      ],
+      "product_lexemes": [
+        "entranc",
+        "tabl"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 124,
+      "query_text": "unique coffee tables",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "uniqu",
+        "coffe",
+        "tabl"
+      ],
+      "product_lexemes": [
+        "uniqu",
+        "coffe",
+        "tabl"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 126,
+      "query_text": "leather dining chairs",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "leather",
+        "dine",
+        "chair"
+      ],
+      "product_lexemes": [
+        "dine",
+        "chair"
+      ],
+      "classes": [
+        "Dining Chairs",
+        "Patio Dining Chairs"
+      ]
+    },
+    {
+      "query_id": 127,
+      "query_text": "wine bar",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "wine",
+        "bar"
+      ],
+      "product_lexemes": [
+        "wine",
+        "bar"
+      ],
+      "classes": [
+        "Bar & Wine Tools"
+      ]
+    },
+    {
+      "query_id": 128,
+      "query_text": "block coffee table",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "block",
+        "coffe",
+        "tabl"
+      ],
+      "product_lexemes": [
+        "coffe",
+        "tabl"
+      ],
+      "classes": [
+        "Coffee & Cocktail Tables",
+        "Stationery & Coffee Table Books"
+      ]
+    },
+    {
+      "query_id": 129,
+      "query_text": "wainscoting ideas",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "wainscot",
+        "idea"
+      ],
+      "product_lexemes": [
+        "wainscot",
+        "idea"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 130,
+      "query_text": "entertainment console",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "entertain",
+        "consol"
+      ],
+      "product_lexemes": [
+        "entertain",
+        "consol"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 131,
+      "query_text": "kids chair",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "kid",
+        "chair"
+      ],
+      "product_lexemes": [
+        "kid",
+        "chair"
+      ],
+      "classes": [
+        "Kids Chairs"
+      ]
+    },
+    {
+      "query_id": 132,
+      "query_text": "farmhouse cabinet",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "farmhous",
+        "cabinet"
+      ],
+      "product_lexemes": [
+        "cabinet"
+      ],
+      "classes": [
+        "Accent Chests / Cabinets",
+        "Cabinet Organization",
+        "Cabinet and Drawer Accessories",
+        "Cabinet and Drawer Backplates",
+        "Cabinet and Drawer Knobs",
+        "Cabinet and Drawer Pulls",
+        "China Cabinets",
+        "Dartboards And Cabinets",
+        "Filing Cabinets",
+        "Garage Storage Cabinets",
+        "Medicine Cabinets",
+        "Office Storage Cabinets",
+        "Pantry Cabinets",
+        "Tool Cabinets",
+        "Under Cabinet Lighting"
+      ]
+    },
+    {
+      "query_id": 133,
+      "query_text": "outdoor light fixtures",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "patio",
+        "light",
+        "fixtur"
+      ],
+      "product_lexemes": [
+        "patio",
+        "light",
+        "fixtur"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 135,
+      "query_text": "low profile loveseat recliner",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "low",
+        "profil",
+        "loveseat",
+        "reclin"
+      ],
+      "product_lexemes": [
+        "profil",
+        "loveseat",
+        "reclin"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 137,
+      "query_text": "orren ellis l shaped desk",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "orren",
+        "elli",
+        "l",
+        "shape",
+        "desk"
+      ],
+      "product_lexemes": [
+        "orren",
+        "elli",
+        "desk"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 138,
+      "query_text": "glass doors for bath",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "glass",
+        "door",
+        "bath"
+      ],
+      "product_lexemes": [
+        "door",
+        "bath"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 142,
+      "query_text": "kitchen wooden stand",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "kitchen",
+        "wood",
+        "stand"
+      ],
+      "product_lexemes": [
+        "kitchen",
+        "stand"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 144,
+      "query_text": "rug plum",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "rug",
+        "plum"
+      ],
+      "product_lexemes": [
+        "rug"
+      ],
+      "classes": [
+        "Area Rugs",
+        "Bath Rugs & Mats",
+        "Rug Pads"
+      ]
+    },
+    {
+      "query_id": 145,
+      "query_text": "liberty hardware francisco",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "liberti",
+        "hardwar",
+        "francisco"
+      ],
+      "product_lexemes": [
+        "liberti",
+        "hardwar",
+        "francisco"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 147,
+      "query_text": "drum picture",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "drum",
+        "pictur"
+      ],
+      "product_lexemes": [
+        "pictur"
+      ],
+      "classes": [
+        "Picture & Memory Albums",
+        "Picture Frames"
+      ]
+    },
+    {
+      "query_id": 148,
+      "query_text": "industrial",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "industri"
+      ],
+      "product_lexemes": [],
+      "classes": []
+    },
+    {
+      "query_id": 149,
+      "query_text": "mid century modern",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "mid",
+        "centuri",
+        "modern"
+      ],
+      "product_lexemes": [],
+      "classes": []
+    },
+    {
+      "query_id": 150,
+      "query_text": "dumbbells",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "dumbbel"
+      ],
+      "product_lexemes": [
+        "dumbbel"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 151,
+      "query_text": "leather chair",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "leather",
+        "chair"
+      ],
+      "product_lexemes": [
+        "chair"
+      ],
+      "classes": [
+        "Accent Chairs",
+        "Adirondack Chairs",
+        "Chair Accessories",
+        "Classroom Chairs",
+        "Commercial Office Chairs",
+        "Dining Chairs",
+        "Folding Chairs",
+        "Game Chairs",
+        "Kids Chairs",
+        "Lawn and Beach Chairs",
+        "Massage Chairs",
+        "Office Chairs",
+        "Patio Dining Chairs",
+        "Patio Lounge Chairs",
+        "Reception Seating Chairs",
+        "Rocking Chairs",
+        "Stackable Chairs",
+        "Teen Desk Chairs",
+        "Waiting Room Chairs"
+      ]
+    },
+    {
+      "query_id": 152,
+      "query_text": "wishbone chair",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "wishbon",
+        "chair"
+      ],
+      "product_lexemes": [
+        "wishbon",
+        "chair"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 153,
+      "query_text": "bohemian",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "bohemian"
+      ],
+      "product_lexemes": [],
+      "classes": []
+    },
+    {
+      "query_id": 155,
+      "query_text": "floating bed",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "float",
+        "bed"
+      ],
+      "product_lexemes": [
+        "float",
+        "bed"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 156,
+      "query_text": "papasan chair frame only",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "papasan",
+        "chair",
+        "frame"
+      ],
+      "product_lexemes": [
+        "papasan",
+        "chair",
+        "frame"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 157,
+      "query_text": "velvet chaise",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "velvet",
+        "chais"
+      ],
+      "product_lexemes": [
+        "chais"
+      ],
+      "classes": [
+        "Indoor Chaise Lounges",
+        "Patio Chaise Lounges"
+      ]
+    },
+    {
+      "query_id": 158,
+      "query_text": "led nightstand",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "led",
+        "nightstand"
+      ],
+      "product_lexemes": [
+        "led",
+        "nightstand"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 159,
+      "query_text": "meditation",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "medit"
+      ],
+      "product_lexemes": [
+        "medit"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 160,
+      "query_text": "marble",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "marbl"
+      ],
+      "product_lexemes": [],
+      "classes": []
+    },
+    {
+      "query_id": 161,
+      "query_text": "accent chair recliner",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "accent",
+        "chair",
+        "reclin"
+      ],
+      "product_lexemes": [
+        "accent",
+        "chair",
+        "reclin"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 162,
+      "query_text": "turquoise chair",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "turquois",
+        "chair"
+      ],
+      "product_lexemes": [
+        "chair"
+      ],
+      "classes": [
+        "Accent Chairs",
+        "Adirondack Chairs",
+        "Chair Accessories",
+        "Classroom Chairs",
+        "Commercial Office Chairs",
+        "Dining Chairs",
+        "Folding Chairs",
+        "Game Chairs",
+        "Kids Chairs",
+        "Lawn and Beach Chairs",
+        "Massage Chairs",
+        "Office Chairs",
+        "Patio Dining Chairs",
+        "Patio Lounge Chairs",
+        "Reception Seating Chairs",
+        "Rocking Chairs",
+        "Stackable Chairs",
+        "Teen Desk Chairs",
+        "Waiting Room Chairs"
+      ]
+    },
+    {
+      "query_id": 163,
+      "query_text": "dual monitor stand",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "dual",
+        "monitor",
+        "stand"
+      ],
+      "product_lexemes": [
+        "dual",
+        "stand"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 164,
+      "query_text": "modern outdoor furniture",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "modern",
+        "patio",
+        "furnitur"
+      ],
+      "product_lexemes": [
+        "patio",
+        "furnitur"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 165,
+      "query_text": "kitchen storage shelves",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "kitchen",
+        "storag",
+        "shelv"
+      ],
+      "product_lexemes": [
+        "kitchen",
+        "storag",
+        "shelv"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 166,
+      "query_text": "feather wall art",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "feather",
+        "wall",
+        "art"
+      ],
+      "product_lexemes": [
+        "wall",
+        "art"
+      ],
+      "classes": [
+        "Teen Wall Art",
+        "Wall Art"
+      ]
+    },
+    {
+      "query_id": 167,
+      "query_text": "camper",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "camper"
+      ],
+      "product_lexemes": [
+        "camper"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 169,
+      "query_text": "coffee bar buffet",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "coffe",
+        "bar",
+        "buffet"
+      ],
+      "product_lexemes": [
+        "coffe",
+        "bar",
+        "buffet"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 170,
+      "query_text": "zen",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "zen"
+      ],
+      "product_lexemes": [
+        "zen"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 172,
+      "query_text": "picasso",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "picasso"
+      ],
+      "product_lexemes": [
+        "picasso"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 175,
+      "query_text": "basket planter",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "basket",
+        "planter"
+      ],
+      "product_lexemes": [
+        "basket",
+        "planter"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 176,
+      "query_text": "mexican art",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "mexican",
+        "art"
+      ],
+      "product_lexemes": [
+        "mexican",
+        "art"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 177,
+      "query_text": "rustic storage cabinet",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "rustic",
+        "storag",
+        "cabinet"
+      ],
+      "product_lexemes": [
+        "storag",
+        "cabinet"
+      ],
+      "classes": [
+        "Garage Storage Cabinets",
+        "Office Storage Cabinets"
+      ]
+    },
+    {
+      "query_id": 178,
+      "query_text": "almost heaven sauna",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "almost",
+        "heaven",
+        "sauna"
+      ],
+      "product_lexemes": [
+        "almost",
+        "heaven",
+        "sauna"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 180,
+      "query_text": "outdoor lounge cushions",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "patio",
+        "loung",
+        "cushion"
+      ],
+      "product_lexemes": [
+        "patio",
+        "loung",
+        "cushion"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 181,
+      "query_text": "e12/candelabra",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "e12/candelabra"
+      ],
+      "product_lexemes": [
+        "e12/candelabra"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 182,
+      "query_text": "penny round tile",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "penni",
+        "round",
+        "tile"
+      ],
+      "product_lexemes": [
+        "tile"
+      ],
+      "classes": [
+        "Accent Tiles",
+        "Carpet Tile",
+        "Ceiling Tiles",
+        "Floor & Wall Tile",
+        "Outdoor Deck Tiles",
+        "Peel and Stick Backsplash Tile",
+        "Tile Trims"
+      ]
+    },
+    {
+      "query_id": 183,
+      "query_text": "farmhouse bread box",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "farmhous",
+        "bread",
+        "box"
+      ],
+      "product_lexemes": [
+        "bread",
+        "box"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 184,
+      "query_text": "sugar canister",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "sugar",
+        "canist"
+      ],
+      "product_lexemes": [
+        "sugar",
+        "canist"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 185,
+      "query_text": "lunch bag",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "lunch",
+        "bag"
+      ],
+      "product_lexemes": [
+        "lunch",
+        "bag"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 188,
+      "query_text": "bedroom wall decor floral, multicolored with some teal (prints)",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "bedroom",
+        "wall",
+        "decor",
+        "floral",
+        "multicolor",
+        "teal",
+        "print"
+      ],
+      "product_lexemes": [
+        "bedroom",
+        "wall",
+        "decor",
+        "floral"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 189,
+      "query_text": "big basket for dirty cloths",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "big",
+        "basket",
+        "dirti",
+        "cloth"
+      ],
+      "product_lexemes": [
+        "big",
+        "basket",
+        "dirti",
+        "cloth"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 190,
+      "query_text": "benjiamino faux leather power lift chair",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "benjiamino",
+        "faux",
+        "leather",
+        "power",
+        "lift",
+        "chair"
+      ],
+      "product_lexemes": [
+        "benjiamino",
+        "faux",
+        "lift",
+        "chair"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 197,
+      "query_text": "desk for kids tjat ate 10 year old",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "desk",
+        "kid",
+        "tjat",
+        "ate",
+        "10",
+        "year",
+        "old"
+      ],
+      "product_lexemes": [
+        "desk",
+        "kid",
+        "tjat",
+        "ate",
+        "10",
+        "year",
+        "old"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 198,
+      "query_text": "cake plates with tops",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "cake",
+        "plate",
+        "top"
+      ],
+      "product_lexemes": [
+        "cake",
+        "plate",
+        "top"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 202,
+      "query_text": "full mattress padded liner",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "full",
+        "mattress",
+        "pad",
+        "liner"
+      ],
+      "product_lexemes": [
+        "mattress",
+        "pad",
+        "liner"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 203,
+      "query_text": "ge top loading washer 4.5",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "ge",
+        "top",
+        "load",
+        "washer",
+        "4.5"
+      ],
+      "product_lexemes": [
+        "ge",
+        "top",
+        "load",
+        "washer",
+        "4.5"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 204,
+      "query_text": "fleur de lis living candle wall sconce bronze",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "fleur",
+        "de",
+        "lis",
+        "live",
+        "candl",
+        "wall",
+        "sconc",
+        "bronz"
+      ],
+      "product_lexemes": [
+        "fleur",
+        "de",
+        "lis",
+        "live",
+        "candl",
+        "wall",
+        "sconc"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 205,
+      "query_text": "ines shag rug w003096809",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "ine",
+        "shag",
+        "rug",
+        "w003096809"
+      ],
+      "product_lexemes": [
+        "ine",
+        "shag",
+        "rug",
+        "w003096809"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 210,
+      "query_text": "love seat wide faux leather tuxedo arm sofa",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "love",
+        "seat",
+        "wide",
+        "faux",
+        "leather",
+        "tuxedo",
+        "arm",
+        "sofa"
+      ],
+      "product_lexemes": [
+        "love",
+        "seat",
+        "wide",
+        "faux",
+        "tuxedo",
+        "sofa"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 215,
+      "query_text": "king adjustable bed including mattress",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "king",
+        "adjust",
+        "bed",
+        "includ",
+        "mattress"
+      ],
+      "product_lexemes": [
+        "adjust",
+        "bed",
+        "includ",
+        "mattress"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 216,
+      "query_text": "music plug wall plate",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "music",
+        "plug",
+        "wall",
+        "plate"
+      ],
+      "product_lexemes": [
+        "music",
+        "wall",
+        "plate"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 220,
+      "query_text": "sheets for twinxl",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "sheet",
+        "twinxl"
+      ],
+      "product_lexemes": [
+        "sheet",
+        "twinxl"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 221,
+      "query_text": "small space dining table and chairs sets",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "small",
+        "space",
+        "dine",
+        "tabl",
+        "chair",
+        "set"
+      ],
+      "product_lexemes": [
+        "space",
+        "dine",
+        "tabl",
+        "chair",
+        "set"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 222,
+      "query_text": "small loving roomtables",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "small",
+        "love",
+        "roomtabl"
+      ],
+      "product_lexemes": [
+        "love",
+        "roomtabl"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 224,
+      "query_text": "twin over full bunk beds cool desins",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "twin",
+        "full",
+        "bunk",
+        "bed",
+        "cool",
+        "desin"
+      ],
+      "product_lexemes": [
+        "bunk",
+        "bed",
+        "cool",
+        "desin"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 226,
+      "query_text": "power lift chair",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "power",
+        "lift",
+        "chair"
+      ],
+      "product_lexemes": [
+        "lift",
+        "chair"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 227,
+      "query_text": "owl",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "owl"
+      ],
+      "product_lexemes": [
+        "owl"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 228,
+      "query_text": "bee",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "bee"
+      ],
+      "product_lexemes": [
+        "bee"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 229,
+      "query_text": "waterfall faucet",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "waterfal",
+        "faucet"
+      ],
+      "product_lexemes": [
+        "waterfal",
+        "faucet"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 230,
+      "query_text": "gold",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "gold"
+      ],
+      "product_lexemes": [],
+      "classes": []
+    },
+    {
+      "query_id": 231,
+      "query_text": "anti fatigue mat",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "anti",
+        "fatigu",
+        "mat"
+      ],
+      "product_lexemes": [
+        "mat"
+      ],
+      "classes": [
+        "Bath Rugs & Mats",
+        "Dog Beds & Mats",
+        "Kitchen Mats",
+        "Nap Mats & Baby Playmats"
+      ]
+    },
+    {
+      "query_id": 232,
+      "query_text": "storage dresser",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "storag",
+        "dresser"
+      ],
+      "product_lexemes": [
+        "storag",
+        "dresser"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 233,
+      "query_text": "kelly clarkson light fixtures",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "kelli",
+        "clarkson",
+        "light",
+        "fixtur"
+      ],
+      "product_lexemes": [
+        "kelli",
+        "clarkson",
+        "light",
+        "fixtur"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 234,
+      "query_text": "artificial orchid arrangement",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "artifici",
+        "orchid",
+        "arrang"
+      ],
+      "product_lexemes": [
+        "artifici",
+        "orchid",
+        "arrang"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 235,
+      "query_text": "bathroom wastebasket",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "bathroom",
+        "wastebasket"
+      ],
+      "product_lexemes": [
+        "bathroom",
+        "wastebasket"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 236,
+      "query_text": "3 piece rug set with runners",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "3",
+        "piec",
+        "rug",
+        "set",
+        "runner"
+      ],
+      "product_lexemes": [
+        "3",
+        "piec",
+        "rug",
+        "set"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 238,
+      "query_text": "outdoor seat/back cushion",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "patio",
+        "seat/back",
+        "cushion"
+      ],
+      "product_lexemes": [
+        "patio",
+        "seat/back",
+        "cushion"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 239,
+      "query_text": "bathroom single faucet",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "bathroom",
+        "singl",
+        "faucet"
+      ],
+      "product_lexemes": [
+        "bathroom",
+        "singl",
+        "faucet"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 240,
+      "query_text": "eiffel tower wall art",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "eiffel",
+        "tower",
+        "wall",
+        "art"
+      ],
+      "product_lexemes": [
+        "eiffel",
+        "tower",
+        "wall",
+        "art"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 241,
+      "query_text": "decorative wall clocks",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "decor",
+        "wall",
+        "clock"
+      ],
+      "product_lexemes": [
+        "decor",
+        "wall",
+        "clock"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 242,
+      "query_text": "accent leather chair",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "accent",
+        "leather",
+        "chair"
+      ],
+      "product_lexemes": [
+        "accent",
+        "chair"
+      ],
+      "classes": [
+        "Accent Chairs"
+      ]
+    },
+    {
+      "query_id": 243,
+      "query_text": "indoor multi tiered plant stand",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "indoor",
+        "multi",
+        "tier",
+        "plant",
+        "stand"
+      ],
+      "product_lexemes": [
+        "indoor",
+        "multi",
+        "plant",
+        "stand"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 244,
+      "query_text": "pull out sleeper loveseat",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "pull",
+        "sleeper",
+        "loveseat"
+      ],
+      "product_lexemes": [
+        "pull",
+        "sleeper",
+        "loveseat"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 245,
+      "query_text": "anchor decor",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "anchor",
+        "decor"
+      ],
+      "product_lexemes": [
+        "anchor",
+        "decor"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 246,
+      "query_text": "clear shower curtain",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "clear",
+        "shower",
+        "curtain"
+      ],
+      "product_lexemes": [
+        "shower",
+        "curtain"
+      ],
+      "classes": [
+        "Shower Curtain Hooks and Accessories",
+        "Shower Curtain Rods",
+        "Shower Curtains"
+      ]
+    },
+    {
+      "query_id": 247,
+      "query_text": "beaded curtains",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "bead",
+        "curtain"
+      ],
+      "product_lexemes": [
+        "curtain"
+      ],
+      "classes": [
+        "Curtain Hardware & Accessories",
+        "Curtains & Drapes",
+        "Shower Curtain Hooks and Accessories",
+        "Shower Curtain Rods",
+        "Shower Curtains",
+        "Valances & Kitchen Curtains"
+      ]
+    },
+    {
+      "query_id": 248,
+      "query_text": "surge protector",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "surg",
+        "protector"
+      ],
+      "product_lexemes": [
+        "surg",
+        "protector"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 249,
+      "query_text": "bistro table and chairs",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "bistro",
+        "tabl",
+        "chair"
+      ],
+      "product_lexemes": [
+        "bistro",
+        "tabl",
+        "chair"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 250,
+      "query_text": "multi color rug",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "multi",
+        "color",
+        "rug"
+      ],
+      "product_lexemes": [
+        "multi",
+        "color",
+        "rug"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 251,
+      "query_text": "coffee container",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "coffe",
+        "contain"
+      ],
+      "product_lexemes": [
+        "coffe",
+        "contain"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 252,
+      "query_text": "accent chairs living room",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "accent",
+        "chair",
+        "live"
+      ],
+      "product_lexemes": [
+        "accent",
+        "chair",
+        "live"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 253,
+      "query_text": "antique brass faucet",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "antiqu",
+        "brass",
+        "faucet"
+      ],
+      "product_lexemes": [
+        "faucet"
+      ],
+      "classes": [
+        "Bathroom Sink Faucets",
+        "Bidet Faucets",
+        "Kitchen Faucets",
+        "Shower Faucets & Systems",
+        "Tub Faucets"
+      ]
+    },
+    {
+      "query_id": 254,
+      "query_text": "comfortable accent chair",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "comfort",
+        "accent",
+        "chair"
+      ],
+      "product_lexemes": [
+        "comfort",
+        "accent",
+        "chair"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 255,
+      "query_text": "desk and chair set",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "desk",
+        "chair",
+        "set"
+      ],
+      "product_lexemes": [
+        "desk",
+        "chair",
+        "set"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 256,
+      "query_text": "high weight capacity bunk beds",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "high",
+        "weight",
+        "capac",
+        "bunk",
+        "bed"
+      ],
+      "product_lexemes": [
+        "weight",
+        "capac",
+        "bunk",
+        "bed"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 257,
+      "query_text": "living room coffee table sets",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "live",
+        "coffe",
+        "tabl",
+        "set"
+      ],
+      "product_lexemes": [
+        "live",
+        "coffe",
+        "tabl",
+        "set"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 258,
+      "query_text": "breakfast bar table",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "breakfast",
+        "bar",
+        "tabl"
+      ],
+      "product_lexemes": [
+        "breakfast",
+        "bar",
+        "tabl"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 260,
+      "query_text": "retractable side awning",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "retract",
+        "side",
+        "awn"
+      ],
+      "product_lexemes": [
+        "side",
+        "awn"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 261,
+      "query_text": "semi flush foyer light",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "semi",
+        "flush",
+        "foyer",
+        "light"
+      ],
+      "product_lexemes": [
+        "flush",
+        "foyer",
+        "light"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 262,
+      "query_text": "bathroom freestanding cabinet",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "bathroom",
+        "freestand",
+        "cabinet"
+      ],
+      "product_lexemes": [
+        "bathroom",
+        "cabinet"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 263,
+      "query_text": "small curtain rods",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "small",
+        "curtain",
+        "rod"
+      ],
+      "product_lexemes": [
+        "curtain",
+        "rod"
+      ],
+      "classes": [
+        "Shower Curtain Rods"
+      ]
+    },
+    {
+      "query_id": 264,
+      "query_text": "cortez pillow",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "cortez",
+        "pillow"
+      ],
+      "product_lexemes": [
+        "cortez",
+        "pillow"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 270,
+      "query_text": "edge chair mat",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "edg",
+        "chair",
+        "mat"
+      ],
+      "product_lexemes": [
+        "chair",
+        "mat"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 275,
+      "query_text": "hinged square ottoman",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "hing",
+        "squar",
+        "ottoman"
+      ],
+      "product_lexemes": [
+        "hing",
+        "ottoman"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 277,
+      "query_text": "barstool patio sets",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "barstool",
+        "patio",
+        "set"
+      ],
+      "product_lexemes": [
+        "barstool",
+        "patio",
+        "set"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 278,
+      "query_text": "parakeet toy",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "parakeet",
+        "toy"
+      ],
+      "product_lexemes": [
+        "parakeet",
+        "toy"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 285,
+      "query_text": "48\" sliding single track , barn door for laundry",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "48",
+        "slide",
+        "singl",
+        "track",
+        "barn",
+        "door",
+        "laundri"
+      ],
+      "product_lexemes": [
+        "48",
+        "slide",
+        "singl",
+        "track",
+        "barn",
+        "door",
+        "laundri"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 287,
+      "query_text": "cover set for outdoor furniture",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "cover",
+        "set",
+        "patio",
+        "furnitur"
+      ],
+      "product_lexemes": [
+        "cover",
+        "set",
+        "patio",
+        "furnitur"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 289,
+      "query_text": "coma inducer comforter king set",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "coma",
+        "induc",
+        "comfort",
+        "king",
+        "set"
+      ],
+      "product_lexemes": [
+        "coma",
+        "induc",
+        "comfort",
+        "set"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 291,
+      "query_text": "front door cabinet with doors",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "front",
+        "door",
+        "cabinet"
+      ],
+      "product_lexemes": [
+        "door",
+        "cabinet"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 292,
+      "query_text": "decorative white pillow",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "decor",
+        "white",
+        "pillow"
+      ],
+      "product_lexemes": [
+        "decor",
+        "pillow"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 293,
+      "query_text": "wood floor protector mat",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "wood",
+        "floor",
+        "protector",
+        "mat"
+      ],
+      "product_lexemes": [
+        "floor",
+        "protector",
+        "mat"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 295,
+      "query_text": "end table between recliners",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "end",
+        "tabl",
+        "reclin"
+      ],
+      "product_lexemes": [
+        "end",
+        "tabl",
+        "reclin"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 297,
+      "query_text": "seat cushions desk",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "seat",
+        "cushion",
+        "desk"
+      ],
+      "product_lexemes": [
+        "seat",
+        "cushion",
+        "desk"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 298,
+      "query_text": "small woven pouf",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "small",
+        "woven",
+        "pouf"
+      ],
+      "product_lexemes": [
+        "pouf"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 302,
+      "query_text": "mattress foam topper queen",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "mattress",
+        "foam",
+        "topper",
+        "queen"
+      ],
+      "product_lexemes": [
+        "mattress",
+        "foam",
+        "topper"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 303,
+      "query_text": "hawaii vintage art",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "hawaii",
+        "vintag",
+        "art"
+      ],
+      "product_lexemes": [
+        "hawaii",
+        "art"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 305,
+      "query_text": "ligth bulb",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "ligth",
+        "bulb"
+      ],
+      "product_lexemes": [
+        "ligth",
+        "bulb"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 307,
+      "query_text": "real touch roses floral arrangements in glass vase",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "real",
+        "touch",
+        "rose",
+        "floral",
+        "arrang",
+        "glass",
+        "vase"
+      ],
+      "product_lexemes": [
+        "real",
+        "touch",
+        "floral",
+        "arrang",
+        "vase"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 312,
+      "query_text": "coat rack for bedroom",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "coat",
+        "rack",
+        "bedroom"
+      ],
+      "product_lexemes": [
+        "coat",
+        "rack",
+        "bedroom"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 314,
+      "query_text": "body pillow and case",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "bodi",
+        "pillow",
+        "case"
+      ],
+      "product_lexemes": [
+        "pillow",
+        "case"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 325,
+      "query_text": "outdoor waterproof chest",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "patio",
+        "waterproof",
+        "chest"
+      ],
+      "product_lexemes": [
+        "patio",
+        "chest"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 327,
+      "query_text": "kohler purist brushed bronze",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "kohler",
+        "purist",
+        "brush",
+        "bronz"
+      ],
+      "product_lexemes": [
+        "kohler",
+        "purist",
+        "brush"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 331,
+      "query_text": "upholstered girls bed",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "upholst",
+        "girl",
+        "bed"
+      ],
+      "product_lexemes": [
+        "girl",
+        "bed"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 333,
+      "query_text": "stainless steel colander set",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "stainless",
+        "steel",
+        "coland",
+        "set"
+      ],
+      "product_lexemes": [
+        "coland",
+        "set"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 334,
+      "query_text": "itchington butterfly",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "itchington",
+        "butterfli"
+      ],
+      "product_lexemes": [
+        "itchington",
+        "butterfli"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 335,
+      "query_text": "canadian",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "canadian"
+      ],
+      "product_lexemes": [
+        "canadian"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 339,
+      "query_text": "ruckus chair",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "ruckus",
+        "chair"
+      ],
+      "product_lexemes": [
+        "ruckus",
+        "chair"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 341,
+      "query_text": "canvas map art",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "canva",
+        "map",
+        "art"
+      ],
+      "product_lexemes": [
+        "map",
+        "art"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 346,
+      "query_text": "nesting tray set",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "nest",
+        "tray",
+        "set"
+      ],
+      "product_lexemes": [
+        "nest",
+        "tray",
+        "set"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 349,
+      "query_text": "mud room sign",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "mud",
+        "sign"
+      ],
+      "product_lexemes": [
+        "mud",
+        "sign"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 352,
+      "query_text": "amarillo",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "amarillo"
+      ],
+      "product_lexemes": [
+        "amarillo"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 355,
+      "query_text": "argenteuil",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "argenteuil"
+      ],
+      "product_lexemes": [
+        "argenteuil"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 357,
+      "query_text": "tall free standing pet gate",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "tall",
+        "free",
+        "stand",
+        "pet",
+        "gate"
+      ],
+      "product_lexemes": [
+        "tall",
+        "stand",
+        "pet",
+        "gate"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 359,
+      "query_text": "french molding",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "french",
+        "mold"
+      ],
+      "product_lexemes": [
+        "mold"
+      ],
+      "classes": [
+        "Molding & Millwork"
+      ]
+    },
+    {
+      "query_id": 361,
+      "query_text": "kisner",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "kisner"
+      ],
+      "product_lexemes": [
+        "kisner"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 365,
+      "query_text": "gas detector",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "gas",
+        "detector"
+      ],
+      "product_lexemes": [
+        "gas",
+        "detector"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 367,
+      "query_text": "wooden chair outdoor",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "wood",
+        "chair",
+        "patio"
+      ],
+      "product_lexemes": [
+        "chair",
+        "patio"
+      ],
+      "classes": [
+        "Patio Dining Chairs",
+        "Patio Lounge Chairs"
+      ]
+    },
+    {
+      "query_id": 368,
+      "query_text": "pasta tools",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "pasta",
+        "tool"
+      ],
+      "product_lexemes": [
+        "pasta",
+        "tool"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 371,
+      "query_text": "milk cow chair",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "milk",
+        "cow",
+        "chair"
+      ],
+      "product_lexemes": [
+        "milk",
+        "cow",
+        "chair"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 380,
+      "query_text": "gravity feeder",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "graviti",
+        "feeder"
+      ],
+      "product_lexemes": [
+        "graviti",
+        "feeder"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 384,
+      "query_text": "dining table vinyl cloth",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "dine",
+        "tabl",
+        "vinyl",
+        "cloth"
+      ],
+      "product_lexemes": [
+        "dine",
+        "tabl",
+        "cloth"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 389,
+      "query_text": "brush nickel faucet bathroom",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "brush",
+        "nickel",
+        "faucet",
+        "bathroom"
+      ],
+      "product_lexemes": [
+        "brush",
+        "faucet",
+        "bathroom"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 391,
+      "query_text": "writing desk 48\"",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "write",
+        "desk",
+        "48"
+      ],
+      "product_lexemes": [
+        "write",
+        "desk",
+        "48"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 398,
+      "query_text": "super bright lights",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "super",
+        "bright",
+        "light"
+      ],
+      "product_lexemes": [
+        "super",
+        "light"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 401,
+      "query_text": "glass lsmp shades",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "glass",
+        "lsmp",
+        "shade"
+      ],
+      "product_lexemes": [
+        "lsmp",
+        "shade"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 402,
+      "query_text": "modern farmhouse lighting semi flush mount",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "modern",
+        "farmhous",
+        "light",
+        "semi",
+        "flush",
+        "mount"
+      ],
+      "product_lexemes": [
+        "light",
+        "flush",
+        "mount"
+      ],
+      "classes": [
+        "Flush Mount Lighting"
+      ]
+    },
+    {
+      "query_id": 403,
+      "query_text": "wood rack wide",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "wood",
+        "rack",
+        "wide"
+      ],
+      "product_lexemes": [
+        "rack",
+        "wide"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 406,
+      "query_text": "refrigerator with ice an water in door",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "refriger",
+        "ice",
+        "water",
+        "door"
+      ],
+      "product_lexemes": [
+        "refriger",
+        "ice",
+        "water",
+        "door"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 407,
+      "query_text": "huge bookcase",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "huge",
+        "bookcas"
+      ],
+      "product_lexemes": [
+        "huge",
+        "bookcas"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 408,
+      "query_text": "girl reading statue",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "girl",
+        "read",
+        "statu"
+      ],
+      "product_lexemes": [
+        "girl",
+        "read",
+        "statu"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 409,
+      "query_text": "teal chair",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "teal",
+        "chair"
+      ],
+      "product_lexemes": [
+        "chair"
+      ],
+      "classes": [
+        "Accent Chairs",
+        "Adirondack Chairs",
+        "Chair Accessories",
+        "Classroom Chairs",
+        "Commercial Office Chairs",
+        "Dining Chairs",
+        "Folding Chairs",
+        "Game Chairs",
+        "Kids Chairs",
+        "Lawn and Beach Chairs",
+        "Massage Chairs",
+        "Office Chairs",
+        "Patio Dining Chairs",
+        "Patio Lounge Chairs",
+        "Reception Seating Chairs",
+        "Rocking Chairs",
+        "Stackable Chairs",
+        "Teen Desk Chairs",
+        "Waiting Room Chairs"
+      ]
+    },
+    {
+      "query_id": 410,
+      "query_text": "pool floats",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "pool",
+        "float"
+      ],
+      "product_lexemes": [
+        "pool",
+        "float"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 411,
+      "query_text": "outdoor clock",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "patio",
+        "clock"
+      ],
+      "product_lexemes": [
+        "patio",
+        "clock"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 414,
+      "query_text": "shower hooks",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "shower",
+        "hook"
+      ],
+      "product_lexemes": [
+        "shower",
+        "hook"
+      ],
+      "classes": [
+        "Shower Curtain Hooks and Accessories"
+      ]
+    },
+    {
+      "query_id": 415,
+      "query_text": "toilet paper stand",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "toilet",
+        "paper",
+        "stand"
+      ],
+      "product_lexemes": [
+        "toilet",
+        "paper",
+        "stand"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 417,
+      "query_text": "twin bed frame",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "twin",
+        "bed",
+        "frame"
+      ],
+      "product_lexemes": [
+        "bed",
+        "frame"
+      ],
+      "classes": [
+        "Bed Frames"
+      ]
+    },
+    {
+      "query_id": 418,
+      "query_text": "writing desk",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "write",
+        "desk"
+      ],
+      "product_lexemes": [
+        "write",
+        "desk"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 419,
+      "query_text": "living room ideas",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "live",
+        "idea"
+      ],
+      "product_lexemes": [
+        "live",
+        "idea"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 420,
+      "query_text": "tile backsplash",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "tile",
+        "backsplash"
+      ],
+      "product_lexemes": [
+        "tile",
+        "backsplash"
+      ],
+      "classes": [
+        "Peel and Stick Backsplash Tile"
+      ]
+    },
+    {
+      "query_id": 421,
+      "query_text": "dining room tables",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "dine",
+        "tabl"
+      ],
+      "product_lexemes": [
+        "dine",
+        "tabl"
+      ],
+      "classes": [
+        "Dining Table Sets",
+        "Dining Tables"
+      ]
+    },
+    {
+      "query_id": 422,
+      "query_text": "ergonomic chair",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "ergonom",
+        "chair"
+      ],
+      "product_lexemes": [
+        "ergonom",
+        "chair"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 423,
+      "query_text": "wall shelves",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "wall",
+        "shelv"
+      ],
+      "product_lexemes": [
+        "wall",
+        "shelv"
+      ],
+      "classes": [
+        "Wall Mounted Shelves"
+      ]
+    },
+    {
+      "query_id": 425,
+      "query_text": "side table with storage",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "side",
+        "tabl",
+        "storag"
+      ],
+      "product_lexemes": [
+        "side",
+        "tabl",
+        "storag"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 426,
+      "query_text": "outdoor storage",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "patio",
+        "storag"
+      ],
+      "product_lexemes": [
+        "patio",
+        "storag"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 428,
+      "query_text": "kitchen storage cabinet",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "kitchen",
+        "storag",
+        "cabinet"
+      ],
+      "product_lexemes": [
+        "kitchen",
+        "storag",
+        "cabinet"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 429,
+      "query_text": "gray dresser",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "gray",
+        "dresser"
+      ],
+      "product_lexemes": [
+        "dresser"
+      ],
+      "classes": [
+        "Dressers & Chests",
+        "Kids Dressers & Chests",
+        "Teen Dressers"
+      ]
+    },
+    {
+      "query_id": 430,
+      "query_text": "30 inch bathroom vanity",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "30",
+        "inch",
+        "bathroom",
+        "vaniti"
+      ],
+      "product_lexemes": [
+        "30",
+        "inch",
+        "bathroom",
+        "vaniti"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 431,
+      "query_text": "shoe bench entryway",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "shoe",
+        "bench",
+        "entryway"
+      ],
+      "product_lexemes": [
+        "shoe",
+        "bench",
+        "entryway"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 432,
+      "query_text": "butcher block island",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "butcher",
+        "block",
+        "island"
+      ],
+      "product_lexemes": [
+        "island"
+      ],
+      "classes": [
+        "Kitchen Islands"
+      ]
+    },
+    {
+      "query_id": 433,
+      "query_text": "trundle daybed",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "trundl",
+        "dayb"
+      ],
+      "product_lexemes": [
+        "trundl",
+        "dayb"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 434,
+      "query_text": "bathroom lighting",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "bathroom",
+        "light"
+      ],
+      "product_lexemes": [
+        "bathroom",
+        "light"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 436,
+      "query_text": "full bed with trundle",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "full",
+        "bed",
+        "trundl"
+      ],
+      "product_lexemes": [
+        "bed",
+        "trundl"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 437,
+      "query_text": "kitchen islands with seating",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "kitchen",
+        "island",
+        "seat"
+      ],
+      "product_lexemes": [
+        "kitchen",
+        "island",
+        "seat"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 438,
+      "query_text": "indoor water fountain",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "indoor",
+        "water",
+        "fountain"
+      ],
+      "product_lexemes": [
+        "indoor",
+        "water",
+        "fountain"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 439,
+      "query_text": "parsons chairs",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "parson",
+        "chair"
+      ],
+      "product_lexemes": [
+        "parson",
+        "chair"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 440,
+      "query_text": "wood bar stools",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "wood",
+        "bar",
+        "stool"
+      ],
+      "product_lexemes": [
+        "bar",
+        "stool"
+      ],
+      "classes": [
+        "Bar Stools",
+        "Patio Bar Stools"
+      ]
+    },
+    {
+      "query_id": 441,
+      "query_text": "desk for kids",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "desk",
+        "kid"
+      ],
+      "product_lexemes": [
+        "desk",
+        "kid"
+      ],
+      "classes": [
+        "Kids Desks"
+      ]
+    },
+    {
+      "query_id": 442,
+      "query_text": "above toilet cabinet",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "toilet",
+        "cabinet"
+      ],
+      "product_lexemes": [
+        "toilet",
+        "cabinet"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 443,
+      "query_text": "patio design",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "patio",
+        "design"
+      ],
+      "product_lexemes": [
+        "patio",
+        "design"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 444,
+      "query_text": "outdoor lounge chair",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "patio",
+        "loung",
+        "chair"
+      ],
+      "product_lexemes": [
+        "patio",
+        "loung",
+        "chair"
+      ],
+      "classes": [
+        "Patio Lounge Chairs"
+      ]
+    },
+    {
+      "query_id": 445,
+      "query_text": "chaise lounge couch",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "chais",
+        "loung",
+        "sofa"
+      ],
+      "product_lexemes": [
+        "chais",
+        "loung",
+        "sofa"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 446,
+      "query_text": "card table",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "card",
+        "tabl"
+      ],
+      "product_lexemes": [
+        "card",
+        "tabl"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 448,
+      "query_text": "bed side table",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "bed",
+        "side",
+        "tabl"
+      ],
+      "product_lexemes": [
+        "bed",
+        "side",
+        "tabl"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 449,
+      "query_text": "living room designs",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "live",
+        "design"
+      ],
+      "product_lexemes": [
+        "live",
+        "design"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 453,
+      "query_text": "midcentury tv unit",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "midcenturi",
+        "tv",
+        "unit"
+      ],
+      "product_lexemes": [
+        "midcenturi",
+        "tv",
+        "unit"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 456,
+      "query_text": "wall design shelf",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "wall",
+        "design",
+        "shelf"
+      ],
+      "product_lexemes": [
+        "wall",
+        "design"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 459,
+      "query_text": "tye dye duvet cover",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "tye",
+        "dye",
+        "duvet",
+        "cover"
+      ],
+      "product_lexemes": [
+        "tye",
+        "dye",
+        "duvet",
+        "cover"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 460,
+      "query_text": "small wardrobe grey",
+      "type": "structured",
+      "mixed": false,
+      "lexemes": [
+        "small",
+        "wardrob",
+        "gray"
+      ],
+      "product_lexemes": [
+        "wardrob"
+      ],
+      "classes": [
+        "Armoires & Wardrobes"
+      ]
+    },
+    {
+      "query_id": 463,
+      "query_text": "bistro sets patio",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "bistro",
+        "set",
+        "patio"
+      ],
+      "product_lexemes": [
+        "bistro",
+        "set",
+        "patio"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 464,
+      "query_text": "cake cutlery",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "cake",
+        "cutleri"
+      ],
+      "product_lexemes": [
+        "cake",
+        "cutleri"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 469,
+      "query_text": "garage sports storage rack",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "garag",
+        "sport",
+        "storag",
+        "rack"
+      ],
+      "product_lexemes": [
+        "garag",
+        "sport",
+        "storag",
+        "rack"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 470,
+      "query_text": "elephant framed",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "eleph",
+        "frame"
+      ],
+      "product_lexemes": [
+        "eleph",
+        "frame"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 472,
+      "query_text": "window wall accent",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "window",
+        "wall",
+        "accent"
+      ],
+      "product_lexemes": [
+        "window",
+        "wall",
+        "accent"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 473,
+      "query_text": "chair pillow cushion",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "chair",
+        "pillow",
+        "cushion"
+      ],
+      "product_lexemes": [
+        "chair",
+        "pillow",
+        "cushion"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 476,
+      "query_text": "hardwood beds",
+      "type": "semantic",
+      "mixed": true,
+      "lexemes": [
+        "hardwood",
+        "bed"
+      ],
+      "product_lexemes": [
+        "hardwood",
+        "bed"
+      ],
+      "classes": []
+    },
+    {
+      "query_id": 482,
+      "query_text": "48 inch kitchen hood",
+      "type": "semantic",
+      "mixed": false,
+      "lexemes": [
+        "48",
+        "inch",
+        "kitchen",
+        "hood"
+      ],
+      "product_lexemes": [
+        "48",
+        "inch",
+        "kitchen",
+        "hood"
+      ],
+      "classes": []
+    }
+  ]
+}

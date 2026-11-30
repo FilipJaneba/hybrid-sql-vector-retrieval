@@ -1,0 +1,119 @@
+{
+  "decision": "D-026 v2",
+  "metric": "p10",
+  "relevance": "exact",
+  "unit": "query",
+  "tested_types": {
+    "semantic": {
+      "conditions": [
+        "semantic"
+      ],
+      "pairs": [
+        [
+          "keyword",
+          "prefilter"
+        ],
+        [
+          "keyword",
+          "rrf"
+        ],
+        [
+          "prefilter",
+          "rrf"
+        ]
+      ],
+      "queries": 226
+    },
+    "mixed": {
+      "conditions": [
+        "mixed_mild",
+        "mixed_selective"
+      ],
+      "pairs": [
+        [
+          "keyword",
+          "prefilter"
+        ],
+        [
+          "keyword",
+          "postfilter"
+        ],
+        [
+          "keyword",
+          "rrf"
+        ],
+        [
+          "prefilter",
+          "rrf"
+        ],
+        [
+          "postfilter",
+          "rrf"
+        ]
+      ],
+      "queries": 131
+    }
+  },
+  "described_types": {
+    "structured": {
+      "conditions": [
+        "structured"
+      ],
+      "pairs": [
+        [
+          "keyword",
+          "prefilter"
+        ],
+        [
+          "keyword",
+          "postfilter"
+        ],
+        [
+          "keyword",
+          "rrf"
+        ],
+        [
+          "prefilter",
+          "rrf"
+        ],
+        [
+          "postfilter",
+          "rrf"
+        ]
+      ]
+    }
+  },
+  "holm_family": 8,
+  "correction": "Holm",
+  "alpha_fwer": 0.05,
+  "permutations": 100000,
+  "seed": 20261102,
+  "confidence": 0.95,
+  "bands": {
+    "negligible": 0.05,
+    "material": 0.1
+  },
+  "completed_view": "none: fallback sample (D-028 v2); C5 uses the main result, corrected.csv is descriptive",
+  "decisions_unchanged": {
+    "upper": {
+      "same": 0,
+      "different": 8
+    },
+    "tieaware": {
+      "same": 8,
+      "different": 0
+    },
+    "nodup": {
+      "same": 8,
+      "different": 0
+    }
+  },
+  "tie_aware": {
+    "lists": 2140,
+    "lists_changed": 84,
+    "mean_abs_change": 0.001870980525517777,
+    "max_abs_change": 0.12,
+    "groups_beyond_stored_depth": 0
+  },
+  "git_commit": "2ae9139429a397080540db60d74597eca026410a"
+}

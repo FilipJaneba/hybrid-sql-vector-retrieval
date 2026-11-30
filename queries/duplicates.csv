@@ -1,0 +1,4 @@
+query_id,duplicate_of,reason
+151,26,same English lexeme set as 26 (to_tsvector: chair leather); keyword search returns the same list
+314,118,same English lexeme set as 118 (to_tsvector: bodi case pillow); keyword search returns the same list
+137,81,same English lexeme set as 81 (to_tsvector: desk elli l orren shape); keyword search returns the same list

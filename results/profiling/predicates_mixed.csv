@@ -1,0 +1,1905 @@
+query_id,query_text,predicate,table_pass,pool,pool_pass,exact,exact_kept
+0,salon chair,average_rating >= 4.5,0.6605,3302,0.6339,39,19
+1,smart coffee table,average_rating >= 4.5,0.6605,1436,0.6462,8,6
+2,dinosaur,average_rating >= 4.5,0.6605,165,0.7455,151,113
+3,turquoise pillows,average_rating >= 4.5,0.6605,997,0.6078,55,50
+4,chair and a half recliner,average_rating >= 4.5,0.6605,239,0.5356,23,12
+5,sofa with ottoman,average_rating >= 4.5,0.6605,1344,0.5766,179,79
+6,acrylic clear chair,average_rating >= 4.5,0.6605,109,0.6881,43,20
+7,driftwood mirror,average_rating >= 4.5,0.6605,603,0.7214,23,10
+8,home sweet home sign,average_rating >= 4.5,0.6605,105,0.5524,25,14
+9,coffee table fire pit,average_rating >= 4.5,0.6605,1516,0.6544,74,56
+10,king poster bed,average_rating >= 4.5,0.6605,177,0.3898,21,16
+11,ombre rug,average_rating >= 4.5,0.6605,1428,0.6646,65,31
+12,large spoon and fork wall decor,average_rating >= 4.5,0.6605,226,0.7124,27,23
+13,outdoor privacy wall,average_rating >= 4.5,0.6605,122,0.877,46,39
+14,beds that have leds,average_rating >= 4.5,0.6605,2692,0.6308,20,13
+17,closet storage with zipper,average_rating >= 4.5,0.6605,103,0.6505,21,8
+18,chrome bathroom 4 light vanity light,average_rating >= 4.5,0.6605,1053,0.7151,34,22
+20,foutains with brick look,average_rating >= 4.5,0.6605,94,0.6915,12,7
+22,light and navy blue decorative pillow,average_rating >= 4.5,0.6605,251,0.5339,22,21
+24,wood coffee table set by storage,average_rating >= 4.5,0.6605,2560,0.675,84,44
+25,sunflower,average_rating >= 4.5,0.6605,242,0.7975,227,182
+26,leather chairs,average_rating >= 4.5,0.6605,3746,0.6327,876,540
+27,outdoor welcome rug,average_rating >= 4.5,0.6605,344,0.8372,100,75
+28,rooster decor,average_rating >= 4.5,0.6605,725,0.6124,175,108
+29,bathroom vanity knobs,average_rating >= 4.5,0.6605,802,0.7082,138,125
+30,3 1/2 inch drawer pull,average_rating >= 4.5,0.6605,549,0.7869,88,83
+33,non slip shower floor tile,average_rating >= 4.5,0.6605,669,0.8191,125,105
+34,bar stool with backrest,average_rating >= 4.5,0.6605,740,0.7608,374,288
+35,enclosed shoe rack,average_rating >= 4.5,0.6605,174,0.6782,51,26
+36,laundry basket with wheels,average_rating >= 4.5,0.6605,157,0.7197,37,30
+37,bar stool 24 inches height,average_rating >= 4.5,0.6605,875,0.728,110,90
+39,door jewelry organizer,average_rating >= 4.5,0.6605,149,0.651,31,27
+40,elegant executive chair,average_rating >= 4.5,0.6605,166,0.6386,40,28
+41,closet pull out valet rod,average_rating >= 4.5,0.6605,143,0.5175,19,13
+43,solid teak end table,average_rating >= 4.5,0.6605,1231,0.6677,22,14
+44,chrome shower head and valve,average_rating >= 4.5,0.6605,219,0.7854,33,26
+45,70s inspired furniture,average_rating >= 4.5,0.6605,169,0.497,20,15
+46,beach blue headboard,average_rating >= 4.5,0.6605,104,0.9327,5,3
+50,tufted chair with gold legs,average_rating >= 4.5,0.6605,404,0.6584,28,25
+54,wayfair sleep zippered,average_rating >= 4.5,0.6605,143,0.8462,5,4
+58,medium size chandelier,average_rating >= 4.5,0.6605,164,0.7439,63,48
+59,broadway lever,average_rating >= 4.5,0.6605,165,0.7758,43,36
+62,7qt slow cooker,average_rating >= 4.5,0.6605,157,0.8471,9,7
+63,monthly calendar,average_rating >= 4.5,0.6605,115,0.5391,72,45
+65,gnome fairy garden,average_rating >= 4.5,0.6605,156,0.8718,38,36
+68,nautical platters,average_rating >= 4.5,0.6605,204,0.4706,89,34
+69,wall sconce with usb port,average_rating >= 4.5,0.6605,235,0.5617,13,3
+71,infant girl crib bedding,average_rating >= 4.5,0.6605,139,0.8777,47,42
+72,fold in half table,average_rating >= 4.5,0.6605,174,0.6264,85,39
+80,7 draw white dresser,average_rating >= 4.5,0.6605,198,0.596,39,28
+81,orren ellis l shape desk,average_rating >= 4.5,0.6605,233,0.4464,75,22
+82,bathroom vanity with counter space,average_rating >= 4.5,0.6605,668,0.6662,53,41
+86,aloe vera plant pot,average_rating >= 4.5,0.6605,142,0.5282,15,8
+91,industrial pipe dining  table,average_rating >= 4.5,0.6605,686,0.7376,8,5
+93,outdoor sectional dining,average_rating >= 4.5,0.6605,233,0.3691,58,15
+95,entertainment stand end table,average_rating >= 4.5,0.6605,820,0.7012,49,27
+96,bar room wall decor,average_rating >= 4.5,0.6605,384,0.6953,75,33
+100,tufted upholstered bed diamond,average_rating >= 4.5,0.6605,887,0.602,211,151
+102,flamingo,average_rating >= 4.5,0.6605,68,0.3382,57,20
+103,kitchen anti fatigue mats,average_rating >= 4.5,0.6605,368,0.7772,230,197
+104,flour and sugar containers,average_rating >= 4.5,0.6605,179,0.8827,12,10
+105,outdoor movie screen,average_rating >= 4.5,0.6605,149,0.5906,62,43
+106,bed risers,average_rating >= 4.5,0.6605,2246,0.6167,36,22
+107,front porch furniture sets,average_rating >= 4.5,0.6605,309,0.5502,43,28
+108,ayesha curry kitchen,average_rating >= 4.5,0.6605,131,0.8244,81,74
+109,hillsby oriental rug,average_rating >= 4.5,0.6605,247,0.7733,39,39
+111,delta trinsic,average_rating >= 4.5,0.6605,161,0.795,69,61
+112,pineapple,average_rating >= 4.5,0.6605,271,0.8155,266,217
+113,led light strip,average_rating >= 4.5,0.6605,432,0.6759,75,38
+115,peacock,average_rating >= 4.5,0.6605,224,0.7054,202,148
+117,tall storage cabinet,average_rating >= 4.5,0.6605,430,0.5023,128,60
+118,body pillow case,average_rating >= 4.5,0.6605,216,0.75,94,80
+119,welcome sign,average_rating >= 4.5,0.6605,441,0.6395,158,113
+120,zodiac pillow,average_rating >= 4.5,0.6605,979,0.6088,33,1
+121,upholstered bed,average_rating >= 4.5,0.6605,2977,0.6285,726,465
+122,king size bed,average_rating >= 4.5,0.6605,448,0.6786,375,264
+123,entrance table,average_rating >= 4.5,0.6605,4329,0.6969,187,147
+124,unique coffee tables,average_rating >= 4.5,0.6605,1467,0.6524,324,241
+126,leather dining chairs,average_rating >= 4.5,0.6605,719,0.6273,241,123
+127,wine bar,average_rating >= 4.5,0.6605,1580,0.762,159,103
+128,block coffee table,average_rating >= 4.5,0.6605,1455,0.6502,113,54
+129,wainscoting ideas,average_rating >= 4.5,0.6605,185,0.6703,28,24
+130,entertainment console,average_rating >= 4.5,0.6605,875,0.6629,187,129
+131,kids chair,average_rating >= 4.5,0.6605,3479,0.6375,173,136
+132,farmhouse cabinet,average_rating >= 4.5,0.6605,1260,0.6063,42,29
+133,outdoor light fixtures,average_rating >= 4.5,0.6605,227,0.7445,170,126
+135,low profile loveseat recliner,average_rating >= 4.5,0.6605,552,0.5743,10,3
+137,orren ellis l shaped desk,average_rating >= 4.5,0.6605,233,0.4464,80,26
+138,glass doors for bath,average_rating >= 4.5,0.6605,172,0.7558,142,110
+142,kitchen wooden stand,average_rating >= 4.5,0.6605,203,0.6502,5,4
+144,rug plum,average_rating >= 4.5,0.6605,1423,0.6641,116,61
+145,liberty hardware francisco,average_rating >= 4.5,0.6605,143,0.8392,32,32
+147,drum picture,average_rating >= 4.5,0.6605,425,0.6306,12,1
+148,industrial,average_rating >= 4.5,0.6605,249,0.739,194,157
+149,mid century modern,average_rating >= 4.5,0.6605,173,0.6936,155,111
+150,dumbbells,average_rating >= 4.5,0.6605,54,0.4815,21,16
+151,leather chair,average_rating >= 4.5,0.6605,3042,0.6394,630,448
+152,wishbone chair,average_rating >= 4.5,0.6605,3286,0.6345,46,21
+153,bohemian,average_rating >= 4.5,0.6605,178,0.7865,145,125
+155,floating bed,average_rating >= 4.5,0.6605,2376,0.6141,8,5
+156,papasan chair frame only,average_rating >= 4.5,0.6605,150,0.6533,19,11
+157,velvet chaise,average_rating >= 4.5,0.6605,1085,0.5217,51,44
+158,led nightstand,average_rating >= 4.5,0.6605,834,0.6211,44,13
+159,meditation,average_rating >= 4.5,0.6605,122,0.7377,93,73
+160,marble,average_rating >= 4.5,0.6605,242,0.7397,226,173
+161,accent chair recliner,average_rating >= 4.5,0.6605,205,0.522,38,27
+162,turquoise chair,average_rating >= 4.5,0.6605,3354,0.6336,23,22
+163,dual monitor stand,average_rating >= 4.5,0.6605,94,0.7128,47,32
+164,modern outdoor furniture,average_rating >= 4.5,0.6605,195,0.5128,128,58
+165,kitchen storage shelves,average_rating >= 4.5,0.6605,193,0.6995,69,44
+166,feather wall art,average_rating >= 4.5,0.6605,111,0.6306,26,16
+167,camper,average_rating >= 4.5,0.6605,136,0.5809,87,55
+169,coffee bar buffet,average_rating >= 4.5,0.6605,126,0.6349,27,13
+170,zen,average_rating >= 4.5,0.6605,127,0.6693,99,72
+172,picasso,average_rating >= 4.5,0.6605,59,0.5424,42,29
+175,basket planter,average_rating >= 4.5,0.6605,564,0.6773,70,47
+176,mexican art,average_rating >= 4.5,0.6605,397,0.461,23,15
+177,rustic storage cabinet,average_rating >= 4.5,0.6605,378,0.4921,16,9
+178,almost heaven sauna,average_rating >= 4.5,0.6605,74,0.4324,24,18
+180,outdoor lounge cushions,average_rating >= 4.5,0.6605,403,0.6179,72,63
+181,e12/candelabra,average_rating >= 4.5,0.6605,122,0.877,104,89
+182,penny round tile,average_rating >= 4.5,0.6605,98,0.7653,58,52
+183,farmhouse bread box,average_rating >= 4.5,0.6605,78,0.9103,6,6
+184,sugar canister,average_rating >= 4.5,0.6605,185,0.8595,59,48
+185,lunch bag,average_rating >= 4.5,0.6605,124,0.7258,34,26
+188,"bedroom wall decor floral, multicolored with some teal (prints)",average_rating >= 4.5,0.6605,277,0.6534,8,4
+189,big basket for dirty cloths,average_rating >= 4.5,0.6605,73,0.6849,31,24
+190,benjiamino faux leather power lift chair,average_rating >= 4.5,0.6605,792,0.4823,5,3
+197,desk for kids tjat ate 10 year old,average_rating >= 4.5,0.6605,41,0.439,23,9
+198,cake plates with tops,average_rating >= 4.5,0.6605,82,0.6951,10,10
+202,full mattress padded liner,average_rating >= 4.5,0.6605,83,0.8193,45,39
+203,ge top loading washer 4.5,average_rating >= 4.5,0.6605,87,0.7471,5,5
+204,fleur de lis living candle wall sconce bronze,average_rating >= 4.5,0.6605,191,0.6178,7,6
+205,ines shag rug w003096809,average_rating >= 4.5,0.6605,93,0.5699,12,10
+210,love seat wide faux leather tuxedo arm sofa,average_rating >= 4.5,0.6605,1045,0.5541,9,1
+215,king adjustable bed including mattress,average_rating >= 4.5,0.6605,250,0.476,30,20
+216,music plug wall plate,average_rating >= 4.5,0.6605,189,0.545,8,5
+220,sheets for twinxl,average_rating >= 4.5,0.6605,127,0.7165,52,30
+221,small space dining table and chairs sets,average_rating >= 4.5,0.6605,1719,0.6923,73,45
+222,small loving roomtables,average_rating >= 4.5,0.6605,77,0.6753,31,28
+224,twin over full bunk beds cool desins,average_rating >= 4.5,0.6605,73,0.589,22,13
+226,power lift chair,average_rating >= 4.5,0.6605,316,0.3576,197,88
+227,owl,average_rating >= 4.5,0.6605,203,0.7833,176,139
+228,bee,average_rating >= 4.5,0.6605,244,0.7131,178,135
+229,waterfall faucet,average_rating >= 4.5,0.6605,556,0.8273,133,120
+230,gold,average_rating >= 4.5,0.6605,274,0.7372,228,176
+231,anti fatigue mat,average_rating >= 4.5,0.6605,359,0.766,307,244
+232,storage dresser,average_rating >= 4.5,0.6605,2329,0.6312,423,251
+233,kelly clarkson light fixtures,average_rating >= 4.5,0.6605,156,0.7436,81,80
+234,artificial orchid arrangement,average_rating >= 4.5,0.6605,144,0.7431,107,79
+235,bathroom wastebasket,average_rating >= 4.5,0.6605,1368,0.7544,133,119
+236,3 piece rug set with runners,average_rating >= 4.5,0.6605,2202,0.7148,29,17
+238,outdoor seat/back cushion,average_rating >= 4.5,0.6605,318,0.6101,54,48
+239,bathroom single faucet,average_rating >= 4.5,0.6605,573,0.7696,146,130
+240,eiffel tower wall art,average_rating >= 4.5,0.6605,68,0.5735,33,18
+241,decorative wall clocks,average_rating >= 4.5,0.6605,243,0.5638,148,72
+242,accent leather chair,average_rating >= 4.5,0.6605,283,0.5795,175,112
+243,indoor multi tiered plant stand,average_rating >= 4.5,0.6605,210,0.5048,135,66
+244,pull out sleeper loveseat,average_rating >= 4.5,0.6605,143,0.4056,9,4
+245,anchor decor,average_rating >= 4.5,0.6605,485,0.6227,57,41
+246,clear shower curtain,average_rating >= 4.5,0.6605,253,0.8538,12,12
+247,beaded curtains,average_rating >= 4.5,0.6605,961,0.7617,40,22
+248,surge protector,average_rating >= 4.5,0.6605,104,0.8173,39,35
+249,bistro table and chairs,average_rating >= 4.5,0.6605,197,0.6701,124,89
+250,multi color rug,average_rating >= 4.5,0.6605,131,0.7099,96,71
+251,coffee container,average_rating >= 4.5,0.6605,1483,0.6696,90,76
+252,accent chairs living room,average_rating >= 4.5,0.6605,443,0.5011,100,46
+253,antique brass faucet,average_rating >= 4.5,0.6605,117,0.8034,5,5
+254,comfortable accent chair,average_rating >= 4.5,0.6605,201,0.5672,131,85
+255,desk and chair set,average_rating >= 4.5,0.6605,217,0.5207,107,60
+256,high weight capacity bunk beds,average_rating >= 4.5,0.6605,138,0.6812,68,45
+257,living room coffee table sets,average_rating >= 4.5,0.6605,1834,0.6412,132,101
+258,breakfast bar table,average_rating >= 4.5,0.6605,127,0.6693,58,42
+260,retractable side awning,average_rating >= 4.5,0.6605,68,0.4118,26,7
+261,semi flush foyer light,average_rating >= 4.5,0.6605,175,0.8457,125,103
+262,bathroom freestanding cabinet,average_rating >= 4.5,0.6605,138,0.7536,87,60
+263,small curtain rods,average_rating >= 4.5,0.6605,291,0.7457,75,65
+264,cortez pillow,average_rating >= 4.5,0.6605,897,0.6042,15,0
+270,edge chair mat,average_rating >= 4.5,0.6605,95,0.6526,42,28
+275,hinged square ottoman,average_rating >= 4.5,0.6605,127,0.6693,13,13
+277,barstool patio sets,average_rating >= 4.5,0.6605,256,0.5859,44,28
+278,parakeet toy,average_rating >= 4.5,0.6605,112,0.5982,7,3
+285,"48"" sliding single track , barn door for laundry",average_rating >= 4.5,0.6605,183,0.8033,7,7
+287,cover set for outdoor furniture,average_rating >= 4.5,0.6605,406,0.5862,45,20
+289,coma inducer comforter king set,average_rating >= 4.5,0.6605,251,0.7251,27,25
+291,front door cabinet with doors,average_rating >= 4.5,0.6605,218,0.6009,15,14
+292,decorative white pillow,average_rating >= 4.5,0.6605,204,0.4657,12,12
+293,wood floor protector mat,average_rating >= 4.5,0.6605,103,0.7184,13,9
+295,end table between recliners,average_rating >= 4.5,0.6605,139,0.7338,6,6
+297,seat cushions desk,average_rating >= 4.5,0.6605,487,0.5585,8,4
+298,small woven pouf,average_rating >= 4.5,0.6605,98,0.7551,9,7
+302,mattress foam topper queen,average_rating >= 4.5,0.6605,238,0.7857,59,54
+303,hawaii vintage art,average_rating >= 4.5,0.6605,72,0.3889,8,5
+305,ligth bulb,average_rating >= 4.5,0.6605,299,0.7324,193,158
+307,real touch roses floral arrangements in glass vase,average_rating >= 4.5,0.6605,189,0.7619,6,3
+312,coat rack for bedroom,average_rating >= 4.5,0.6605,119,0.6807,10,10
+314,body pillow and case,average_rating >= 4.5,0.6605,145,0.7724,11,10
+325,outdoor waterproof chest,average_rating >= 4.5,0.6605,120,0.5917,46,31
+327,kohler purist brushed bronze,average_rating >= 4.5,0.6605,116,0.819,8,8
+331,upholstered girls bed,average_rating >= 4.5,0.6605,533,0.6154,52,35
+333,stainless steel colander set,average_rating >= 4.5,0.6605,315,0.781,21,20
+334,itchington butterfly,average_rating >= 4.5,0.6605,122,0.6311,6,6
+335,canadian,average_rating >= 4.5,0.6605,81,0.4444,42,27
+339,ruckus chair,average_rating >= 4.5,0.6605,3044,0.6284,6,0
+341,canvas map art,average_rating >= 4.5,0.6605,199,0.4724,22,9
+346,nesting tray set,average_rating >= 4.5,0.6605,110,0.7273,19,11
+349,mud room sign,average_rating >= 4.5,0.6605,98,0.5816,5,4
+352,amarillo,average_rating >= 4.5,0.6605,81,0.2963,29,11
+355,argenteuil,average_rating >= 4.5,0.6605,59,0.3729,30,12
+357,tall free standing pet gate,average_rating >= 4.5,0.6605,355,0.7239,34,28
+359,french molding,average_rating >= 4.5,0.6605,203,0.67,8,4
+361,kisner,average_rating >= 4.5,0.6605,98,0.3571,25,7
+365,gas detector,average_rating >= 4.5,0.6605,130,0.7692,9,5
+367,wooden chair outdoor,average_rating >= 4.5,0.6605,202,0.703,42,35
+368,pasta tools,average_rating >= 4.5,0.6605,143,0.7203,81,56
+371,milk cow chair,average_rating >= 4.5,0.6605,112,0.4732,8,5
+380,gravity feeder,average_rating >= 4.5,0.6605,124,0.5887,6,1
+384,dining table vinyl cloth,average_rating >= 4.5,0.6605,687,0.7365,20,18
+389,brush nickel faucet bathroom,average_rating >= 4.5,0.6605,337,0.8427,157,151
+391,"writing desk 48""",average_rating >= 4.5,0.6605,229,0.5546,8,4
+398,super bright lights,average_rating >= 4.5,0.6605,107,0.4673,19,13
+401,glass lsmp shades,average_rating >= 4.5,0.6605,55,0.7818,18,12
+402,modern farmhouse lighting semi flush mount,average_rating >= 4.5,0.6605,251,0.8048,7,7
+403,wood rack wide,average_rating >= 4.5,0.6605,149,0.5772,31,28
+406,refrigerator with ice an water in door,average_rating >= 4.5,0.6605,98,0.7755,22,21
+407,huge bookcase,average_rating >= 4.5,0.6605,331,0.577,11,7
+408,girl reading statue,average_rating >= 4.5,0.6605,102,0.6961,31,15
+409,teal chair,average_rating >= 4.5,0.6605,3393,0.641,40,35
+410,pool floats,average_rating >= 4.5,0.6605,281,0.6228,58,41
+411,outdoor clock,average_rating >= 4.5,0.6605,1566,0.6743,85,65
+414,shower hooks,average_rating >= 4.5,0.6605,914,0.7921,165,148
+415,toilet paper stand,average_rating >= 4.5,0.6605,151,0.8742,75,67
+417,twin bed frame,average_rating >= 4.5,0.6605,567,0.6279,188,104
+418,writing desk,average_rating >= 4.5,0.6605,1123,0.5708,608,360
+419,living room ideas,average_rating >= 4.5,0.6605,21,0.4286,16,6
+420,tile backsplash,average_rating >= 4.5,0.6605,1013,0.7572,766,595
+421,dining room tables,average_rating >= 4.5,0.6605,759,0.7286,649,479
+422,ergonomic chair,average_rating >= 4.5,0.6605,3328,0.6292,428,257
+423,wall shelves,average_rating >= 4.5,0.6605,3034,0.7254,285,208
+425,side table with storage,average_rating >= 4.5,0.6605,743,0.7402,56,44
+426,outdoor storage,average_rating >= 4.5,0.6605,3254,0.6675,223,121
+428,kitchen storage cabinet,average_rating >= 4.5,0.6605,537,0.514,66,25
+429,gray dresser,average_rating >= 4.5,0.6605,860,0.5198,94,71
+430,30 inch bathroom vanity,average_rating >= 4.5,0.6605,662,0.6677,98,73
+431,shoe bench entryway,average_rating >= 4.5,0.6605,160,0.8375,75,60
+432,butcher block island,average_rating >= 4.5,0.6605,176,0.7784,42,28
+433,trundle daybed,average_rating >= 4.5,0.6605,273,0.6593,113,87
+434,bathroom lighting,average_rating >= 4.5,0.6605,3530,0.6881,226,170
+436,full bed with trundle,average_rating >= 4.5,0.6605,214,0.5327,46,20
+437,kitchen islands with seating,average_rating >= 4.5,0.6605,195,0.7436,47,32
+438,indoor water fountain,average_rating >= 4.5,0.6605,156,0.609,101,61
+439,parsons chairs,average_rating >= 4.5,0.6605,3276,0.6346,216,128
+440,wood bar stools,average_rating >= 4.5,0.6605,777,0.7632,255,192
+441,desk for kids,average_rating >= 4.5,0.6605,1385,0.6,78,49
+442,above toilet cabinet,average_rating >= 4.5,0.6605,1137,0.6192,70,35
+443,patio design,average_rating >= 4.5,0.6605,409,0.555,352,196
+444,outdoor lounge chair,average_rating >= 4.5,0.6605,365,0.7315,114,70
+445,chaise lounge couch,average_rating >= 4.5,0.6605,350,0.6486,170,109
+446,card table,average_rating >= 4.5,0.6605,4326,0.6958,57,42
+448,bed side table,average_rating >= 4.5,0.6605,203,0.7241,81,59
+449,living room designs,average_rating >= 4.5,0.6605,172,0.3895,164,62
+453,midcentury tv unit,average_rating >= 4.5,0.6605,118,0.5424,25,20
+456,wall design shelf,average_rating >= 4.5,0.6605,221,0.7014,76,57
+459,tye dye duvet cover,average_rating >= 4.5,0.6605,205,0.6341,19,4
+460,small wardrobe grey,average_rating >= 4.5,0.6605,111,0.5586,7,3
+463,bistro sets patio,average_rating >= 4.5,0.6605,274,0.6058,139,102
+464,cake cutlery,average_rating >= 4.5,0.6605,157,0.6242,85,45
+469,garage sports storage rack,average_rating >= 4.5,0.6605,161,0.6522,64,50
+470,elephant framed,average_rating >= 4.5,0.6605,638,0.6003,45,19
+472,window wall accent,average_rating >= 4.5,0.6605,108,0.8704,47,41
+473,chair pillow cushion,average_rating >= 4.5,0.6605,286,0.8077,126,97
+476,hardwood beds,average_rating >= 4.5,0.6605,2224,0.6228,639,324
+482,48 inch kitchen hood,average_rating >= 4.5,0.6605,104,0.75,12,7
+0,salon chair,review_count >= 10,0.5407,3302,0.5385,39,11
+1,smart coffee table,review_count >= 10,0.5407,1436,0.5376,8,7
+2,dinosaur,review_count >= 10,0.5407,165,0.4242,151,63
+3,turquoise pillows,review_count >= 10,0.5407,997,0.5135,55,42
+4,chair and a half recliner,review_count >= 10,0.5407,239,0.5523,23,15
+5,sofa with ottoman,review_count >= 10,0.5407,1344,0.5603,179,110
+6,acrylic clear chair,review_count >= 10,0.5407,109,0.5688,43,15
+7,driftwood mirror,review_count >= 10,0.5407,603,0.5605,23,2
+8,home sweet home sign,review_count >= 10,0.5407,105,0.2667,25,6
+9,coffee table fire pit,review_count >= 10,0.5407,1516,0.5521,74,57
+10,king poster bed,review_count >= 10,0.5407,177,0.3333,21,7
+11,ombre rug,review_count >= 10,0.5407,1428,0.5406,65,17
+12,large spoon and fork wall decor,review_count >= 10,0.5407,226,0.4735,27,10
+13,outdoor privacy wall,review_count >= 10,0.5407,122,0.7869,46,34
+14,beds that have leds,review_count >= 10,0.5407,2692,0.5769,20,15
+17,closet storage with zipper,review_count >= 10,0.5407,103,0.5534,21,9
+18,chrome bathroom 4 light vanity light,review_count >= 10,0.5407,1053,0.5774,34,15
+20,foutains with brick look,review_count >= 10,0.5407,94,0.6915,12,7
+22,light and navy blue decorative pillow,review_count >= 10,0.5407,251,0.4382,22,19
+24,wood coffee table set by storage,review_count >= 10,0.5407,2560,0.5727,84,44
+25,sunflower,review_count >= 10,0.5407,242,0.5909,227,137
+26,leather chairs,review_count >= 10,0.5407,3746,0.5403,876,467
+27,outdoor welcome rug,review_count >= 10,0.5407,344,0.7122,100,59
+28,rooster decor,review_count >= 10,0.5407,725,0.349,175,40
+29,bathroom vanity knobs,review_count >= 10,0.5407,802,0.5561,138,95
+30,3 1/2 inch drawer pull,review_count >= 10,0.5407,549,0.6211,88,54
+33,non slip shower floor tile,review_count >= 10,0.5407,669,0.6442,125,86
+34,bar stool with backrest,review_count >= 10,0.5407,740,0.6405,374,248
+35,enclosed shoe rack,review_count >= 10,0.5407,174,0.8448,51,49
+36,laundry basket with wheels,review_count >= 10,0.5407,157,0.758,37,28
+37,bar stool 24 inches height,review_count >= 10,0.5407,875,0.6126,110,78
+39,door jewelry organizer,review_count >= 10,0.5407,149,0.5101,31,21
+40,elegant executive chair,review_count >= 10,0.5407,166,0.6265,40,27
+41,closet pull out valet rod,review_count >= 10,0.5407,143,0.3287,19,11
+43,solid teak end table,review_count >= 10,0.5407,1231,0.5394,22,8
+44,chrome shower head and valve,review_count >= 10,0.5407,219,0.5845,33,22
+45,70s inspired furniture,review_count >= 10,0.5407,169,0.3195,20,10
+46,beach blue headboard,review_count >= 10,0.5407,104,0.875,5,2
+50,tufted chair with gold legs,review_count >= 10,0.5407,404,0.6213,28,24
+54,wayfair sleep zippered,review_count >= 10,0.5407,143,0.8392,5,5
+58,medium size chandelier,review_count >= 10,0.5407,164,0.622,63,40
+59,broadway lever,review_count >= 10,0.5407,165,0.5152,43,25
+62,7qt slow cooker,review_count >= 10,0.5407,157,0.6242,9,4
+63,monthly calendar,review_count >= 10,0.5407,115,0.2522,72,23
+65,gnome fairy garden,review_count >= 10,0.5407,156,0.6026,38,28
+68,nautical platters,review_count >= 10,0.5407,204,0.1275,89,4
+69,wall sconce with usb port,review_count >= 10,0.5407,235,0.3362,13,2
+71,infant girl crib bedding,review_count >= 10,0.5407,139,0.6835,47,33
+72,fold in half table,review_count >= 10,0.5407,174,0.546,85,27
+80,7 draw white dresser,review_count >= 10,0.5407,198,0.5657,39,22
+81,orren ellis l shape desk,review_count >= 10,0.5407,233,0.3391,75,15
+82,bathroom vanity with counter space,review_count >= 10,0.5407,668,0.5284,53,38
+86,aloe vera plant pot,review_count >= 10,0.5407,142,0.1901,15,1
+91,industrial pipe dining  table,review_count >= 10,0.5407,686,0.6064,8,4
+93,outdoor sectional dining,review_count >= 10,0.5407,233,0.3691,58,15
+95,entertainment stand end table,review_count >= 10,0.5407,820,0.611,49,22
+96,bar room wall decor,review_count >= 10,0.5407,384,0.4948,75,12
+100,tufted upholstered bed diamond,review_count >= 10,0.5407,887,0.5524,211,130
+102,flamingo,review_count >= 10,0.5407,68,0.1176,57,6
+103,kitchen anti fatigue mats,review_count >= 10,0.5407,368,0.6793,230,180
+104,flour and sugar containers,review_count >= 10,0.5407,179,0.6536,12,9
+105,outdoor movie screen,review_count >= 10,0.5407,149,0.2215,62,14
+106,bed risers,review_count >= 10,0.5407,2246,0.5712,36,18
+107,front porch furniture sets,review_count >= 10,0.5407,309,0.5146,43,30
+108,ayesha curry kitchen,review_count >= 10,0.5407,131,0.5191,81,54
+109,hillsby oriental rug,review_count >= 10,0.5407,247,0.7652,39,39
+111,delta trinsic,review_count >= 10,0.5407,161,0.6708,69,58
+112,pineapple,review_count >= 10,0.5407,271,0.5978,266,158
+113,led light strip,review_count >= 10,0.5407,432,0.5556,75,20
+115,peacock,review_count >= 10,0.5407,224,0.4286,202,91
+117,tall storage cabinet,review_count >= 10,0.5407,430,0.6093,128,87
+118,body pillow case,review_count >= 10,0.5407,216,0.6111,94,59
+119,welcome sign,review_count >= 10,0.5407,441,0.4263,158,82
+120,zodiac pillow,review_count >= 10,0.5407,979,0.5107,33,0
+121,upholstered bed,review_count >= 10,0.5407,2977,0.5771,726,427
+122,king size bed,review_count >= 10,0.5407,448,0.6652,375,257
+123,entrance table,review_count >= 10,0.5407,4329,0.5858,187,152
+124,unique coffee tables,review_count >= 10,0.5407,1467,0.5433,324,204
+126,leather dining chairs,review_count >= 10,0.5407,719,0.5438,241,118
+127,wine bar,review_count >= 10,0.5407,1580,0.6329,159,88
+128,block coffee table,review_count >= 10,0.5407,1455,0.5423,113,33
+129,wainscoting ideas,review_count >= 10,0.5407,185,0.3784,28,15
+130,entertainment console,review_count >= 10,0.5407,875,0.6114,187,147
+131,kids chair,review_count >= 10,0.5407,3479,0.5395,173,103
+132,farmhouse cabinet,review_count >= 10,0.5407,1260,0.5857,42,33
+133,outdoor light fixtures,review_count >= 10,0.5407,227,0.652,170,104
+135,low profile loveseat recliner,review_count >= 10,0.5407,552,0.5308,10,1
+137,orren ellis l shaped desk,review_count >= 10,0.5407,233,0.3391,80,18
+138,glass doors for bath,review_count >= 10,0.5407,172,0.593,142,87
+142,kitchen wooden stand,review_count >= 10,0.5407,203,0.67,5,4
+144,rug plum,review_count >= 10,0.5407,1423,0.539,116,37
+145,liberty hardware francisco,review_count >= 10,0.5407,143,0.6364,32,28
+147,drum picture,review_count >= 10,0.5407,425,0.4659,12,0
+148,industrial,review_count >= 10,0.5407,249,0.6506,194,143
+149,mid century modern,review_count >= 10,0.5407,173,0.6705,155,109
+150,dumbbells,review_count >= 10,0.5407,54,0.2037,21,6
+151,leather chair,review_count >= 10,0.5407,3042,0.5539,630,385
+152,wishbone chair,review_count >= 10,0.5407,3286,0.5405,46,15
+153,bohemian,review_count >= 10,0.5407,178,0.6124,145,101
+155,floating bed,review_count >= 10,0.5407,2376,0.5783,8,6
+156,papasan chair frame only,review_count >= 10,0.5407,150,0.46,19,5
+157,velvet chaise,review_count >= 10,0.5407,1085,0.5134,51,41
+158,led nightstand,review_count >= 10,0.5407,834,0.5719,44,28
+159,meditation,review_count >= 10,0.5407,122,0.418,93,42
+160,marble,review_count >= 10,0.5407,242,0.5165,226,122
+161,accent chair recliner,review_count >= 10,0.5407,205,0.5366,38,32
+162,turquoise chair,review_count >= 10,0.5407,3354,0.5408,23,19
+163,dual monitor stand,review_count >= 10,0.5407,94,0.4149,47,18
+164,modern outdoor furniture,review_count >= 10,0.5407,195,0.4615,128,53
+165,kitchen storage shelves,review_count >= 10,0.5407,193,0.6477,69,37
+166,feather wall art,review_count >= 10,0.5407,111,0.3514,26,8
+167,camper,review_count >= 10,0.5407,136,0.3235,87,21
+169,coffee bar buffet,review_count >= 10,0.5407,126,0.5,27,12
+170,zen,review_count >= 10,0.5407,127,0.4724,99,49
+172,picasso,review_count >= 10,0.5407,59,0.2712,42,13
+175,basket planter,review_count >= 10,0.5407,564,0.4699,70,22
+176,mexican art,review_count >= 10,0.5407,397,0.2015,23,2
+177,rustic storage cabinet,review_count >= 10,0.5407,378,0.5608,16,13
+178,almost heaven sauna,review_count >= 10,0.5407,74,0.2297,24,13
+180,outdoor lounge cushions,review_count >= 10,0.5407,403,0.5533,72,60
+181,e12/candelabra,review_count >= 10,0.5407,122,0.541,104,51
+182,penny round tile,review_count >= 10,0.5407,98,0.3673,58,23
+183,farmhouse bread box,review_count >= 10,0.5407,78,0.8462,6,6
+184,sugar canister,review_count >= 10,0.5407,185,0.5892,59,39
+185,lunch bag,review_count >= 10,0.5407,124,0.4919,34,6
+188,"bedroom wall decor floral, multicolored with some teal (prints)",review_count >= 10,0.5407,277,0.4116,8,4
+189,big basket for dirty cloths,review_count >= 10,0.5407,73,0.5479,31,23
+190,benjiamino faux leather power lift chair,review_count >= 10,0.5407,792,0.3952,5,4
+197,desk for kids tjat ate 10 year old,review_count >= 10,0.5407,41,0.4146,23,7
+198,cake plates with tops,review_count >= 10,0.5407,82,0.4634,10,10
+202,full mattress padded liner,review_count >= 10,0.5407,83,0.759,45,37
+203,ge top loading washer 4.5,review_count >= 10,0.5407,87,0.8046,5,5
+204,fleur de lis living candle wall sconce bronze,review_count >= 10,0.5407,191,0.3979,7,4
+205,ines shag rug w003096809,review_count >= 10,0.5407,93,0.3441,12,10
+210,love seat wide faux leather tuxedo arm sofa,review_count >= 10,0.5407,1045,0.5282,9,2
+215,king adjustable bed including mattress,review_count >= 10,0.5407,250,0.4,30,17
+216,music plug wall plate,review_count >= 10,0.5407,189,0.2487,8,0
+220,sheets for twinxl,review_count >= 10,0.5407,127,0.3858,52,13
+221,small space dining table and chairs sets,review_count >= 10,0.5407,1719,0.6033,73,34
+222,small loving roomtables,review_count >= 10,0.5407,77,0.6753,31,31
+224,twin over full bunk beds cool desins,review_count >= 10,0.5407,73,0.6712,22,17
+226,power lift chair,review_count >= 10,0.5407,316,0.2975,197,75
+227,owl,review_count >= 10,0.5407,203,0.4926,176,91
+228,bee,review_count >= 10,0.5407,244,0.4467,178,75
+229,waterfall faucet,review_count >= 10,0.5407,556,0.6745,133,92
+230,gold,review_count >= 10,0.5407,274,0.646,228,150
+231,anti fatigue mat,review_count >= 10,0.5407,359,0.6713,307,212
+232,storage dresser,review_count >= 10,0.5407,2329,0.6226,423,257
+233,kelly clarkson light fixtures,review_count >= 10,0.5407,156,0.6538,81,76
+234,artificial orchid arrangement,review_count >= 10,0.5407,144,0.4861,107,50
+235,bathroom wastebasket,review_count >= 10,0.5407,1368,0.617,133,94
+236,3 piece rug set with runners,review_count >= 10,0.5407,2202,0.6031,29,17
+238,outdoor seat/back cushion,review_count >= 10,0.5407,318,0.5535,54,44
+239,bathroom single faucet,review_count >= 10,0.5407,573,0.6387,146,111
+240,eiffel tower wall art,review_count >= 10,0.5407,68,0.2059,33,2
+241,decorative wall clocks,review_count >= 10,0.5407,243,0.5021,148,73
+242,accent leather chair,review_count >= 10,0.5407,283,0.4488,175,101
+243,indoor multi tiered plant stand,review_count >= 10,0.5407,210,0.4762,135,68
+244,pull out sleeper loveseat,review_count >= 10,0.5407,143,0.6434,9,5
+245,anchor decor,review_count >= 10,0.5407,485,0.3856,57,15
+246,clear shower curtain,review_count >= 10,0.5407,253,0.7628,12,11
+247,beaded curtains,review_count >= 10,0.5407,961,0.6597,40,14
+248,surge protector,review_count >= 10,0.5407,104,0.4135,39,9
+249,bistro table and chairs,review_count >= 10,0.5407,197,0.5685,124,73
+250,multi color rug,review_count >= 10,0.5407,131,0.6107,96,63
+251,coffee container,review_count >= 10,0.5407,1483,0.5462,90,54
+252,accent chairs living room,review_count >= 10,0.5407,443,0.4086,100,38
+253,antique brass faucet,review_count >= 10,0.5407,117,0.6752,5,4
+254,comfortable accent chair,review_count >= 10,0.5407,201,0.5323,131,78
+255,desk and chair set,review_count >= 10,0.5407,217,0.4562,107,45
+256,high weight capacity bunk beds,review_count >= 10,0.5407,138,0.7246,68,45
+257,living room coffee table sets,review_count >= 10,0.5407,1834,0.5453,132,99
+258,breakfast bar table,review_count >= 10,0.5407,127,0.6299,58,45
+260,retractable side awning,review_count >= 10,0.5407,68,0.5588,26,7
+261,semi flush foyer light,review_count >= 10,0.5407,175,0.6971,125,91
+262,bathroom freestanding cabinet,review_count >= 10,0.5407,138,0.6957,87,57
+263,small curtain rods,review_count >= 10,0.5407,291,0.622,75,62
+264,cortez pillow,review_count >= 10,0.5407,897,0.5095,15,0
+270,edge chair mat,review_count >= 10,0.5407,95,0.4947,42,18
+275,hinged square ottoman,review_count >= 10,0.5407,127,0.5827,13,13
+277,barstool patio sets,review_count >= 10,0.5407,256,0.4766,44,30
+278,parakeet toy,review_count >= 10,0.5407,112,0.4911,7,5
+285,"48"" sliding single track , barn door for laundry",review_count >= 10,0.5407,183,0.6175,7,7
+287,cover set for outdoor furniture,review_count >= 10,0.5407,406,0.4384,45,7
+289,coma inducer comforter king set,review_count >= 10,0.5407,251,0.7052,27,17
+291,front door cabinet with doors,review_count >= 10,0.5407,218,0.6101,15,14
+292,decorative white pillow,review_count >= 10,0.5407,204,0.3922,12,12
+293,wood floor protector mat,review_count >= 10,0.5407,103,0.5922,13,7
+295,end table between recliners,review_count >= 10,0.5407,139,0.6763,6,5
+297,seat cushions desk,review_count >= 10,0.5407,487,0.5133,8,2
+298,small woven pouf,review_count >= 10,0.5407,98,0.7245,9,5
+302,mattress foam topper queen,review_count >= 10,0.5407,238,0.7059,59,51
+303,hawaii vintage art,review_count >= 10,0.5407,72,0.1528,8,0
+305,ligth bulb,review_count >= 10,0.5407,299,0.4849,193,101
+307,real touch roses floral arrangements in glass vase,review_count >= 10,0.5407,189,0.4974,6,2
+312,coat rack for bedroom,review_count >= 10,0.5407,119,0.605,10,10
+314,body pillow and case,review_count >= 10,0.5407,145,0.6621,11,9
+325,outdoor waterproof chest,review_count >= 10,0.5407,120,0.6167,46,38
+327,kohler purist brushed bronze,review_count >= 10,0.5407,116,0.5517,8,8
+331,upholstered girls bed,review_count >= 10,0.5407,533,0.5572,52,34
+333,stainless steel colander set,review_count >= 10,0.5407,315,0.5968,21,15
+334,itchington butterfly,review_count >= 10,0.5407,122,0.418,6,6
+335,canadian,review_count >= 10,0.5407,81,0.1605,42,9
+339,ruckus chair,review_count >= 10,0.5407,3044,0.5352,6,0
+341,canvas map art,review_count >= 10,0.5407,199,0.2613,22,7
+346,nesting tray set,review_count >= 10,0.5407,110,0.6091,19,4
+349,mud room sign,review_count >= 10,0.5407,98,0.2245,5,2
+352,amarillo,review_count >= 10,0.5407,81,0.1235,29,2
+355,argenteuil,review_count >= 10,0.5407,59,0.1356,30,2
+357,tall free standing pet gate,review_count >= 10,0.5407,355,0.6845,34,25
+359,french molding,review_count >= 10,0.5407,203,0.4039,8,0
+361,kisner,review_count >= 10,0.5407,98,0.1224,25,2
+365,gas detector,review_count >= 10,0.5407,130,0.6615,9,2
+367,wooden chair outdoor,review_count >= 10,0.5407,202,0.6188,42,30
+368,pasta tools,review_count >= 10,0.5407,143,0.5105,81,34
+371,milk cow chair,review_count >= 10,0.5407,112,0.3571,8,6
+380,gravity feeder,review_count >= 10,0.5407,124,0.4516,6,3
+384,dining table vinyl cloth,review_count >= 10,0.5407,687,0.607,20,18
+389,brush nickel faucet bathroom,review_count >= 10,0.5407,337,0.7033,157,130
+391,"writing desk 48""",review_count >= 10,0.5407,229,0.5415,8,2
+398,super bright lights,review_count >= 10,0.5407,107,0.3178,19,8
+401,glass lsmp shades,review_count >= 10,0.5407,55,0.4545,18,6
+402,modern farmhouse lighting semi flush mount,review_count >= 10,0.5407,251,0.6733,7,7
+403,wood rack wide,review_count >= 10,0.5407,149,0.5235,31,29
+406,refrigerator with ice an water in door,review_count >= 10,0.5407,98,0.7041,22,22
+407,huge bookcase,review_count >= 10,0.5407,331,0.4985,11,6
+408,girl reading statue,review_count >= 10,0.5407,102,0.4706,31,8
+409,teal chair,review_count >= 10,0.5407,3393,0.5479,40,37
+410,pool floats,review_count >= 10,0.5407,281,0.5694,58,35
+411,outdoor clock,review_count >= 10,0.5407,1566,0.5932,85,50
+414,shower hooks,review_count >= 10,0.5407,914,0.6236,165,123
+415,toilet paper stand,review_count >= 10,0.5407,151,0.8808,75,64
+417,twin bed frame,review_count >= 10,0.5407,567,0.642,188,97
+418,writing desk,review_count >= 10,0.5407,1123,0.5254,608,346
+419,living room ideas,review_count >= 10,0.5407,21,0.2381,16,1
+420,tile backsplash,review_count >= 10,0.5407,1013,0.4965,766,405
+421,dining room tables,review_count >= 10,0.5407,759,0.6008,649,394
+422,ergonomic chair,review_count >= 10,0.5407,3328,0.5376,428,244
+423,wall shelves,review_count >= 10,0.5407,3034,0.5412,285,184
+425,side table with storage,review_count >= 10,0.5407,743,0.7052,56,41
+426,outdoor storage,review_count >= 10,0.5407,3254,0.6349,223,170
+428,kitchen storage cabinet,review_count >= 10,0.5407,537,0.6276,66,52
+429,gray dresser,review_count >= 10,0.5407,860,0.4826,94,70
+430,30 inch bathroom vanity,review_count >= 10,0.5407,662,0.5332,98,63
+431,shoe bench entryway,review_count >= 10,0.5407,160,0.8625,75,61
+432,butcher block island,review_count >= 10,0.5407,176,0.7273,42,20
+433,trundle daybed,review_count >= 10,0.5407,273,0.6484,113,84
+434,bathroom lighting,review_count >= 10,0.5407,3530,0.5496,226,138
+436,full bed with trundle,review_count >= 10,0.5407,214,0.5421,46,21
+437,kitchen islands with seating,review_count >= 10,0.5407,195,0.7128,47,35
+438,indoor water fountain,review_count >= 10,0.5407,156,0.5705,101,54
+439,parsons chairs,review_count >= 10,0.5407,3276,0.5406,216,107
+440,wood bar stools,review_count >= 10,0.5407,777,0.6409,255,155
+441,desk for kids,review_count >= 10,0.5407,1385,0.5155,78,50
+442,above toilet cabinet,review_count >= 10,0.5407,1137,0.6218,70,51
+443,patio design,review_count >= 10,0.5407,409,0.4597,352,173
+444,outdoor lounge chair,review_count >= 10,0.5407,365,0.6685,114,70
+445,chaise lounge couch,review_count >= 10,0.5407,350,0.6029,170,92
+446,card table,review_count >= 10,0.5407,4326,0.5846,57,30
+448,bed side table,review_count >= 10,0.5407,203,0.7537,81,80
+449,living room designs,review_count >= 10,0.5407,172,0.2151,164,34
+453,midcentury tv unit,review_count >= 10,0.5407,118,0.5593,25,19
+456,wall design shelf,review_count >= 10,0.5407,221,0.5882,76,50
+459,tye dye duvet cover,review_count >= 10,0.5407,205,0.4341,19,0
+460,small wardrobe grey,review_count >= 10,0.5407,111,0.5495,7,2
+463,bistro sets patio,review_count >= 10,0.5407,274,0.4708,139,85
+464,cake cutlery,review_count >= 10,0.5407,157,0.3312,85,13
+469,garage sports storage rack,review_count >= 10,0.5407,161,0.4845,64,34
+470,elephant framed,review_count >= 10,0.5407,638,0.4028,45,3
+472,window wall accent,review_count >= 10,0.5407,108,0.6852,47,27
+473,chair pillow cushion,review_count >= 10,0.5407,286,0.7517,126,92
+476,hardwood beds,review_count >= 10,0.5407,2224,0.5854,639,315
+482,48 inch kitchen hood,review_count >= 10,0.5407,104,0.6827,12,6
+0,salon chair,rating_count >= 50,0.3681,3302,0.3728,39,3
+1,smart coffee table,rating_count >= 50,0.3681,1436,0.3774,8,7
+2,dinosaur,rating_count >= 50,0.3681,165,0.1273,151,20
+3,turquoise pillows,rating_count >= 50,0.3681,997,0.3621,55,27
+4,chair and a half recliner,rating_count >= 50,0.3681,239,0.3975,23,11
+5,sofa with ottoman,rating_count >= 50,0.3681,1344,0.3795,179,73
+6,acrylic clear chair,rating_count >= 50,0.3681,109,0.3578,43,9
+7,driftwood mirror,rating_count >= 50,0.3681,603,0.4013,23,1
+8,home sweet home sign,rating_count >= 50,0.3681,105,0.0952,25,3
+9,coffee table fire pit,rating_count >= 50,0.3681,1516,0.3892,74,44
+10,king poster bed,rating_count >= 50,0.3681,177,0.3051,21,7
+11,ombre rug,rating_count >= 50,0.3681,1428,0.4048,65,13
+12,large spoon and fork wall decor,rating_count >= 50,0.3681,226,0.2566,27,4
+13,outdoor privacy wall,rating_count >= 50,0.3681,122,0.5656,46,19
+14,beds that have leds,rating_count >= 50,0.3681,2692,0.4138,20,11
+17,closet storage with zipper,rating_count >= 50,0.3681,103,0.3398,21,4
+18,chrome bathroom 4 light vanity light,rating_count >= 50,0.3681,1053,0.3932,34,14
+20,foutains with brick look,rating_count >= 50,0.3681,94,0.4043,12,5
+22,light and navy blue decorative pillow,rating_count >= 50,0.3681,251,0.3347,22,14
+24,wood coffee table set by storage,rating_count >= 50,0.3681,2560,0.4215,84,31
+25,sunflower,rating_count >= 50,0.3681,242,0.2397,227,56
+26,leather chairs,rating_count >= 50,0.3681,3746,0.3697,876,300
+27,outdoor welcome rug,rating_count >= 50,0.3681,344,0.5349,100,39
+28,rooster decor,rating_count >= 50,0.3681,725,0.1724,175,12
+29,bathroom vanity knobs,rating_count >= 50,0.3681,802,0.3628,138,72
+30,3 1/2 inch drawer pull,rating_count >= 50,0.3681,549,0.4554,88,27
+33,non slip shower floor tile,rating_count >= 50,0.3681,669,0.4021,125,59
+34,bar stool with backrest,rating_count >= 50,0.3681,740,0.5054,374,207
+35,enclosed shoe rack,rating_count >= 50,0.3681,174,0.7011,51,39
+36,laundry basket with wheels,rating_count >= 50,0.3681,157,0.5796,37,19
+37,bar stool 24 inches height,rating_count >= 50,0.3681,875,0.4823,110,64
+39,door jewelry organizer,rating_count >= 50,0.3681,149,0.2953,31,9
+40,elegant executive chair,rating_count >= 50,0.3681,166,0.4398,40,22
+41,closet pull out valet rod,rating_count >= 50,0.3681,143,0.1748,19,6
+43,solid teak end table,rating_count >= 50,0.3681,1231,0.4224,22,6
+44,chrome shower head and valve,rating_count >= 50,0.3681,219,0.3059,33,11
+45,70s inspired furniture,rating_count >= 50,0.3681,169,0.1834,20,5
+46,beach blue headboard,rating_count >= 50,0.3681,104,0.6731,5,1
+50,tufted chair with gold legs,rating_count >= 50,0.3681,404,0.4876,28,20
+54,wayfair sleep zippered,rating_count >= 50,0.3681,143,0.7413,5,5
+58,medium size chandelier,rating_count >= 50,0.3681,164,0.5732,63,37
+59,broadway lever,rating_count >= 50,0.3681,165,0.3212,43,21
+62,7qt slow cooker,rating_count >= 50,0.3681,157,0.4331,9,2
+63,monthly calendar,rating_count >= 50,0.3681,115,0.113,72,10
+65,gnome fairy garden,rating_count >= 50,0.3681,156,0.3333,38,21
+68,nautical platters,rating_count >= 50,0.3681,204,0.049,89,0
+69,wall sconce with usb port,rating_count >= 50,0.3681,235,0.1915,13,0
+71,infant girl crib bedding,rating_count >= 50,0.3681,139,0.2662,47,16
+72,fold in half table,rating_count >= 50,0.3681,174,0.3908,85,16
+80,7 draw white dresser,rating_count >= 50,0.3681,198,0.404,39,17
+81,orren ellis l shape desk,rating_count >= 50,0.3681,233,0.2017,75,6
+82,bathroom vanity with counter space,rating_count >= 50,0.3681,668,0.3278,53,34
+86,aloe vera plant pot,rating_count >= 50,0.3681,142,0.0845,15,0
+91,industrial pipe dining  table,rating_count >= 50,0.3681,686,0.3994,8,3
+93,outdoor sectional dining,rating_count >= 50,0.3681,233,0.1931,58,12
+95,entertainment stand end table,rating_count >= 50,0.3681,820,0.4988,49,15
+96,bar room wall decor,rating_count >= 50,0.3681,384,0.3307,75,5
+100,tufted upholstered bed diamond,rating_count >= 50,0.3681,887,0.434,211,107
+102,flamingo,rating_count >= 50,0.3681,68,0.0147,57,0
+103,kitchen anti fatigue mats,rating_count >= 50,0.3681,368,0.3533,230,98
+104,flour and sugar containers,rating_count >= 50,0.3681,179,0.3631,12,2
+105,outdoor movie screen,rating_count >= 50,0.3681,149,0.1141,62,3
+106,bed risers,rating_count >= 50,0.3681,2246,0.415,36,9
+107,front porch furniture sets,rating_count >= 50,0.3681,309,0.3689,43,24
+108,ayesha curry kitchen,rating_count >= 50,0.3681,131,0.2519,81,26
+109,hillsby oriental rug,rating_count >= 50,0.3681,247,0.6478,39,34
+111,delta trinsic,rating_count >= 50,0.3681,161,0.3665,69,40
+112,pineapple,rating_count >= 50,0.3681,271,0.2399,266,65
+113,led light strip,rating_count >= 50,0.3681,432,0.3773,75,11
+115,peacock,rating_count >= 50,0.3681,224,0.2232,202,46
+117,tall storage cabinet,rating_count >= 50,0.3681,430,0.414,128,54
+118,body pillow case,rating_count >= 50,0.3681,216,0.338,94,24
+119,welcome sign,rating_count >= 50,0.3681,441,0.2608,158,47
+120,zodiac pillow,rating_count >= 50,0.3681,979,0.3606,33,0
+121,upholstered bed,rating_count >= 50,0.3681,2977,0.4192,726,339
+122,king size bed,rating_count >= 50,0.3681,448,0.5424,375,212
+123,entrance table,rating_count >= 50,0.3681,4329,0.4304,187,132
+124,unique coffee tables,rating_count >= 50,0.3681,1467,0.379,324,136
+126,leather dining chairs,rating_count >= 50,0.3681,719,0.3477,241,67
+127,wine bar,rating_count >= 50,0.3681,1580,0.4835,159,51
+128,block coffee table,rating_count >= 50,0.3681,1455,0.378,113,22
+129,wainscoting ideas,rating_count >= 50,0.3681,185,0.1405,28,3
+130,entertainment console,rating_count >= 50,0.3681,875,0.504,187,135
+131,kids chair,rating_count >= 50,0.3681,3479,0.3673,173,58
+132,farmhouse cabinet,rating_count >= 50,0.3681,1260,0.4103,42,20
+133,outdoor light fixtures,rating_count >= 50,0.3681,227,0.5242,170,80
+135,low profile loveseat recliner,rating_count >= 50,0.3681,552,0.4348,10,1
+137,orren ellis l shaped desk,rating_count >= 50,0.3681,233,0.2017,80,9
+138,glass doors for bath,rating_count >= 50,0.3681,172,0.4186,142,62
+142,kitchen wooden stand,rating_count >= 50,0.3681,203,0.5369,5,2
+144,rug plum,rating_count >= 50,0.3681,1423,0.4041,116,20
+145,liberty hardware francisco,rating_count >= 50,0.3681,143,0.4895,32,24
+147,drum picture,rating_count >= 50,0.3681,425,0.3412,12,0
+148,industrial,rating_count >= 50,0.3681,249,0.4337,194,94
+149,mid century modern,rating_count >= 50,0.3681,173,0.4393,155,72
+150,dumbbells,rating_count >= 50,0.3681,54,0.0556,21,2
+151,leather chair,rating_count >= 50,0.3681,3042,0.3813,630,232
+152,wishbone chair,rating_count >= 50,0.3681,3286,0.374,46,8
+153,bohemian,rating_count >= 50,0.3681,178,0.3708,145,59
+155,floating bed,rating_count >= 50,0.3681,2376,0.4175,8,3
+156,papasan chair frame only,rating_count >= 50,0.3681,150,0.2467,19,5
+157,velvet chaise,rating_count >= 50,0.3681,1085,0.3668,51,23
+158,led nightstand,rating_count >= 50,0.3681,834,0.4005,44,17
+159,meditation,rating_count >= 50,0.3681,122,0.1967,93,21
+160,marble,rating_count >= 50,0.3681,242,0.2603,226,61
+161,accent chair recliner,rating_count >= 50,0.3681,205,0.3756,38,28
+162,turquoise chair,rating_count >= 50,0.3681,3354,0.3748,23,16
+163,dual monitor stand,rating_count >= 50,0.3681,94,0.2128,47,4
+164,modern outdoor furniture,rating_count >= 50,0.3681,195,0.2513,128,27
+165,kitchen storage shelves,rating_count >= 50,0.3681,193,0.399,69,25
+166,feather wall art,rating_count >= 50,0.3681,111,0.2252,26,4
+167,camper,rating_count >= 50,0.3681,136,0.1397,87,6
+169,coffee bar buffet,rating_count >= 50,0.3681,126,0.3651,27,7
+170,zen,rating_count >= 50,0.3681,127,0.1969,99,21
+172,picasso,rating_count >= 50,0.3681,59,0.1017,42,4
+175,basket planter,rating_count >= 50,0.3681,564,0.2606,70,5
+176,mexican art,rating_count >= 50,0.3681,397,0.1108,23,0
+177,rustic storage cabinet,rating_count >= 50,0.3681,378,0.3466,16,11
+178,almost heaven sauna,rating_count >= 50,0.3681,74,0.027,24,2
+180,outdoor lounge cushions,rating_count >= 50,0.3681,403,0.3598,72,43
+181,e12/candelabra,rating_count >= 50,0.3681,122,0.3361,104,29
+182,penny round tile,rating_count >= 50,0.3681,98,0.1531,58,10
+183,farmhouse bread box,rating_count >= 50,0.3681,78,0.6282,6,4
+184,sugar canister,rating_count >= 50,0.3681,185,0.3135,59,20
+185,lunch bag,rating_count >= 50,0.3681,124,0.2823,34,2
+188,"bedroom wall decor floral, multicolored with some teal (prints)",rating_count >= 50,0.3681,277,0.231,8,3
+189,big basket for dirty cloths,rating_count >= 50,0.3681,73,0.3425,31,18
+190,benjiamino faux leather power lift chair,rating_count >= 50,0.3681,792,0.2222,5,2
+197,desk for kids tjat ate 10 year old,rating_count >= 50,0.3681,41,0.2439,23,4
+198,cake plates with tops,rating_count >= 50,0.3681,82,0.1829,10,3
+202,full mattress padded liner,rating_count >= 50,0.3681,83,0.6265,45,34
+203,ge top loading washer 4.5,rating_count >= 50,0.3681,87,0.7701,5,5
+204,fleur de lis living candle wall sconce bronze,rating_count >= 50,0.3681,191,0.2356,7,2
+205,ines shag rug w003096809,rating_count >= 50,0.3681,93,0.2581,12,10
+210,love seat wide faux leather tuxedo arm sofa,rating_count >= 50,0.3681,1045,0.3483,9,0
+215,king adjustable bed including mattress,rating_count >= 50,0.3681,250,0.284,30,14
+216,music plug wall plate,rating_count >= 50,0.3681,189,0.164,8,0
+220,sheets for twinxl,rating_count >= 50,0.3681,127,0.2913,52,9
+221,small space dining table and chairs sets,rating_count >= 50,0.3681,1719,0.4241,73,26
+222,small loving roomtables,rating_count >= 50,0.3681,77,0.6494,31,31
+224,twin over full bunk beds cool desins,rating_count >= 50,0.3681,73,0.4932,22,13
+226,power lift chair,rating_count >= 50,0.3681,316,0.1646,197,43
+227,owl,rating_count >= 50,0.3681,203,0.2118,176,38
+228,bee,rating_count >= 50,0.3681,244,0.2049,178,25
+229,waterfall faucet,rating_count >= 50,0.3681,556,0.4101,133,49
+230,gold,rating_count >= 50,0.3681,274,0.4635,228,107
+231,anti fatigue mat,rating_count >= 50,0.3681,359,0.3454,307,110
+232,storage dresser,rating_count >= 50,0.3681,2329,0.4599,423,189
+233,kelly clarkson light fixtures,rating_count >= 50,0.3681,156,0.4872,81,60
+234,artificial orchid arrangement,rating_count >= 50,0.3681,144,0.2292,107,26
+235,bathroom wastebasket,rating_count >= 50,0.3681,1368,0.3874,133,53
+236,3 piece rug set with runners,rating_count >= 50,0.3681,2202,0.4069,29,8
+238,outdoor seat/back cushion,rating_count >= 50,0.3681,318,0.3553,54,37
+239,bathroom single faucet,rating_count >= 50,0.3681,573,0.4311,146,79
+240,eiffel tower wall art,rating_count >= 50,0.3681,68,0.1324,33,1
+241,decorative wall clocks,rating_count >= 50,0.3681,243,0.3416,148,59
+242,accent leather chair,rating_count >= 50,0.3681,283,0.2792,175,64
+243,indoor multi tiered plant stand,rating_count >= 50,0.3681,210,0.2571,135,37
+244,pull out sleeper loveseat,rating_count >= 50,0.3681,143,0.4056,9,4
+245,anchor decor,rating_count >= 50,0.3681,485,0.2103,57,9
+246,clear shower curtain,rating_count >= 50,0.3681,253,0.5455,12,8
+247,beaded curtains,rating_count >= 50,0.3681,961,0.4818,40,1
+248,surge protector,rating_count >= 50,0.3681,104,0.2404,39,3
+249,bistro table and chairs,rating_count >= 50,0.3681,197,0.3858,124,54
+250,multi color rug,rating_count >= 50,0.3681,131,0.4733,96,48
+251,coffee container,rating_count >= 50,0.3681,1483,0.3675,90,24
+252,accent chairs living room,rating_count >= 50,0.3681,443,0.2641,100,29
+253,antique brass faucet,rating_count >= 50,0.3681,117,0.4701,5,2
+254,comfortable accent chair,rating_count >= 50,0.3681,201,0.4478,131,69
+255,desk and chair set,rating_count >= 50,0.3681,217,0.2396,107,21
+256,high weight capacity bunk beds,rating_count >= 50,0.3681,138,0.5362,68,33
+257,living room coffee table sets,rating_count >= 50,0.3681,1834,0.3833,132,81
+258,breakfast bar table,rating_count >= 50,0.3681,127,0.4646,58,36
+260,retractable side awning,rating_count >= 50,0.3681,68,0.3824,26,1
+261,semi flush foyer light,rating_count >= 50,0.3681,175,0.5429,125,76
+262,bathroom freestanding cabinet,rating_count >= 50,0.3681,138,0.5725,87,46
+263,small curtain rods,rating_count >= 50,0.3681,291,0.5017,75,47
+264,cortez pillow,rating_count >= 50,0.3681,897,0.3634,15,0
+270,edge chair mat,rating_count >= 50,0.3681,95,0.2947,42,10
+275,hinged square ottoman,rating_count >= 50,0.3681,127,0.5118,13,12
+277,barstool patio sets,rating_count >= 50,0.3681,256,0.2812,44,21
+278,parakeet toy,rating_count >= 50,0.3681,112,0.1875,7,0
+285,"48"" sliding single track , barn door for laundry",rating_count >= 50,0.3681,183,0.3607,7,3
+287,cover set for outdoor furniture,rating_count >= 50,0.3681,406,0.2611,45,1
+289,coma inducer comforter king set,rating_count >= 50,0.3681,251,0.4861,27,5
+291,front door cabinet with doors,rating_count >= 50,0.3681,218,0.445,15,14
+292,decorative white pillow,rating_count >= 50,0.3681,204,0.3088,12,12
+293,wood floor protector mat,rating_count >= 50,0.3681,103,0.3495,13,6
+295,end table between recliners,rating_count >= 50,0.3681,139,0.5612,6,4
+297,seat cushions desk,rating_count >= 50,0.3681,487,0.3984,8,1
+298,small woven pouf,rating_count >= 50,0.3681,98,0.4898,9,4
+302,mattress foam topper queen,rating_count >= 50,0.3681,238,0.5882,59,42
+303,hawaii vintage art,rating_count >= 50,0.3681,72,0.0417,8,0
+305,ligth bulb,rating_count >= 50,0.3681,299,0.3211,193,60
+307,real touch roses floral arrangements in glass vase,rating_count >= 50,0.3681,189,0.2434,6,1
+312,coat rack for bedroom,rating_count >= 50,0.3681,119,0.4874,10,9
+314,body pillow and case,rating_count >= 50,0.3681,145,0.3655,11,6
+325,outdoor waterproof chest,rating_count >= 50,0.3681,120,0.4583,46,30
+327,kohler purist brushed bronze,rating_count >= 50,0.3681,116,0.3362,8,6
+331,upholstered girls bed,rating_count >= 50,0.3681,533,0.4465,52,31
+333,stainless steel colander set,rating_count >= 50,0.3681,315,0.3492,21,6
+334,itchington butterfly,rating_count >= 50,0.3681,122,0.3115,6,5
+335,canadian,rating_count >= 50,0.3681,81,0.0741,42,4
+339,ruckus chair,rating_count >= 50,0.3681,3044,0.3716,6,0
+341,canvas map art,rating_count >= 50,0.3681,199,0.191,22,6
+346,nesting tray set,rating_count >= 50,0.3681,110,0.4909,19,2
+349,mud room sign,rating_count >= 50,0.3681,98,0.0918,5,0
+352,amarillo,rating_count >= 50,0.3681,81,0.1111,29,2
+355,argenteuil,rating_count >= 50,0.3681,59,0.0847,30,0
+357,tall free standing pet gate,rating_count >= 50,0.3681,355,0.4845,34,17
+359,french molding,rating_count >= 50,0.3681,203,0.266,8,0
+361,kisner,rating_count >= 50,0.3681,98,0.0714,25,1
+365,gas detector,rating_count >= 50,0.3681,130,0.4923,9,1
+367,wooden chair outdoor,rating_count >= 50,0.3681,202,0.4208,42,23
+368,pasta tools,rating_count >= 50,0.3681,143,0.3077,81,22
+371,milk cow chair,rating_count >= 50,0.3681,112,0.2321,8,3
+380,gravity feeder,rating_count >= 50,0.3681,124,0.2419,6,1
+384,dining table vinyl cloth,rating_count >= 50,0.3681,687,0.4076,20,12
+389,brush nickel faucet bathroom,rating_count >= 50,0.3681,337,0.4688,157,96
+391,"writing desk 48""",rating_count >= 50,0.3681,229,0.3755,8,1
+398,super bright lights,rating_count >= 50,0.3681,107,0.243,19,7
+401,glass lsmp shades,rating_count >= 50,0.3681,55,0.1636,18,1
+402,modern farmhouse lighting semi flush mount,rating_count >= 50,0.3681,251,0.498,7,6
+403,wood rack wide,rating_count >= 50,0.3681,149,0.3423,31,16
+406,refrigerator with ice an water in door,rating_count >= 50,0.3681,98,0.5816,22,22
+407,huge bookcase,rating_count >= 50,0.3681,331,0.3505,11,3
+408,girl reading statue,rating_count >= 50,0.3681,102,0.2255,31,3
+409,teal chair,rating_count >= 50,0.3681,3393,0.3784,40,33
+410,pool floats,rating_count >= 50,0.3681,281,0.3808,58,9
+411,outdoor clock,rating_count >= 50,0.3681,1566,0.4004,85,26
+414,shower hooks,rating_count >= 50,0.3681,914,0.3786,165,70
+415,toilet paper stand,rating_count >= 50,0.3681,151,0.6887,75,43
+417,twin bed frame,rating_count >= 50,0.3681,567,0.5203,188,74
+418,writing desk,rating_count >= 50,0.3681,1123,0.3571,608,243
+419,living room ideas,rating_count >= 50,0.3681,21,0.1905,16,0
+420,tile backsplash,rating_count >= 50,0.3681,1013,0.2182,766,185
+421,dining room tables,rating_count >= 50,0.3681,759,0.415,649,269
+422,ergonomic chair,rating_count >= 50,0.3681,3328,0.3714,428,184
+423,wall shelves,rating_count >= 50,0.3681,3034,0.3454,285,129
+425,side table with storage,rating_count >= 50,0.3681,743,0.5882,56,33
+426,outdoor storage,rating_count >= 50,0.3681,3254,0.4594,223,120
+428,kitchen storage cabinet,rating_count >= 50,0.3681,537,0.4358,66,44
+429,gray dresser,rating_count >= 50,0.3681,860,0.357,94,57
+430,30 inch bathroom vanity,rating_count >= 50,0.3681,662,0.3248,98,36
+431,shoe bench entryway,rating_count >= 50,0.3681,160,0.725,75,49
+432,butcher block island,rating_count >= 50,0.3681,176,0.5284,42,14
+433,trundle daybed,rating_count >= 50,0.3681,273,0.5055,113,68
+434,bathroom lighting,rating_count >= 50,0.3681,3530,0.3785,226,115
+436,full bed with trundle,rating_count >= 50,0.3681,214,0.3925,46,12
+437,kitchen islands with seating,rating_count >= 50,0.3681,195,0.5436,47,26
+438,indoor water fountain,rating_count >= 50,0.3681,156,0.2756,101,22
+439,parsons chairs,rating_count >= 50,0.3681,3276,0.3739,216,74
+440,wood bar stools,rating_count >= 50,0.3681,777,0.5084,255,127
+441,desk for kids,rating_count >= 50,0.3681,1385,0.33,78,28
+442,above toilet cabinet,rating_count >= 50,0.3681,1137,0.4529,70,48
+443,patio design,rating_count >= 50,0.3681,409,0.2885,352,106
+444,outdoor lounge chair,rating_count >= 50,0.3681,365,0.4658,114,50
+445,chaise lounge couch,rating_count >= 50,0.3681,350,0.4686,170,67
+446,card table,rating_count >= 50,0.3681,4326,0.4288,57,12
+448,bed side table,rating_count >= 50,0.3681,203,0.6108,81,70
+449,living room designs,rating_count >= 50,0.3681,172,0.0814,164,11
+453,midcentury tv unit,rating_count >= 50,0.3681,118,0.5339,25,17
+456,wall design shelf,rating_count >= 50,0.3681,221,0.3937,76,26
+459,tye dye duvet cover,rating_count >= 50,0.3681,205,0.2927,19,0
+460,small wardrobe grey,rating_count >= 50,0.3681,111,0.3964,7,1
+463,bistro sets patio,rating_count >= 50,0.3681,274,0.292,139,61
+464,cake cutlery,rating_count >= 50,0.3681,157,0.1019,85,1
+469,garage sports storage rack,rating_count >= 50,0.3681,161,0.2112,64,12
+470,elephant framed,rating_count >= 50,0.3681,638,0.2884,45,1
+472,window wall accent,rating_count >= 50,0.3681,108,0.4259,47,10
+473,chair pillow cushion,rating_count >= 50,0.3681,286,0.5559,126,65
+476,hardwood beds,rating_count >= 50,0.3681,2224,0.4281,639,223
+482,48 inch kitchen hood,rating_count >= 50,0.3681,104,0.4808,12,3
+0,salon chair,average_rating >= 4.8,0.2487,3302,0.1835,39,9
+1,smart coffee table,average_rating >= 4.8,0.2487,1436,0.2159,8,1
+2,dinosaur,average_rating >= 4.8,0.2487,165,0.503,151,78
+3,turquoise pillows,average_rating >= 4.8,0.2487,997,0.2126,55,16
+4,chair and a half recliner,average_rating >= 4.8,0.2487,239,0.1088,23,4
+5,sofa with ottoman,average_rating >= 4.8,0.2487,1344,0.1667,179,12
+6,acrylic clear chair,average_rating >= 4.8,0.2487,109,0.2294,43,9
+7,driftwood mirror,average_rating >= 4.8,0.2487,603,0.3897,23,7
+8,home sweet home sign,average_rating >= 4.8,0.2487,105,0.3524,25,9
+9,coffee table fire pit,average_rating >= 4.8,0.2487,1516,0.2111,74,7
+10,king poster bed,average_rating >= 4.8,0.2487,177,0.1412,21,9
+11,ombre rug,average_rating >= 4.8,0.2487,1428,0.2255,65,11
+12,large spoon and fork wall decor,average_rating >= 4.8,0.2487,226,0.3717,27,12
+13,outdoor privacy wall,average_rating >= 4.8,0.2487,122,0.3279,46,8
+14,beds that have leds,average_rating >= 4.8,0.2487,2692,0.1813,20,1
+17,closet storage with zipper,average_rating >= 4.8,0.2487,103,0.1553,21,2
+18,chrome bathroom 4 light vanity light,average_rating >= 4.8,0.2487,1053,0.3001,34,11
+20,foutains with brick look,average_rating >= 4.8,0.2487,94,0.117,12,1
+22,light and navy blue decorative pillow,average_rating >= 4.8,0.2487,251,0.1912,22,9
+24,wood coffee table set by storage,average_rating >= 4.8,0.2487,2560,0.2117,84,12
+25,sunflower,average_rating >= 4.8,0.2487,242,0.4215,227,96
+26,leather chairs,average_rating >= 4.8,0.2487,3746,0.1893,876,169
+27,outdoor welcome rug,average_rating >= 4.8,0.2487,344,0.4012,100,34
+28,rooster decor,average_rating >= 4.8,0.2487,725,0.349,175,72
+29,bathroom vanity knobs,average_rating >= 4.8,0.2487,802,0.2893,138,82
+30,3 1/2 inch drawer pull,average_rating >= 4.8,0.2487,549,0.4845,88,55
+33,non slip shower floor tile,average_rating >= 4.8,0.2487,669,0.4514,125,69
+34,bar stool with backrest,average_rating >= 4.8,0.2487,740,0.2243,374,71
+35,enclosed shoe rack,average_rating >= 4.8,0.2487,174,0.0977,51,2
+36,laundry basket with wheels,average_rating >= 4.8,0.2487,157,0.172,37,11
+37,bar stool 24 inches height,average_rating >= 4.8,0.2487,875,0.224,110,28
+39,door jewelry organizer,average_rating >= 4.8,0.2487,149,0.2215,31,11
+40,elegant executive chair,average_rating >= 4.8,0.2487,166,0.0964,40,3
+41,closet pull out valet rod,average_rating >= 4.8,0.2487,143,0.2517,19,7
+43,solid teak end table,average_rating >= 4.8,0.2487,1231,0.2356,22,7
+44,chrome shower head and valve,average_rating >= 4.8,0.2487,219,0.2557,33,8
+45,70s inspired furniture,average_rating >= 4.8,0.2487,169,0.213,20,4
+46,beach blue headboard,average_rating >= 4.8,0.2487,104,0.1827,5,0
+50,tufted chair with gold legs,average_rating >= 4.8,0.2487,404,0.1609,28,5
+54,wayfair sleep zippered,average_rating >= 4.8,0.2487,143,0.0839,5,1
+58,medium size chandelier,average_rating >= 4.8,0.2487,164,0.4817,63,28
+59,broadway lever,average_rating >= 4.8,0.2487,165,0.5273,43,29
+62,7qt slow cooker,average_rating >= 4.8,0.2487,157,0.4586,9,5
+63,monthly calendar,average_rating >= 4.8,0.2487,115,0.3217,72,27
+65,gnome fairy garden,average_rating >= 4.8,0.2487,156,0.4487,38,17
+68,nautical platters,average_rating >= 4.8,0.2487,204,0.3529,89,25
+69,wall sconce with usb port,average_rating >= 4.8,0.2487,235,0.2213,13,2
+71,infant girl crib bedding,average_rating >= 4.8,0.2487,139,0.518,47,27
+72,fold in half table,average_rating >= 4.8,0.2487,174,0.2644,85,20
+80,7 draw white dresser,average_rating >= 4.8,0.2487,198,0.1717,39,10
+81,orren ellis l shape desk,average_rating >= 4.8,0.2487,233,0.1288,75,7
+82,bathroom vanity with counter space,average_rating >= 4.8,0.2487,668,0.2246,53,7
+86,aloe vera plant pot,average_rating >= 4.8,0.2487,142,0.2535,15,3
+91,industrial pipe dining  table,average_rating >= 4.8,0.2487,686,0.2157,8,1
+93,outdoor sectional dining,average_rating >= 4.8,0.2487,233,0.1159,58,7
+95,entertainment stand end table,average_rating >= 4.8,0.2487,820,0.2329,49,9
+96,bar room wall decor,average_rating >= 4.8,0.2487,384,0.3568,75,17
+100,tufted upholstered bed diamond,average_rating >= 4.8,0.2487,887,0.1511,211,38
+102,flamingo,average_rating >= 4.8,0.2487,68,0.2206,57,14
+103,kitchen anti fatigue mats,average_rating >= 4.8,0.2487,368,0.2255,230,51
+104,flour and sugar containers,average_rating >= 4.8,0.2487,179,0.4022,12,6
+105,outdoor movie screen,average_rating >= 4.8,0.2487,149,0.3221,62,24
+106,bed risers,average_rating >= 4.8,0.2487,2246,0.1705,36,6
+107,front porch furniture sets,average_rating >= 4.8,0.2487,309,0.1359,43,7
+108,ayesha curry kitchen,average_rating >= 4.8,0.2487,131,0.4275,81,40
+109,hillsby oriental rug,average_rating >= 4.8,0.2487,247,0.1619,39,16
+111,delta trinsic,average_rating >= 4.8,0.2487,161,0.3665,69,29
+112,pineapple,average_rating >= 4.8,0.2487,271,0.4982,266,133
+113,led light strip,average_rating >= 4.8,0.2487,432,0.2431,75,18
+115,peacock,average_rating >= 4.8,0.2487,224,0.4018,202,83
+117,tall storage cabinet,average_rating >= 4.8,0.2487,430,0.0767,128,8
+118,body pillow case,average_rating >= 4.8,0.2487,216,0.2361,94,33
+119,welcome sign,average_rating >= 4.8,0.2487,441,0.322,158,52
+120,zodiac pillow,average_rating >= 4.8,0.2487,979,0.2135,33,1
+121,upholstered bed,average_rating >= 4.8,0.2487,2977,0.178,726,115
+122,king size bed,average_rating >= 4.8,0.2487,448,0.154,375,58
+123,entrance table,average_rating >= 4.8,0.2487,4329,0.2248,187,36
+124,unique coffee tables,average_rating >= 4.8,0.2487,1467,0.2202,324,76
+126,leather dining chairs,average_rating >= 4.8,0.2487,719,0.1989,241,41
+127,wine bar,average_rating >= 4.8,0.2487,1580,0.3278,159,28
+128,block coffee table,average_rating >= 4.8,0.2487,1455,0.2179,113,21
+129,wainscoting ideas,average_rating >= 4.8,0.2487,185,0.3459,28,12
+130,entertainment console,average_rating >= 4.8,0.2487,875,0.1806,187,20
+131,kids chair,average_rating >= 4.8,0.2487,3479,0.1886,173,56
+132,farmhouse cabinet,average_rating >= 4.8,0.2487,1260,0.1714,42,5
+133,outdoor light fixtures,average_rating >= 4.8,0.2487,227,0.2907,170,57
+135,low profile loveseat recliner,average_rating >= 4.8,0.2487,552,0.1431,10,2
+137,orren ellis l shaped desk,average_rating >= 4.8,0.2487,233,0.1288,80,9
+138,glass doors for bath,average_rating >= 4.8,0.2487,172,0.3488,142,52
+142,kitchen wooden stand,average_rating >= 4.8,0.2487,203,0.1429,5,0
+144,rug plum,average_rating >= 4.8,0.2487,1423,0.2256,116,23
+145,liberty hardware francisco,average_rating >= 4.8,0.2487,143,0.6014,32,25
+147,drum picture,average_rating >= 4.8,0.2487,425,0.3059,12,1
+148,industrial,average_rating >= 4.8,0.2487,249,0.245,194,47
+149,mid century modern,average_rating >= 4.8,0.2487,173,0.1965,155,32
+150,dumbbells,average_rating >= 4.8,0.2487,54,0.3333,21,14
+151,leather chair,average_rating >= 4.8,0.2487,3042,0.1854,630,142
+152,wishbone chair,average_rating >= 4.8,0.2487,3286,0.1838,46,10
+153,bohemian,average_rating >= 4.8,0.2487,178,0.3539,145,54
+155,floating bed,average_rating >= 4.8,0.2487,2376,0.1629,8,1
+156,papasan chair frame only,average_rating >= 4.8,0.2487,150,0.2333,19,5
+157,velvet chaise,average_rating >= 4.8,0.2487,1085,0.1558,51,9
+158,led nightstand,average_rating >= 4.8,0.2487,834,0.1954,44,5
+159,meditation,average_rating >= 4.8,0.2487,122,0.4426,93,43
+160,marble,average_rating >= 4.8,0.2487,242,0.3554,226,82
+161,accent chair recliner,average_rating >= 4.8,0.2487,205,0.0829,38,1
+162,turquoise chair,average_rating >= 4.8,0.2487,3354,0.1834,23,7
+163,dual monitor stand,average_rating >= 4.8,0.2487,94,0.3617,47,18
+164,modern outdoor furniture,average_rating >= 4.8,0.2487,195,0.1641,128,15
+165,kitchen storage shelves,average_rating >= 4.8,0.2487,193,0.2021,69,18
+166,feather wall art,average_rating >= 4.8,0.2487,111,0.3784,26,10
+167,camper,average_rating >= 4.8,0.2487,136,0.3971,87,41
+169,coffee bar buffet,average_rating >= 4.8,0.2487,126,0.2063,27,1
+170,zen,average_rating >= 4.8,0.2487,127,0.315,99,32
+172,picasso,average_rating >= 4.8,0.2487,59,0.2881,42,16
+175,basket planter,average_rating >= 4.8,0.2487,564,0.3652,70,32
+176,mexican art,average_rating >= 4.8,0.2487,397,0.2695,23,11
+177,rustic storage cabinet,average_rating >= 4.8,0.2487,378,0.0847,16,0
+178,almost heaven sauna,average_rating >= 4.8,0.2487,74,0.2297,24,11
+180,outdoor lounge cushions,average_rating >= 4.8,0.2487,403,0.196,72,24
+181,e12/candelabra,average_rating >= 4.8,0.2487,122,0.4098,104,45
+182,penny round tile,average_rating >= 4.8,0.2487,98,0.5204,58,35
+183,farmhouse bread box,average_rating >= 4.8,0.2487,78,0.3205,6,2
+184,sugar canister,average_rating >= 4.8,0.2487,185,0.3946,59,19
+185,lunch bag,average_rating >= 4.8,0.2487,124,0.3065,34,16
+188,"bedroom wall decor floral, multicolored with some teal (prints)",average_rating >= 4.8,0.2487,277,0.3574,8,1
+189,big basket for dirty cloths,average_rating >= 4.8,0.2487,73,0.3014,31,8
+190,benjiamino faux leather power lift chair,average_rating >= 4.8,0.2487,792,0.1616,5,0
+197,desk for kids tjat ate 10 year old,average_rating >= 4.8,0.2487,41,0.1463,23,3
+198,cake plates with tops,average_rating >= 4.8,0.2487,82,0.439,10,3
+202,full mattress padded liner,average_rating >= 4.8,0.2487,83,0.1325,45,6
+203,ge top loading washer 4.5,average_rating >= 4.8,0.2487,87,0.0345,5,0
+204,fleur de lis living candle wall sconce bronze,average_rating >= 4.8,0.2487,191,0.2565,7,1
+205,ines shag rug w003096809,average_rating >= 4.8,0.2487,93,0.172,12,0
+210,love seat wide faux leather tuxedo arm sofa,average_rating >= 4.8,0.2487,1045,0.1828,9,1
+215,king adjustable bed including mattress,average_rating >= 4.8,0.2487,250,0.128,30,2
+216,music plug wall plate,average_rating >= 4.8,0.2487,189,0.4762,8,5
+220,sheets for twinxl,average_rating >= 4.8,0.2487,127,0.3701,52,16
+221,small space dining table and chairs sets,average_rating >= 4.8,0.2487,1719,0.1856,73,10
+222,small loving roomtables,average_rating >= 4.8,0.2487,77,0.1169,31,3
+224,twin over full bunk beds cool desins,average_rating >= 4.8,0.2487,73,0.0685,22,0
+226,power lift chair,average_rating >= 4.8,0.2487,316,0.0949,197,25
+227,owl,average_rating >= 4.8,0.2487,203,0.4433,176,80
+228,bee,average_rating >= 4.8,0.2487,244,0.4016,178,88
+229,waterfall faucet,average_rating >= 4.8,0.2487,556,0.4029,133,67
+230,gold,average_rating >= 4.8,0.2487,274,0.3285,228,75
+231,anti fatigue mat,average_rating >= 4.8,0.2487,359,0.2117,307,68
+232,storage dresser,average_rating >= 4.8,0.2487,2329,0.1679,423,67
+233,kelly clarkson light fixtures,average_rating >= 4.8,0.2487,156,0.4359,81,50
+234,artificial orchid arrangement,average_rating >= 4.8,0.2487,144,0.3194,107,35
+235,bathroom wastebasket,average_rating >= 4.8,0.2487,1368,0.3187,133,62
+236,3 piece rug set with runners,average_rating >= 4.8,0.2487,2202,0.2616,29,5
+238,outdoor seat/back cushion,average_rating >= 4.8,0.2487,318,0.1824,54,14
+239,bathroom single faucet,average_rating >= 4.8,0.2487,573,0.3281,146,68
+240,eiffel tower wall art,average_rating >= 4.8,0.2487,68,0.2941,33,8
+241,decorative wall clocks,average_rating >= 4.8,0.2487,243,0.1605,148,14
+242,accent leather chair,average_rating >= 4.8,0.2487,283,0.2297,175,39
+243,indoor multi tiered plant stand,average_rating >= 4.8,0.2487,210,0.1476,135,17
+244,pull out sleeper loveseat,average_rating >= 4.8,0.2487,143,0.0839,9,0
+245,anchor decor,average_rating >= 4.8,0.2487,485,0.3423,57,23
+246,clear shower curtain,average_rating >= 4.8,0.2487,253,0.2688,12,0
+247,beaded curtains,average_rating >= 4.8,0.2487,961,0.2425,40,8
+248,surge protector,average_rating >= 4.8,0.2487,104,0.5096,39,29
+249,bistro table and chairs,average_rating >= 4.8,0.2487,197,0.203,124,31
+250,multi color rug,average_rating >= 4.8,0.2487,131,0.1527,96,15
+251,coffee container,average_rating >= 4.8,0.2487,1483,0.2387,90,33
+252,accent chairs living room,average_rating >= 4.8,0.2487,443,0.1377,100,10
+253,antique brass faucet,average_rating >= 4.8,0.2487,117,0.3846,5,0
+254,comfortable accent chair,average_rating >= 4.8,0.2487,201,0.1592,131,25
+255,desk and chair set,average_rating >= 4.8,0.2487,217,0.1567,107,20
+256,high weight capacity bunk beds,average_rating >= 4.8,0.2487,138,0.087,68,6
+257,living room coffee table sets,average_rating >= 4.8,0.2487,1834,0.2094,132,18
+258,breakfast bar table,average_rating >= 4.8,0.2487,127,0.1339,58,8
+260,retractable side awning,average_rating >= 4.8,0.2487,68,0.0735,26,1
+261,semi flush foyer light,average_rating >= 4.8,0.2487,175,0.4343,125,52
+262,bathroom freestanding cabinet,average_rating >= 4.8,0.2487,138,0.1159,87,8
+263,small curtain rods,average_rating >= 4.8,0.2487,291,0.2268,75,21
+264,cortez pillow,average_rating >= 4.8,0.2487,897,0.214,15,0
+270,edge chair mat,average_rating >= 4.8,0.2487,95,0.1895,42,7
+275,hinged square ottoman,average_rating >= 4.8,0.2487,127,0.2756,13,5
+277,barstool patio sets,average_rating >= 4.8,0.2487,256,0.1797,44,4
+278,parakeet toy,average_rating >= 4.8,0.2487,112,0.1607,7,0
+285,"48"" sliding single track , barn door for laundry",average_rating >= 4.8,0.2487,183,0.3497,7,2
+287,cover set for outdoor furniture,average_rating >= 4.8,0.2487,406,0.2414,45,13
+289,coma inducer comforter king set,average_rating >= 4.8,0.2487,251,0.1992,27,11
+291,front door cabinet with doors,average_rating >= 4.8,0.2487,218,0.1193,15,1
+292,decorative white pillow,average_rating >= 4.8,0.2487,204,0.1863,12,1
+293,wood floor protector mat,average_rating >= 4.8,0.2487,103,0.2524,13,1
+295,end table between recliners,average_rating >= 4.8,0.2487,139,0.2158,6,2
+297,seat cushions desk,average_rating >= 4.8,0.2487,487,0.1581,8,1
+298,small woven pouf,average_rating >= 4.8,0.2487,98,0.2449,9,3
+302,mattress foam topper queen,average_rating >= 4.8,0.2487,238,0.1008,59,5
+303,hawaii vintage art,average_rating >= 4.8,0.2487,72,0.2222,8,3
+305,ligth bulb,average_rating >= 4.8,0.2487,299,0.3545,193,70
+307,real touch roses floral arrangements in glass vase,average_rating >= 4.8,0.2487,189,0.3069,6,1
+312,coat rack for bedroom,average_rating >= 4.8,0.2487,119,0.2269,10,4
+314,body pillow and case,average_rating >= 4.8,0.2487,145,0.2138,11,1
+325,outdoor waterproof chest,average_rating >= 4.8,0.2487,120,0.1083,46,2
+327,kohler purist brushed bronze,average_rating >= 4.8,0.2487,116,0.5259,8,7
+331,upholstered girls bed,average_rating >= 4.8,0.2487,533,0.1595,52,6
+333,stainless steel colander set,average_rating >= 4.8,0.2487,315,0.3079,21,6
+334,itchington butterfly,average_rating >= 4.8,0.2487,122,0.2459,6,0
+335,canadian,average_rating >= 4.8,0.2487,81,0.2963,42,17
+339,ruckus chair,average_rating >= 4.8,0.2487,3044,0.1817,6,0
+341,canvas map art,average_rating >= 4.8,0.2487,199,0.2663,22,2
+346,nesting tray set,average_rating >= 4.8,0.2487,110,0.2636,19,7
+349,mud room sign,average_rating >= 4.8,0.2487,98,0.3673,5,4
+352,amarillo,average_rating >= 4.8,0.2487,81,0.1852,29,8
+355,argenteuil,average_rating >= 4.8,0.2487,59,0.2203,30,8
+357,tall free standing pet gate,average_rating >= 4.8,0.2487,355,0.1606,34,9
+359,french molding,average_rating >= 4.8,0.2487,203,0.3399,8,4
+361,kisner,average_rating >= 4.8,0.2487,98,0.2449,25,6
+365,gas detector,average_rating >= 4.8,0.2487,130,0.2231,9,5
+367,wooden chair outdoor,average_rating >= 4.8,0.2487,202,0.2277,42,8
+368,pasta tools,average_rating >= 4.8,0.2487,143,0.3287,81,27
+371,milk cow chair,average_rating >= 4.8,0.2487,112,0.2232,8,1
+380,gravity feeder,average_rating >= 4.8,0.2487,124,0.2258,6,0
+384,dining table vinyl cloth,average_rating >= 4.8,0.2487,687,0.2154,20,3
+389,brush nickel faucet bathroom,average_rating >= 4.8,0.2487,337,0.4332,157,73
+391,"writing desk 48""",average_rating >= 4.8,0.2487,229,0.1179,8,1
+398,super bright lights,average_rating >= 4.8,0.2487,107,0.2056,19,7
+401,glass lsmp shades,average_rating >= 4.8,0.2487,55,0.2364,18,5
+402,modern farmhouse lighting semi flush mount,average_rating >= 4.8,0.2487,251,0.4104,7,2
+403,wood rack wide,average_rating >= 4.8,0.2487,149,0.1611,31,6
+406,refrigerator with ice an water in door,average_rating >= 4.8,0.2487,98,0.1735,22,0
+407,huge bookcase,average_rating >= 4.8,0.2487,331,0.1329,11,2
+408,girl reading statue,average_rating >= 4.8,0.2487,102,0.4118,31,9
+409,teal chair,average_rating >= 4.8,0.2487,3393,0.1895,40,5
+410,pool floats,average_rating >= 4.8,0.2487,281,0.1708,58,14
+411,outdoor clock,average_rating >= 4.8,0.2487,1566,0.2465,85,17
+414,shower hooks,average_rating >= 4.8,0.2487,914,0.3249,165,56
+415,toilet paper stand,average_rating >= 4.8,0.2487,151,0.3046,75,19
+417,twin bed frame,average_rating >= 4.8,0.2487,567,0.1058,188,21
+418,writing desk,average_rating >= 4.8,0.2487,1123,0.163,608,94
+419,living room ideas,average_rating >= 4.8,0.2487,21,0.2857,16,5
+420,tile backsplash,average_rating >= 4.8,0.2487,1013,0.4561,766,368
+421,dining room tables,average_rating >= 4.8,0.2487,759,0.2095,649,135
+422,ergonomic chair,average_rating >= 4.8,0.2487,3328,0.1815,428,34
+423,wall shelves,average_rating >= 4.8,0.2487,3034,0.3441,285,52
+425,side table with storage,average_rating >= 4.8,0.2487,743,0.1992,56,12
+426,outdoor storage,average_rating >= 4.8,0.2487,3254,0.2077,223,12
+428,kitchen storage cabinet,average_rating >= 4.8,0.2487,537,0.0912,66,2
+429,gray dresser,average_rating >= 4.8,0.2487,860,0.1453,94,12
+430,30 inch bathroom vanity,average_rating >= 4.8,0.2487,662,0.2296,98,24
+431,shoe bench entryway,average_rating >= 4.8,0.2487,160,0.1375,75,12
+432,butcher block island,average_rating >= 4.8,0.2487,176,0.25,42,14
+433,trundle daybed,average_rating >= 4.8,0.2487,273,0.0842,113,13
+434,bathroom lighting,average_rating >= 4.8,0.2487,3530,0.3042,226,87
+436,full bed with trundle,average_rating >= 4.8,0.2487,214,0.0841,46,4
+437,kitchen islands with seating,average_rating >= 4.8,0.2487,195,0.2205,47,6
+438,indoor water fountain,average_rating >= 4.8,0.2487,156,0.1538,101,14
+439,parsons chairs,average_rating >= 4.8,0.2487,3276,0.1825,216,30
+440,wood bar stools,average_rating >= 4.8,0.2487,777,0.2227,255,58
+441,desk for kids,average_rating >= 4.8,0.2487,1385,0.187,78,20
+442,above toilet cabinet,average_rating >= 4.8,0.2487,1137,0.1653,70,2
+443,patio design,average_rating >= 4.8,0.2487,409,0.1883,352,57
+444,outdoor lounge chair,average_rating >= 4.8,0.2487,365,0.2192,114,20
+445,chaise lounge couch,average_rating >= 4.8,0.2487,350,0.1829,170,33
+446,card table,average_rating >= 4.8,0.2487,4326,0.2249,57,12
+448,bed side table,average_rating >= 4.8,0.2487,203,0.1773,81,7
+449,living room designs,average_rating >= 4.8,0.2487,172,0.1977,164,31
+453,midcentury tv unit,average_rating >= 4.8,0.2487,118,0.0339,25,1
+456,wall design shelf,average_rating >= 4.8,0.2487,221,0.2081,76,19
+459,tye dye duvet cover,average_rating >= 4.8,0.2487,205,0.2634,19,4
+460,small wardrobe grey,average_rating >= 4.8,0.2487,111,0.1441,7,1
+463,bistro sets patio,average_rating >= 4.8,0.2487,274,0.2007,139,34
+464,cake cutlery,average_rating >= 4.8,0.2487,157,0.4204,85,36
+469,garage sports storage rack,average_rating >= 4.8,0.2487,161,0.3043,64,23
+470,elephant framed,average_rating >= 4.8,0.2487,638,0.2508,45,14
+472,window wall accent,average_rating >= 4.8,0.2487,108,0.463,47,24
+473,chair pillow cushion,average_rating >= 4.8,0.2487,286,0.1923,126,29
+476,hardwood beds,average_rating >= 4.8,0.2487,2224,0.1668,639,85
+482,48 inch kitchen hood,average_rating >= 4.8,0.2487,104,0.0962,12,2
+0,salon chair,review_count >= 100,0.2266,3302,0.2268,39,0
+1,smart coffee table,review_count >= 100,0.2266,1436,0.2409,8,6
+2,dinosaur,review_count >= 100,0.2266,165,0.0242,151,3
+3,turquoise pillows,review_count >= 100,0.2266,997,0.2257,55,14
+4,chair and a half recliner,review_count >= 100,0.2266,239,0.3013,23,8
+5,sofa with ottoman,review_count >= 100,0.2266,1344,0.253,179,51
+6,acrylic clear chair,review_count >= 100,0.2266,109,0.1651,43,3
+7,driftwood mirror,review_count >= 100,0.2266,603,0.2488,23,0
+8,home sweet home sign,review_count >= 100,0.2266,105,0.0476,25,2
+9,coffee table fire pit,review_count >= 100,0.2266,1516,0.248,74,27
+10,king poster bed,review_count >= 100,0.2266,177,0.2542,21,2
+11,ombre rug,review_count >= 100,0.2266,1428,0.2906,65,8
+12,large spoon and fork wall decor,review_count >= 100,0.2266,226,0.1327,27,2
+13,outdoor privacy wall,review_count >= 100,0.2266,122,0.3279,46,10
+14,beds that have leds,review_count >= 100,0.2266,2692,0.2511,20,7
+17,closet storage with zipper,review_count >= 100,0.2266,103,0.2524,21,3
+18,chrome bathroom 4 light vanity light,review_count >= 100,0.2266,1053,0.2175,34,7
+20,foutains with brick look,review_count >= 100,0.2266,94,0.0957,12,1
+22,light and navy blue decorative pillow,review_count >= 100,0.2266,251,0.247,22,9
+24,wood coffee table set by storage,review_count >= 100,0.2266,2560,0.2773,84,21
+25,sunflower,review_count >= 100,0.2266,242,0.0909,227,20
+26,leather chairs,review_count >= 100,0.2266,3746,0.2261,876,170
+27,outdoor welcome rug,review_count >= 100,0.2266,344,0.3372,100,18
+28,rooster decor,review_count >= 100,0.2266,725,0.0717,175,3
+29,bathroom vanity knobs,review_count >= 100,0.2266,802,0.1983,138,36
+30,3 1/2 inch drawer pull,review_count >= 100,0.2266,549,0.2914,88,9
+33,non slip shower floor tile,review_count >= 100,0.2266,669,0.2018,125,30
+34,bar stool with backrest,review_count >= 100,0.2266,740,0.3459,374,149
+35,enclosed shoe rack,review_count >= 100,0.2266,174,0.477,51,21
+36,laundry basket with wheels,review_count >= 100,0.2266,157,0.3567,37,13
+37,bar stool 24 inches height,review_count >= 100,0.2266,875,0.3211,110,42
+39,door jewelry organizer,review_count >= 100,0.2266,149,0.1409,31,3
+40,elegant executive chair,review_count >= 100,0.2266,166,0.2831,40,15
+41,closet pull out valet rod,review_count >= 100,0.2266,143,0.0839,19,3
+43,solid teak end table,review_count >= 100,0.2266,1231,0.2998,22,5
+44,chrome shower head and valve,review_count >= 100,0.2266,219,0.1233,33,1
+45,70s inspired furniture,review_count >= 100,0.2266,169,0.1243,20,4
+46,beach blue headboard,review_count >= 100,0.2266,104,0.4712,5,0
+50,tufted chair with gold legs,review_count >= 100,0.2266,404,0.3342,28,12
+54,wayfair sleep zippered,review_count >= 100,0.2266,143,0.6573,5,5
+58,medium size chandelier,review_count >= 100,0.2266,164,0.5,63,29
+59,broadway lever,review_count >= 100,0.2266,165,0.097,43,0
+62,7qt slow cooker,review_count >= 100,0.2266,157,0.1847,9,1
+63,monthly calendar,review_count >= 100,0.2266,115,0.0261,72,1
+65,gnome fairy garden,review_count >= 100,0.2266,156,0.1603,38,15
+68,nautical platters,review_count >= 100,0.2266,204,0.0245,89,0
+69,wall sconce with usb port,review_count >= 100,0.2266,235,0.0723,13,0
+71,infant girl crib bedding,review_count >= 100,0.2266,139,0.0288,47,1
+72,fold in half table,review_count >= 100,0.2266,174,0.1954,85,6
+80,7 draw white dresser,review_count >= 100,0.2266,198,0.298,39,9
+81,orren ellis l shape desk,review_count >= 100,0.2266,233,0.0987,75,5
+82,bathroom vanity with counter space,review_count >= 100,0.2266,668,0.1841,53,25
+86,aloe vera plant pot,review_count >= 100,0.2266,142,0.0423,15,0
+91,industrial pipe dining  table,review_count >= 100,0.2266,686,0.191,8,1
+93,outdoor sectional dining,review_count >= 100,0.2266,233,0.0987,58,9
+95,entertainment stand end table,review_count >= 100,0.2266,820,0.3659,49,8
+96,bar room wall decor,review_count >= 100,0.2266,384,0.2005,75,1
+100,tufted upholstered bed diamond,review_count >= 100,0.2266,887,0.3044,211,82
+102,flamingo,review_count >= 100,0.2266,68,0.0,57,0
+103,kitchen anti fatigue mats,review_count >= 100,0.2266,368,0.1141,230,26
+104,flour and sugar containers,review_count >= 100,0.2266,179,0.1173,12,0
+105,outdoor movie screen,review_count >= 100,0.2266,149,0.0604,62,2
+106,bed risers,review_count >= 100,0.2266,2246,0.2649,36,2
+107,front porch furniture sets,review_count >= 100,0.2266,309,0.2816,43,19
+108,ayesha curry kitchen,review_count >= 100,0.2266,131,0.1374,81,13
+109,hillsby oriental rug,review_count >= 100,0.2266,247,0.5385,39,27
+111,delta trinsic,review_count >= 100,0.2266,161,0.1925,69,23
+112,pineapple,review_count >= 100,0.2266,271,0.0812,266,22
+113,led light strip,review_count >= 100,0.2266,432,0.1667,75,4
+115,peacock,review_count >= 100,0.2266,224,0.0625,202,12
+117,tall storage cabinet,review_count >= 100,0.2266,430,0.2628,128,40
+118,body pillow case,review_count >= 100,0.2266,216,0.1806,94,9
+119,welcome sign,review_count >= 100,0.2266,441,0.1429,158,25
+120,zodiac pillow,review_count >= 100,0.2266,979,0.2237,33,0
+121,upholstered bed,review_count >= 100,0.2266,2977,0.2664,726,243
+122,king size bed,review_count >= 100,0.2266,448,0.4196,375,165
+123,entrance table,review_count >= 100,0.2266,4329,0.2821,187,97
+124,unique coffee tables,review_count >= 100,0.2266,1467,0.2393,324,74
+126,leather dining chairs,review_count >= 100,0.2266,719,0.1947,241,35
+127,wine bar,review_count >= 100,0.2266,1580,0.3158,159,27
+128,block coffee table,review_count >= 100,0.2266,1455,0.2412,113,11
+129,wainscoting ideas,review_count >= 100,0.2266,185,0.0541,28,0
+130,entertainment console,review_count >= 100,0.2266,875,0.3771,187,112
+131,kids chair,review_count >= 100,0.2266,3479,0.2208,173,29
+132,farmhouse cabinet,review_count >= 100,0.2266,1260,0.2563,42,12
+133,outdoor light fixtures,review_count >= 100,0.2266,227,0.3436,170,56
+135,low profile loveseat recliner,review_count >= 100,0.2266,552,0.3098,10,0
+137,orren ellis l shaped desk,review_count >= 100,0.2266,233,0.0987,80,6
+138,glass doors for bath,review_count >= 100,0.2266,172,0.157,142,20
+142,kitchen wooden stand,review_count >= 100,0.2266,203,0.4532,5,2
+144,rug plum,review_count >= 100,0.2266,1423,0.2902,116,11
+145,liberty hardware francisco,review_count >= 100,0.2266,143,0.2028,32,10
+147,drum picture,review_count >= 100,0.2266,425,0.2306,12,0
+148,industrial,review_count >= 100,0.2266,249,0.1888,194,41
+149,mid century modern,review_count >= 100,0.2266,173,0.2543,155,43
+150,dumbbells,review_count >= 100,0.2266,54,0.0,21,0
+151,leather chair,review_count >= 100,0.2266,3042,0.236,630,128
+152,wishbone chair,review_count >= 100,0.2266,3286,0.2273,46,4
+153,bohemian,review_count >= 100,0.2266,178,0.1742,145,27
+155,floating bed,review_count >= 100,0.2266,2376,0.2639,8,1
+156,papasan chair frame only,review_count >= 100,0.2266,150,0.1533,19,2
+157,velvet chaise,review_count >= 100,0.2266,1085,0.2535,51,12
+158,led nightstand,review_count >= 100,0.2266,834,0.2218,44,6
+159,meditation,review_count >= 100,0.2266,122,0.0574,93,6
+160,marble,review_count >= 100,0.2266,242,0.1116,226,27
+161,accent chair recliner,review_count >= 100,0.2266,205,0.2634,38,19
+162,turquoise chair,review_count >= 100,0.2266,3354,0.2293,23,10
+163,dual monitor stand,review_count >= 100,0.2266,94,0.0851,47,0
+164,modern outdoor furniture,review_count >= 100,0.2266,195,0.1077,128,13
+165,kitchen storage shelves,review_count >= 100,0.2266,193,0.2124,69,15
+166,feather wall art,review_count >= 100,0.2266,111,0.1081,26,0
+167,camper,review_count >= 100,0.2266,136,0.0441,87,0
+169,coffee bar buffet,review_count >= 100,0.2266,126,0.3333,27,6
+170,zen,review_count >= 100,0.2266,127,0.0709,99,8
+172,picasso,review_count >= 100,0.2266,59,0.0847,42,3
+175,basket planter,review_count >= 100,0.2266,564,0.1312,70,0
+176,mexican art,review_count >= 100,0.2266,397,0.0579,23,0
+177,rustic storage cabinet,review_count >= 100,0.2266,378,0.1958,16,9
+178,almost heaven sauna,review_count >= 100,0.2266,74,0.0,24,0
+180,outdoor lounge cushions,review_count >= 100,0.2266,403,0.206,72,26
+181,e12/candelabra,review_count >= 100,0.2266,122,0.1393,104,12
+182,penny round tile,review_count >= 100,0.2266,98,0.0612,58,4
+183,farmhouse bread box,review_count >= 100,0.2266,78,0.3205,6,1
+184,sugar canister,review_count >= 100,0.2266,185,0.0973,59,3
+185,lunch bag,review_count >= 100,0.2266,124,0.1855,34,0
+188,"bedroom wall decor floral, multicolored with some teal (prints)",review_count >= 100,0.2266,277,0.1372,8,2
+189,big basket for dirty cloths,review_count >= 100,0.2266,73,0.2329,31,11
+190,benjiamino faux leather power lift chair,review_count >= 100,0.2266,792,0.1351,5,2
+197,desk for kids tjat ate 10 year old,review_count >= 100,0.2266,41,0.0732,23,3
+198,cake plates with tops,review_count >= 100,0.2266,82,0.0488,10,1
+202,full mattress padded liner,review_count >= 100,0.2266,83,0.4458,45,21
+203,ge top loading washer 4.5,review_count >= 100,0.2266,87,0.7241,5,5
+204,fleur de lis living candle wall sconce bronze,review_count >= 100,0.2266,191,0.0838,7,0
+205,ines shag rug w003096809,review_count >= 100,0.2266,93,0.1828,12,8
+210,love seat wide faux leather tuxedo arm sofa,review_count >= 100,0.2266,1045,0.222,9,0
+215,king adjustable bed including mattress,review_count >= 100,0.2266,250,0.216,30,14
+216,music plug wall plate,review_count >= 100,0.2266,189,0.0159,8,0
+220,sheets for twinxl,review_count >= 100,0.2266,127,0.1417,52,7
+221,small space dining table and chairs sets,review_count >= 100,0.2266,1719,0.256,73,20
+222,small loving roomtables,review_count >= 100,0.2266,77,0.5844,31,30
+224,twin over full bunk beds cool desins,review_count >= 100,0.2266,73,0.3151,22,7
+226,power lift chair,review_count >= 100,0.2266,316,0.0981,197,26
+227,owl,review_count >= 100,0.2266,203,0.064,176,12
+228,bee,review_count >= 100,0.2266,244,0.0738,178,7
+229,waterfall faucet,review_count >= 100,0.2266,556,0.2176,133,17
+230,gold,review_count >= 100,0.2266,274,0.2555,228,53
+231,anti fatigue mat,review_count >= 100,0.2266,359,0.1003,307,28
+232,storage dresser,review_count >= 100,0.2266,2329,0.3044,423,129
+233,kelly clarkson light fixtures,review_count >= 100,0.2266,156,0.3397,81,40
+234,artificial orchid arrangement,review_count >= 100,0.2266,144,0.0625,107,7
+235,bathroom wastebasket,review_count >= 100,0.2266,1368,0.2135,133,24
+236,3 piece rug set with runners,review_count >= 100,0.2266,2202,0.2434,29,2
+238,outdoor seat/back cushion,review_count >= 100,0.2266,318,0.2075,54,28
+239,bathroom single faucet,review_count >= 100,0.2266,573,0.2513,146,48
+240,eiffel tower wall art,review_count >= 100,0.2266,68,0.0588,33,0
+241,decorative wall clocks,review_count >= 100,0.2266,243,0.1934,148,40
+242,accent leather chair,review_count >= 100,0.2266,283,0.1307,175,28
+243,indoor multi tiered plant stand,review_count >= 100,0.2266,210,0.1095,135,16
+244,pull out sleeper loveseat,review_count >= 100,0.2266,143,0.2587,9,3
+245,anchor decor,review_count >= 100,0.2266,485,0.0887,57,2
+246,clear shower curtain,review_count >= 100,0.2266,253,0.3083,12,4
+247,beaded curtains,review_count >= 100,0.2266,961,0.3163,40,0
+248,surge protector,review_count >= 100,0.2266,104,0.1058,39,0
+249,bistro table and chairs,review_count >= 100,0.2266,197,0.2183,124,30
+250,multi color rug,review_count >= 100,0.2266,131,0.2977,96,28
+251,coffee container,review_count >= 100,0.2266,1483,0.2245,90,5
+252,accent chairs living room,review_count >= 100,0.2266,443,0.1648,100,21
+253,antique brass faucet,review_count >= 100,0.2266,117,0.3162,5,1
+254,comfortable accent chair,review_count >= 100,0.2266,201,0.3582,131,59
+255,desk and chair set,review_count >= 100,0.2266,217,0.1198,107,11
+256,high weight capacity bunk beds,review_count >= 100,0.2266,138,0.2899,68,16
+257,living room coffee table sets,review_count >= 100,0.2266,1834,0.2459,132,58
+258,breakfast bar table,review_count >= 100,0.2266,127,0.2913,58,24
+260,retractable side awning,review_count >= 100,0.2266,68,0.2794,26,0
+261,semi flush foyer light,review_count >= 100,0.2266,175,0.3657,125,52
+262,bathroom freestanding cabinet,review_count >= 100,0.2266,138,0.4203,87,29
+263,small curtain rods,review_count >= 100,0.2266,291,0.3643,75,30
+264,cortez pillow,review_count >= 100,0.2266,897,0.2252,15,0
+270,edge chair mat,review_count >= 100,0.2266,95,0.1263,42,5
+275,hinged square ottoman,review_count >= 100,0.2266,127,0.3937,13,10
+277,barstool patio sets,review_count >= 100,0.2266,256,0.125,44,5
+278,parakeet toy,review_count >= 100,0.2266,112,0.0893,7,0
+285,"48"" sliding single track , barn door for laundry",review_count >= 100,0.2266,183,0.1585,7,0
+287,cover set for outdoor furniture,review_count >= 100,0.2266,406,0.1576,45,0
+289,coma inducer comforter king set,review_count >= 100,0.2266,251,0.2948,27,1
+291,front door cabinet with doors,review_count >= 100,0.2266,218,0.2798,15,12
+292,decorative white pillow,review_count >= 100,0.2266,204,0.2304,12,8
+293,wood floor protector mat,review_count >= 100,0.2266,103,0.1553,13,4
+295,end table between recliners,review_count >= 100,0.2266,139,0.4748,6,4
+297,seat cushions desk,review_count >= 100,0.2266,487,0.2895,8,0
+298,small woven pouf,review_count >= 100,0.2266,98,0.3571,9,2
+302,mattress foam topper queen,review_count >= 100,0.2266,238,0.4874,59,36
+303,hawaii vintage art,review_count >= 100,0.2266,72,0.0417,8,0
+305,ligth bulb,review_count >= 100,0.2266,299,0.1572,193,26
+307,real touch roses floral arrangements in glass vase,review_count >= 100,0.2266,189,0.0794,6,0
+312,coat rack for bedroom,review_count >= 100,0.2266,119,0.3529,10,6
+314,body pillow and case,review_count >= 100,0.2266,145,0.1724,11,3
+325,outdoor waterproof chest,review_count >= 100,0.2266,120,0.2583,46,23
+327,kohler purist brushed bronze,review_count >= 100,0.2266,116,0.1552,8,2
+331,upholstered girls bed,review_count >= 100,0.2266,533,0.3152,52,30
+333,stainless steel colander set,review_count >= 100,0.2266,315,0.1937,21,2
+334,itchington butterfly,review_count >= 100,0.2266,122,0.1721,6,3
+335,canadian,review_count >= 100,0.2266,81,0.0247,42,1
+339,ruckus chair,review_count >= 100,0.2266,3044,0.2254,6,0
+341,canvas map art,review_count >= 100,0.2266,199,0.1005,22,4
+346,nesting tray set,review_count >= 100,0.2266,110,0.3636,19,0
+349,mud room sign,review_count >= 100,0.2266,98,0.0408,5,0
+352,amarillo,review_count >= 100,0.2266,81,0.0741,29,1
+355,argenteuil,review_count >= 100,0.2266,59,0.0678,30,0
+357,tall free standing pet gate,review_count >= 100,0.2266,355,0.2901,34,7
+359,french molding,review_count >= 100,0.2266,203,0.1872,8,0
+361,kisner,review_count >= 100,0.2266,98,0.0408,25,1
+365,gas detector,review_count >= 100,0.2266,130,0.4077,9,0
+367,wooden chair outdoor,review_count >= 100,0.2266,202,0.203,42,12
+368,pasta tools,review_count >= 100,0.2266,143,0.1329,81,7
+371,milk cow chair,review_count >= 100,0.2266,112,0.1696,8,2
+380,gravity feeder,review_count >= 100,0.2266,124,0.1694,6,0
+384,dining table vinyl cloth,review_count >= 100,0.2266,687,0.1994,20,5
+389,brush nickel faucet bathroom,review_count >= 100,0.2266,337,0.2344,157,55
+391,"writing desk 48""",review_count >= 100,0.2266,229,0.1965,8,0
+398,super bright lights,review_count >= 100,0.2266,107,0.1869,19,5
+401,glass lsmp shades,review_count >= 100,0.2266,55,0.0182,18,0
+402,modern farmhouse lighting semi flush mount,review_count >= 100,0.2266,251,0.3147,7,1
+403,wood rack wide,review_count >= 100,0.2266,149,0.1879,31,4
+406,refrigerator with ice an water in door,review_count >= 100,0.2266,98,0.4796,22,21
+407,huge bookcase,review_count >= 100,0.2266,331,0.2659,11,0
+408,girl reading statue,review_count >= 100,0.2266,102,0.098,31,1
+409,teal chair,review_count >= 100,0.2266,3393,0.2328,40,30
+410,pool floats,review_count >= 100,0.2266,281,0.1993,58,2
+411,outdoor clock,review_count >= 100,0.2266,1566,0.2292,85,8
+414,shower hooks,review_count >= 100,0.2266,914,0.1893,165,28
+415,toilet paper stand,review_count >= 100,0.2266,151,0.4702,75,27
+417,twin bed frame,review_count >= 100,0.2266,567,0.3369,188,48
+418,writing desk,review_count >= 100,0.2266,1123,0.2244,608,152
+419,living room ideas,review_count >= 100,0.2266,21,0.1429,16,0
+420,tile backsplash,review_count >= 100,0.2266,1013,0.0908,766,72
+421,dining room tables,review_count >= 100,0.2266,759,0.2174,649,143
+422,ergonomic chair,review_count >= 100,0.2266,3328,0.2254,428,138
+423,wall shelves,review_count >= 100,0.2266,3034,0.1856,285,74
+425,side table with storage,review_count >= 100,0.2266,743,0.4253,56,21
+426,outdoor storage,review_count >= 100,0.2266,3254,0.2886,223,78
+428,kitchen storage cabinet,review_count >= 100,0.2266,537,0.2905,66,35
+429,gray dresser,review_count >= 100,0.2266,860,0.2581,94,39
+430,30 inch bathroom vanity,review_count >= 100,0.2266,662,0.1767,98,23
+431,shoe bench entryway,review_count >= 100,0.2266,160,0.5,75,36
+432,butcher block island,review_count >= 100,0.2266,176,0.3636,42,11
+433,trundle daybed,review_count >= 100,0.2266,273,0.3187,113,46
+434,bathroom lighting,review_count >= 100,0.2266,3530,0.2116,226,60
+436,full bed with trundle,review_count >= 100,0.2266,214,0.2336,46,7
+437,kitchen islands with seating,review_count >= 100,0.2266,195,0.4103,47,22
+438,indoor water fountain,review_count >= 100,0.2266,156,0.0962,101,9
+439,parsons chairs,review_count >= 100,0.2266,3276,0.2277,216,48
+440,wood bar stools,review_count >= 100,0.2266,777,0.3539,255,95
+441,desk for kids,review_count >= 100,0.2266,1385,0.1971,78,14
+442,above toilet cabinet,review_count >= 100,0.2266,1137,0.285,70,35
+443,patio design,review_count >= 100,0.2266,409,0.1296,352,46
+444,outdoor lounge chair,review_count >= 100,0.2266,365,0.2493,114,33
+445,chaise lounge couch,review_count >= 100,0.2266,350,0.3143,170,43
+446,card table,review_count >= 100,0.2266,4326,0.2802,57,3
+448,bed side table,review_count >= 100,0.2266,203,0.4433,81,54
+449,living room designs,review_count >= 100,0.2266,172,0.0407,164,6
+453,midcentury tv unit,review_count >= 100,0.2266,118,0.4237,25,14
+456,wall design shelf,review_count >= 100,0.2266,221,0.2353,76,12
+459,tye dye duvet cover,review_count >= 100,0.2266,205,0.1854,19,0
+460,small wardrobe grey,review_count >= 100,0.2266,111,0.2973,7,1
+463,bistro sets patio,review_count >= 100,0.2266,274,0.1569,139,33
+464,cake cutlery,review_count >= 100,0.2266,157,0.0255,85,0
+469,garage sports storage rack,review_count >= 100,0.2266,161,0.0683,64,6
+470,elephant framed,review_count >= 100,0.2266,638,0.1803,45,0
+472,window wall accent,review_count >= 100,0.2266,108,0.213,47,2
+473,chair pillow cushion,review_count >= 100,0.2266,286,0.3007,126,39
+476,hardwood beds,review_count >= 100,0.2266,2224,0.2756,639,130
+482,48 inch kitchen hood,review_count >= 100,0.2266,104,0.2692,12,1
+0,salon chair,review_count >= 500,0.0776,3302,0.0748,39,0
+1,smart coffee table,review_count >= 500,0.0776,1436,0.0578,8,1
+2,dinosaur,review_count >= 500,0.0776,165,0.0,151,0
+3,turquoise pillows,review_count >= 500,0.0776,997,0.0843,55,1
+4,chair and a half recliner,review_count >= 500,0.0776,239,0.1297,23,1
+5,sofa with ottoman,review_count >= 500,0.0776,1344,0.0863,179,18
+6,acrylic clear chair,review_count >= 500,0.0776,109,0.055,43,0
+7,driftwood mirror,review_count >= 500,0.0776,603,0.0531,23,0
+8,home sweet home sign,review_count >= 500,0.0776,105,0.0,25,0
+9,coffee table fire pit,review_count >= 500,0.0776,1516,0.0613,74,10
+10,king poster bed,review_count >= 500,0.0776,177,0.209,21,1
+11,ombre rug,review_count >= 500,0.0776,1428,0.1667,65,5
+12,large spoon and fork wall decor,review_count >= 500,0.0776,226,0.0442,27,2
+13,outdoor privacy wall,review_count >= 500,0.0776,122,0.0984,46,5
+14,beds that have leds,review_count >= 500,0.0776,2692,0.0992,20,2
+17,closet storage with zipper,review_count >= 500,0.0776,103,0.1553,21,2
+18,chrome bathroom 4 light vanity light,review_count >= 500,0.0776,1053,0.0275,34,2
+20,foutains with brick look,review_count >= 500,0.0776,94,0.0,12,0
+22,light and navy blue decorative pillow,review_count >= 500,0.0776,251,0.0956,22,2
+24,wood coffee table set by storage,review_count >= 500,0.0776,2560,0.0902,84,4
+25,sunflower,review_count >= 500,0.0776,242,0.0041,227,0
+26,leather chairs,review_count >= 500,0.0776,3746,0.0731,876,54
+27,outdoor welcome rug,review_count >= 500,0.0776,344,0.0669,100,0
+28,rooster decor,review_count >= 500,0.0776,725,0.0138,175,2
+29,bathroom vanity knobs,review_count >= 500,0.0776,802,0.0249,138,9
+30,3 1/2 inch drawer pull,review_count >= 500,0.0776,549,0.1202,88,2
+33,non slip shower floor tile,review_count >= 500,0.0776,669,0.0254,125,3
+34,bar stool with backrest,review_count >= 500,0.0776,740,0.1365,374,58
+35,enclosed shoe rack,review_count >= 500,0.0776,174,0.2184,51,8
+36,laundry basket with wheels,review_count >= 500,0.0776,157,0.0955,37,5
+37,bar stool 24 inches height,review_count >= 500,0.0776,875,0.1211,110,14
+39,door jewelry organizer,review_count >= 500,0.0776,149,0.0268,31,0
+40,elegant executive chair,review_count >= 500,0.0776,166,0.1084,40,5
+41,closet pull out valet rod,review_count >= 500,0.0776,143,0.021,19,0
+43,solid teak end table,review_count >= 500,0.0776,1231,0.1015,22,3
+44,chrome shower head and valve,review_count >= 500,0.0776,219,0.0091,33,0
+45,70s inspired furniture,review_count >= 500,0.0776,169,0.0473,20,3
+46,beach blue headboard,review_count >= 500,0.0776,104,0.2019,5,0
+50,tufted chair with gold legs,review_count >= 500,0.0776,404,0.1485,28,8
+54,wayfair sleep zippered,review_count >= 500,0.0776,143,0.5175,5,4
+58,medium size chandelier,review_count >= 500,0.0776,164,0.2012,63,14
+59,broadway lever,review_count >= 500,0.0776,165,0.0,43,0
+62,7qt slow cooker,review_count >= 500,0.0776,157,0.0318,9,0
+63,monthly calendar,review_count >= 500,0.0776,115,0.0,72,0
+65,gnome fairy garden,review_count >= 500,0.0776,156,0.0256,38,2
+68,nautical platters,review_count >= 500,0.0776,204,0.0,89,0
+69,wall sconce with usb port,review_count >= 500,0.0776,235,0.0,13,0
+71,infant girl crib bedding,review_count >= 500,0.0776,139,0.0,47,0
+72,fold in half table,review_count >= 500,0.0776,174,0.046,85,1
+80,7 draw white dresser,review_count >= 500,0.0776,198,0.1818,39,4
+81,orren ellis l shape desk,review_count >= 500,0.0776,233,0.0386,75,1
+82,bathroom vanity with counter space,review_count >= 500,0.0776,668,0.0165,53,2
+86,aloe vera plant pot,review_count >= 500,0.0776,142,0.0141,15,0
+91,industrial pipe dining  table,review_count >= 500,0.0776,686,0.0437,8,0
+93,outdoor sectional dining,review_count >= 500,0.0776,233,0.0343,58,4
+95,entertainment stand end table,review_count >= 500,0.0776,820,0.1268,49,3
+96,bar room wall decor,review_count >= 500,0.0776,384,0.0443,75,0
+100,tufted upholstered bed diamond,review_count >= 500,0.0776,887,0.1274,211,43
+102,flamingo,review_count >= 500,0.0776,68,0.0,57,0
+103,kitchen anti fatigue mats,review_count >= 500,0.0776,368,0.0136,230,2
+104,flour and sugar containers,review_count >= 500,0.0776,179,0.0223,12,0
+105,outdoor movie screen,review_count >= 500,0.0776,149,0.0268,62,1
+106,bed risers,review_count >= 500,0.0776,2246,0.1113,36,1
+107,front porch furniture sets,review_count >= 500,0.0776,309,0.1197,43,5
+108,ayesha curry kitchen,review_count >= 500,0.0776,131,0.0458,81,3
+109,hillsby oriental rug,review_count >= 500,0.0776,247,0.3806,39,21
+111,delta trinsic,review_count >= 500,0.0776,161,0.0311,69,5
+112,pineapple,review_count >= 500,0.0776,271,0.0,266,0
+113,led light strip,review_count >= 500,0.0776,432,0.0347,75,0
+115,peacock,review_count >= 500,0.0776,224,0.0,202,0
+117,tall storage cabinet,review_count >= 500,0.0776,430,0.0907,128,18
+118,body pillow case,review_count >= 500,0.0776,216,0.0417,94,0
+119,welcome sign,review_count >= 500,0.0776,441,0.0113,158,2
+120,zodiac pillow,review_count >= 500,0.0776,979,0.0827,33,0
+121,upholstered bed,review_count >= 500,0.0776,2977,0.1082,726,110
+122,king size bed,review_count >= 500,0.0776,448,0.2433,375,98
+123,entrance table,review_count >= 500,0.0776,4329,0.0857,187,36
+124,unique coffee tables,review_count >= 500,0.0776,1467,0.0579,324,12
+126,leather dining chairs,review_count >= 500,0.0776,719,0.0529,241,8
+127,wine bar,review_count >= 500,0.0776,1580,0.1247,159,8
+128,block coffee table,review_count >= 500,0.0776,1455,0.057,113,2
+129,wainscoting ideas,review_count >= 500,0.0776,185,0.0,28,0
+130,entertainment console,review_count >= 500,0.0776,875,0.1623,187,65
+131,kids chair,review_count >= 500,0.0776,3479,0.073,173,3
+132,farmhouse cabinet,review_count >= 500,0.0776,1260,0.0944,42,3
+133,outdoor light fixtures,review_count >= 500,0.0776,227,0.1057,170,14
+135,low profile loveseat recliner,review_count >= 500,0.0776,552,0.163,10,0
+137,orren ellis l shaped desk,review_count >= 500,0.0776,233,0.0386,80,1
+138,glass doors for bath,review_count >= 500,0.0776,172,0.0407,142,5
+142,kitchen wooden stand,review_count >= 500,0.0776,203,0.2562,5,1
+144,rug plum,review_count >= 500,0.0776,1423,0.1673,116,3
+145,liberty hardware francisco,review_count >= 500,0.0776,143,0.0699,32,3
+147,drum picture,review_count >= 500,0.0776,425,0.0706,12,0
+148,industrial,review_count >= 500,0.0776,249,0.0442,194,10
+149,mid century modern,review_count >= 500,0.0776,173,0.0983,155,17
+150,dumbbells,review_count >= 500,0.0776,54,0.0,21,0
+151,leather chair,review_count >= 500,0.0776,3042,0.0773,630,32
+152,wishbone chair,review_count >= 500,0.0776,3286,0.0749,46,1
+153,bohemian,review_count >= 500,0.0776,178,0.0787,145,12
+155,floating bed,review_count >= 500,0.0776,2376,0.1107,8,0
+156,papasan chair frame only,review_count >= 500,0.0776,150,0.0467,19,0
+157,velvet chaise,review_count >= 500,0.0776,1085,0.0719,51,1
+158,led nightstand,review_count >= 500,0.0776,834,0.0719,44,0
+159,meditation,review_count >= 500,0.0776,122,0.0,93,0
+160,marble,review_count >= 500,0.0776,242,0.0207,226,5
+161,accent chair recliner,review_count >= 500,0.0776,205,0.1268,38,8
+162,turquoise chair,review_count >= 500,0.0776,3354,0.0775,23,6
+163,dual monitor stand,review_count >= 500,0.0776,94,0.0,47,0
+164,modern outdoor furniture,review_count >= 500,0.0776,195,0.0462,128,8
+165,kitchen storage shelves,review_count >= 500,0.0776,193,0.0415,69,4
+166,feather wall art,review_count >= 500,0.0776,111,0.0,26,0
+167,camper,review_count >= 500,0.0776,136,0.0147,87,0
+169,coffee bar buffet,review_count >= 500,0.0776,126,0.1429,27,1
+170,zen,review_count >= 500,0.0776,127,0.0079,99,1
+172,picasso,review_count >= 500,0.0776,59,0.0,42,0
+175,basket planter,review_count >= 500,0.0776,564,0.0319,70,0
+176,mexican art,review_count >= 500,0.0776,397,0.005,23,0
+177,rustic storage cabinet,review_count >= 500,0.0776,378,0.0582,16,4
+178,almost heaven sauna,review_count >= 500,0.0776,74,0.0,24,0
+180,outdoor lounge cushions,review_count >= 500,0.0776,403,0.0521,72,12
+181,e12/candelabra,review_count >= 500,0.0776,122,0.041,104,1
+182,penny round tile,review_count >= 500,0.0776,98,0.0,58,0
+183,farmhouse bread box,review_count >= 500,0.0776,78,0.0641,6,1
+184,sugar canister,review_count >= 500,0.0776,185,0.0162,59,1
+185,lunch bag,review_count >= 500,0.0776,124,0.0806,34,0
+188,"bedroom wall decor floral, multicolored with some teal (prints)",review_count >= 500,0.0776,277,0.0397,8,1
+189,big basket for dirty cloths,review_count >= 500,0.0776,73,0.0822,31,2
+190,benjiamino faux leather power lift chair,review_count >= 500,0.0776,792,0.0366,5,1
+197,desk for kids tjat ate 10 year old,review_count >= 500,0.0776,41,0.0488,23,2
+198,cake plates with tops,review_count >= 500,0.0776,82,0.0,10,0
+202,full mattress padded liner,review_count >= 500,0.0776,83,0.2169,45,7
+203,ge top loading washer 4.5,review_count >= 500,0.0776,87,0.5977,5,5
+204,fleur de lis living candle wall sconce bronze,review_count >= 500,0.0776,191,0.0157,7,0
+205,ines shag rug w003096809,review_count >= 500,0.0776,93,0.1398,12,8
+210,love seat wide faux leather tuxedo arm sofa,review_count >= 500,0.0776,1045,0.0679,9,0
+215,king adjustable bed including mattress,review_count >= 500,0.0776,250,0.14,30,11
+216,music plug wall plate,review_count >= 500,0.0776,189,0.0,8,0
+220,sheets for twinxl,review_count >= 500,0.0776,127,0.063,52,3
+221,small space dining table and chairs sets,review_count >= 500,0.0776,1719,0.0838,73,11
+222,small loving roomtables,review_count >= 500,0.0776,77,0.3247,31,18
+224,twin over full bunk beds cool desins,review_count >= 500,0.0776,73,0.0959,22,1
+226,power lift chair,review_count >= 500,0.0776,316,0.019,197,5
+227,owl,review_count >= 500,0.0776,203,0.0049,176,1
+228,bee,review_count >= 500,0.0776,244,0.0041,178,0
+229,waterfall faucet,review_count >= 500,0.0776,556,0.036,133,4
+230,gold,review_count >= 500,0.0776,274,0.1022,228,16
+231,anti fatigue mat,review_count >= 500,0.0776,359,0.0084,307,2
+232,storage dresser,review_count >= 500,0.0776,2329,0.1121,423,48
+233,kelly clarkson light fixtures,review_count >= 500,0.0776,156,0.0449,81,5
+234,artificial orchid arrangement,review_count >= 500,0.0776,144,0.0139,107,1
+235,bathroom wastebasket,review_count >= 500,0.0776,1368,0.0431,133,2
+236,3 piece rug set with runners,review_count >= 500,0.0776,2202,0.0876,29,1
+238,outdoor seat/back cushion,review_count >= 500,0.0776,318,0.0566,54,10
+239,bathroom single faucet,review_count >= 500,0.0776,573,0.0384,146,10
+240,eiffel tower wall art,review_count >= 500,0.0776,68,0.0,33,0
+241,decorative wall clocks,review_count >= 500,0.0776,243,0.0453,148,11
+242,accent leather chair,review_count >= 500,0.0776,283,0.0318,175,8
+243,indoor multi tiered plant stand,review_count >= 500,0.0776,210,0.0143,135,1
+244,pull out sleeper loveseat,review_count >= 500,0.0776,143,0.1049,9,1
+245,anchor decor,review_count >= 500,0.0776,485,0.0144,57,0
+246,clear shower curtain,review_count >= 500,0.0776,253,0.0909,12,1
+247,beaded curtains,review_count >= 500,0.0776,961,0.1249,40,0
+248,surge protector,review_count >= 500,0.0776,104,0.0385,39,0
+249,bistro table and chairs,review_count >= 500,0.0776,197,0.0457,124,6
+250,multi color rug,review_count >= 500,0.0776,131,0.1298,96,13
+251,coffee container,review_count >= 500,0.0776,1483,0.0573,90,1
+252,accent chairs living room,review_count >= 500,0.0776,443,0.0564,100,12
+253,antique brass faucet,review_count >= 500,0.0776,117,0.0855,5,1
+254,comfortable accent chair,review_count >= 500,0.0776,201,0.2338,131,37
+255,desk and chair set,review_count >= 500,0.0776,217,0.0461,107,4
+256,high weight capacity bunk beds,review_count >= 500,0.0776,138,0.087,68,5
+257,living room coffee table sets,review_count >= 500,0.0776,1834,0.0638,132,10
+258,breakfast bar table,review_count >= 500,0.0776,127,0.1102,58,10
+260,retractable side awning,review_count >= 500,0.0776,68,0.0147,26,0
+261,semi flush foyer light,review_count >= 500,0.0776,175,0.1143,125,18
+262,bathroom freestanding cabinet,review_count >= 500,0.0776,138,0.2609,87,20
+263,small curtain rods,review_count >= 500,0.0776,291,0.1718,75,16
+264,cortez pillow,review_count >= 500,0.0776,897,0.0825,15,0
+270,edge chair mat,review_count >= 500,0.0776,95,0.0211,42,1
+275,hinged square ottoman,review_count >= 500,0.0776,127,0.1339,13,3
+277,barstool patio sets,review_count >= 500,0.0776,256,0.0391,44,1
+278,parakeet toy,review_count >= 500,0.0776,112,0.0268,7,0
+285,"48"" sliding single track , barn door for laundry",review_count >= 500,0.0776,183,0.0383,7,0
+287,cover set for outdoor furniture,review_count >= 500,0.0776,406,0.0616,45,0
+289,coma inducer comforter king set,review_count >= 500,0.0776,251,0.1394,27,0
+291,front door cabinet with doors,review_count >= 500,0.0776,218,0.1009,15,4
+292,decorative white pillow,review_count >= 500,0.0776,204,0.1176,12,3
+293,wood floor protector mat,review_count >= 500,0.0776,103,0.0097,13,1
+295,end table between recliners,review_count >= 500,0.0776,139,0.2662,6,2
+297,seat cushions desk,review_count >= 500,0.0776,487,0.0986,8,0
+298,small woven pouf,review_count >= 500,0.0776,98,0.0816,9,0
+302,mattress foam topper queen,review_count >= 500,0.0776,238,0.3109,59,22
+303,hawaii vintage art,review_count >= 500,0.0776,72,0.0139,8,0
+305,ligth bulb,review_count >= 500,0.0776,299,0.0468,193,8
+307,real touch roses floral arrangements in glass vase,review_count >= 500,0.0776,189,0.0106,6,0
+312,coat rack for bedroom,review_count >= 500,0.0776,119,0.1176,10,0
+314,body pillow and case,review_count >= 500,0.0776,145,0.0552,11,0
+325,outdoor waterproof chest,review_count >= 500,0.0776,120,0.1583,46,15
+327,kohler purist brushed bronze,review_count >= 500,0.0776,116,0.0172,8,0
+331,upholstered girls bed,review_count >= 500,0.0776,533,0.1501,52,22
+333,stainless steel colander set,review_count >= 500,0.0776,315,0.0381,21,0
+334,itchington butterfly,review_count >= 500,0.0776,122,0.0328,6,0
+335,canadian,review_count >= 500,0.0776,81,0.0,42,0
+339,ruckus chair,review_count >= 500,0.0776,3044,0.0749,6,0
+341,canvas map art,review_count >= 500,0.0776,199,0.0151,22,2
+346,nesting tray set,review_count >= 500,0.0776,110,0.0727,19,0
+349,mud room sign,review_count >= 500,0.0776,98,0.0,5,0
+352,amarillo,review_count >= 500,0.0776,81,0.037,29,0
+355,argenteuil,review_count >= 500,0.0776,59,0.0169,30,0
+357,tall free standing pet gate,review_count >= 500,0.0776,355,0.1042,34,0
+359,french molding,review_count >= 500,0.0776,203,0.1281,8,0
+361,kisner,review_count >= 500,0.0776,98,0.0,25,0
+365,gas detector,review_count >= 500,0.0776,130,0.2154,9,0
+367,wooden chair outdoor,review_count >= 500,0.0776,202,0.0198,42,0
+368,pasta tools,review_count >= 500,0.0776,143,0.028,81,1
+371,milk cow chair,review_count >= 500,0.0776,112,0.0357,8,1
+380,gravity feeder,review_count >= 500,0.0776,124,0.0403,6,0
+384,dining table vinyl cloth,review_count >= 500,0.0776,687,0.048,20,0
+389,brush nickel faucet bathroom,review_count >= 500,0.0776,337,0.0475,157,11
+391,"writing desk 48""",review_count >= 500,0.0776,229,0.0611,8,0
+398,super bright lights,review_count >= 500,0.0776,107,0.0654,19,0
+401,glass lsmp shades,review_count >= 500,0.0776,55,0.0,18,0
+402,modern farmhouse lighting semi flush mount,review_count >= 500,0.0776,251,0.0956,7,0
+403,wood rack wide,review_count >= 500,0.0776,149,0.0604,31,0
+406,refrigerator with ice an water in door,review_count >= 500,0.0776,98,0.2755,22,14
+407,huge bookcase,review_count >= 500,0.0776,331,0.1269,11,0
+408,girl reading statue,review_count >= 500,0.0776,102,0.0,31,0
+409,teal chair,review_count >= 500,0.0776,3393,0.0781,40,16
+410,pool floats,review_count >= 500,0.0776,281,0.0676,58,0
+411,outdoor clock,review_count >= 500,0.0776,1566,0.0562,85,0
+414,shower hooks,review_count >= 500,0.0776,914,0.0394,165,4
+415,toilet paper stand,review_count >= 500,0.0776,151,0.1192,75,5
+417,twin bed frame,review_count >= 500,0.0776,567,0.1393,188,23
+418,writing desk,review_count >= 500,0.0776,1123,0.0819,608,58
+419,living room ideas,review_count >= 500,0.0776,21,0.0952,16,0
+420,tile backsplash,review_count >= 500,0.0776,1013,0.0049,766,4
+421,dining room tables,review_count >= 500,0.0776,759,0.0632,649,44
+422,ergonomic chair,review_count >= 500,0.0776,3328,0.0739,428,54
+423,wall shelves,review_count >= 500,0.0776,3034,0.0419,285,28
+425,side table with storage,review_count >= 500,0.0776,743,0.1629,56,8
+426,outdoor storage,review_count >= 500,0.0776,3254,0.0968,223,41
+428,kitchen storage cabinet,review_count >= 500,0.0776,537,0.1024,66,13
+429,gray dresser,review_count >= 500,0.0776,860,0.1128,94,15
+430,30 inch bathroom vanity,review_count >= 500,0.0776,662,0.0166,98,2
+431,shoe bench entryway,review_count >= 500,0.0776,160,0.2812,75,18
+432,butcher block island,review_count >= 500,0.0776,176,0.125,42,2
+433,trundle daybed,review_count >= 500,0.0776,273,0.0879,113,14
+434,bathroom lighting,review_count >= 500,0.0776,3530,0.0524,226,8
+436,full bed with trundle,review_count >= 500,0.0776,214,0.0794,46,2
+437,kitchen islands with seating,review_count >= 500,0.0776,195,0.1487,47,13
+438,indoor water fountain,review_count >= 500,0.0776,156,0.0064,101,0
+439,parsons chairs,review_count >= 500,0.0776,3276,0.0748,216,15
+440,wood bar stools,review_count >= 500,0.0776,777,0.1338,255,35
+441,desk for kids,review_count >= 500,0.0776,1385,0.0664,78,6
+442,above toilet cabinet,review_count >= 500,0.0776,1137,0.0959,70,13
+443,patio design,review_count >= 500,0.0776,409,0.0367,352,13
+444,outdoor lounge chair,review_count >= 500,0.0776,365,0.0767,114,11
+445,chaise lounge couch,review_count >= 500,0.0776,350,0.0857,170,7
+446,card table,review_count >= 500,0.0776,4326,0.0851,57,1
+448,bed side table,review_count >= 500,0.0776,203,0.1921,81,26
+449,living room designs,review_count >= 500,0.0776,172,0.0058,164,1
+453,midcentury tv unit,review_count >= 500,0.0776,118,0.2797,25,12
+456,wall design shelf,review_count >= 500,0.0776,221,0.0905,76,5
+459,tye dye duvet cover,review_count >= 500,0.0776,205,0.0878,19,0
+460,small wardrobe grey,review_count >= 500,0.0776,111,0.1622,7,1
+463,bistro sets patio,review_count >= 500,0.0776,274,0.0401,139,6
+464,cake cutlery,review_count >= 500,0.0776,157,0.0,85,0
+469,garage sports storage rack,review_count >= 500,0.0776,161,0.0062,64,1
+470,elephant framed,review_count >= 500,0.0776,638,0.0611,45,0
+472,window wall accent,review_count >= 500,0.0776,108,0.037,47,1
+473,chair pillow cushion,review_count >= 500,0.0776,286,0.0909,126,19
+476,hardwood beds,review_count >= 500,0.0776,2224,0.1183,639,49
+482,48 inch kitchen hood,review_count >= 500,0.0776,104,0.0481,12,0
+0,salon chair,same level-1 category as the query class,0.3731,3302,0.7571,39,27
+1,smart coffee table,same level-1 category as the query class,0.3731,1436,0.9631,8,8
+2,dinosaur,same level-1 category as the query class,0.028,165,0.3394,151,49
+3,turquoise pillows,same level-1 category as the query class,0.1073,997,0.7051,55,53
+4,chair and a half recliner,same level-1 category as the query class,0.3731,239,0.8577,23,22
+5,sofa with ottoman,same level-1 category as the query class,0.3731,1344,0.6585,179,168
+6,acrylic clear chair,same level-1 category as the query class,0.3731,109,0.5596,43,31
+7,driftwood mirror,same level-1 category as the query class,0.1073,603,0.7313,23,23
+8,home sweet home sign,same level-1 category as the query class,0.1073,105,0.5429,25,22
+9,coffee table fire pit,same level-1 category as the query class,0.0789,1516,0.0336,74,10
+10,king poster bed,same level-1 category as the query class,0.3731,177,0.9209,21,21
+11,ombre rug,same level-1 category as the query class,0.0466,1428,0.9419,65,65
+12,large spoon and fork wall decor,same level-1 category as the query class,0.1073,226,0.7168,27,23
+13,outdoor privacy wall,same level-1 category as the query class,0.0789,122,0.418,46,45
+14,beds that have leds,same level-1 category as the query class,0.3731,2692,0.5397,20,18
+17,closet storage with zipper,same level-1 category as the query class,0.0506,103,0.9612,21,21
+18,chrome bathroom 4 light vanity light,same level-1 category as the query class,0.0482,1053,0.2792,34,31
+20,foutains with brick look,same level-1 category as the query class,0.1073,94,0.0957,12,1
+22,light and navy blue decorative pillow,same level-1 category as the query class,0.1073,251,0.8367,22,22
+24,wood coffee table set by storage,same level-1 category as the query class,0.3731,2560,0.8652,84,84
+25,sunflower,same level-1 category as the query class,0.1073,242,0.4463,227,100
+26,leather chairs,same level-1 category as the query class,0.3731,3746,0.7851,876,834
+28,rooster decor,same level-1 category as the query class,0.1073,725,0.6786,175,143
+29,bathroom vanity knobs,same level-1 category as the query class,0.109,802,0.9726,138,138
+30,3 1/2 inch drawer pull,same level-1 category as the query class,0.109,549,0.6903,88,88
+33,non slip shower floor tile,same level-1 category as the query class,0.109,669,0.5845,125,125
+34,bar stool with backrest,same level-1 category as the query class,0.3731,740,0.8932,374,373
+35,enclosed shoe rack,same level-1 category as the query class,0.0506,174,0.8908,51,46
+36,laundry basket with wheels,same level-1 category as the query class,0.0506,157,0.9936,37,37
+37,bar stool 24 inches height,same level-1 category as the query class,0.3731,875,0.8743,110,108
+39,door jewelry organizer,same level-1 category as the query class,0.3731,149,0.3557,31,29
+40,elegant executive chair,same level-1 category as the query class,0.3731,166,0.988,40,40
+41,closet pull out valet rod,same level-1 category as the query class,0.0506,143,0.8462,19,19
+43,solid teak end table,same level-1 category as the query class,0.3731,1231,0.9708,22,21
+44,chrome shower head and valve,same level-1 category as the query class,0.109,219,1.0,33,33
+45,70s inspired furniture,same level-1 category as the query class,0.1073,169,0.3018,20,0
+46,beach blue headboard,same level-1 category as the query class,0.3731,104,0.9712,5,5
+50,tufted chair with gold legs,same level-1 category as the query class,0.3731,404,0.9876,28,28
+54,wayfair sleep zippered,same level-1 category as the query class,0.0434,143,0.7832,5,3
+58,medium size chandelier,same level-1 category as the query class,0.0482,164,0.9756,63,61
+59,broadway lever,same level-1 category as the query class,0.109,165,0.9879,43,43
+63,monthly calendar,same level-1 category as the query class,0.1073,115,0.6522,72,48
+65,gnome fairy garden,same level-1 category as the query class,0.0789,156,0.9936,38,38
+68,nautical platters,same level-1 category as the query class,0.0376,204,0.4363,89,45
+69,wall sconce with usb port,same level-1 category as the query class,0.0482,235,0.5404,13,10
+71,infant girl crib bedding,same level-1 category as the query class,0.028,139,1.0,47,47
+72,fold in half table,same level-1 category as the query class,0.0106,174,0.5747,85,78
+80,7 draw white dresser,same level-1 category as the query class,0.3731,198,0.8384,39,29
+81,orren ellis l shape desk,same level-1 category as the query class,0.3731,233,0.9485,75,72
+82,bathroom vanity with counter space,same level-1 category as the query class,0.109,668,0.9641,53,53
+86,aloe vera plant pot,same level-1 category as the query class,0.1073,142,0.338,15,6
+91,industrial pipe dining  table,same level-1 category as the query class,0.3731,686,0.9286,8,8
+93,outdoor sectional dining,same level-1 category as the query class,0.0789,233,0.9185,58,58
+95,entertainment stand end table,same level-1 category as the query class,0.3731,820,0.9902,49,49
+96,bar room wall decor,same level-1 category as the query class,0.1073,384,0.7969,75,75
+100,tufted upholstered bed diamond,same level-1 category as the query class,0.3731,887,0.9842,211,209
+102,flamingo,same level-1 category as the query class,0.0789,68,0.0882,57,5
+103,kitchen anti fatigue mats,same level-1 category as the query class,0.0466,368,0.9918,230,230
+104,flour and sugar containers,same level-1 category as the query class,0.0376,179,0.3296,12,5
+105,outdoor movie screen,same level-1 category as the query class,0.3731,149,0.6846,62,48
+106,bed risers,same level-1 category as the query class,0.0004,2246,0.0053,36,8
+107,front porch furniture sets,same level-1 category as the query class,0.0789,309,0.8058,43,43
+108,ayesha curry kitchen,same level-1 category as the query class,0.0376,131,0.855,81,78
+109,hillsby oriental rug,same level-1 category as the query class,0.0466,247,1.0,39,39
+111,delta trinsic,same level-1 category as the query class,0.109,161,0.9689,69,69
+112,pineapple,same level-1 category as the query class,0.1073,271,0.417,266,109
+113,led light strip,same level-1 category as the query class,0.0482,432,0.8032,75,71
+115,peacock,same level-1 category as the query class,0.1073,224,0.5045,202,101
+117,tall storage cabinet,same level-1 category as the query class,0.3731,430,0.6395,128,94
+118,body pillow case,same level-1 category as the query class,0.0434,216,0.8935,94,88
+119,welcome sign,same level-1 category as the query class,0.0789,441,0.2653,158,30
+120,zodiac pillow,same level-1 category as the query class,0.1073,979,0.712,33,33
+121,upholstered bed,same level-1 category as the query class,0.3731,2977,0.7487,726,712
+122,king size bed,same level-1 category as the query class,0.3731,448,0.9241,375,359
+123,entrance table,same level-1 category as the query class,0.3731,4329,0.8344,187,187
+124,unique coffee tables,same level-1 category as the query class,0.3731,1467,0.9646,324,318
+126,leather dining chairs,same level-1 category as the query class,0.3731,719,0.8873,241,241
+127,wine bar,same level-1 category as the query class,0.3731,1580,0.5994,159,156
+128,block coffee table,same level-1 category as the query class,0.3731,1455,0.9649,113,111
+129,wainscoting ideas,same level-1 category as the query class,0.109,185,0.9243,28,28
+130,entertainment console,same level-1 category as the query class,0.3731,875,0.9897,187,186
+131,kids chair,same level-1 category as the query class,0.028,3479,0.088,173,159
+132,farmhouse cabinet,same level-1 category as the query class,0.3731,1260,0.5024,42,42
+133,outdoor light fixtures,same level-1 category as the query class,0.0482,227,0.9119,170,164
+135,low profile loveseat recliner,same level-1 category as the query class,0.3731,552,0.9873,10,10
+137,orren ellis l shaped desk,same level-1 category as the query class,0.3731,233,0.9485,80,77
+138,glass doors for bath,same level-1 category as the query class,0.109,172,0.9302,142,142
+142,kitchen wooden stand,same level-1 category as the query class,0.0376,203,0.0542,5,0
+144,rug plum,same level-1 category as the query class,0.0466,1423,0.9431,116,116
+145,liberty hardware francisco,same level-1 category as the query class,0.109,143,0.9161,32,32
+147,drum picture,same level-1 category as the query class,0.1073,425,0.4424,12,11
+148,industrial,same level-1 category as the query class,0.1073,249,0.1888,194,34
+149,mid century modern,same level-1 category as the query class,0.3731,173,0.7052,155,114
+151,leather chair,same level-1 category as the query class,0.3731,3042,0.7998,630,603
+152,wishbone chair,same level-1 category as the query class,0.3731,3286,0.7575,46,42
+153,bohemian,same level-1 category as the query class,0.0466,178,0.3427,145,57
+155,floating bed,same level-1 category as the query class,0.3731,2376,0.6326,8,7
+156,papasan chair frame only,same level-1 category as the query class,0.3731,150,0.6733,19,17
+157,velvet chaise,same level-1 category as the query class,0.3731,1085,0.8654,51,51
+158,led nightstand,same level-1 category as the query class,0.3731,834,0.3897,44,44
+159,meditation,same level-1 category as the query class,0.1073,122,0.3934,93,39
+160,marble,same level-1 category as the query class,0.3731,242,0.1488,226,35
+161,accent chair recliner,same level-1 category as the query class,0.3731,205,0.8829,38,38
+162,turquoise chair,same level-1 category as the query class,0.3731,3354,0.754,23,22
+163,dual monitor stand,same level-1 category as the query class,0.0106,94,0.4468,47,35
+164,modern outdoor furniture,same level-1 category as the query class,0.0789,195,0.8974,128,128
+165,kitchen storage shelves,same level-1 category as the query class,0.0506,193,0.6321,69,65
+166,feather wall art,same level-1 category as the query class,0.1073,111,0.8288,26,24
+167,camper,same level-1 category as the query class,0.0434,136,0.0882,87,4
+169,coffee bar buffet,same level-1 category as the query class,0.3731,126,0.9762,27,27
+170,zen,same level-1 category as the query class,0.1073,127,0.3543,99,31
+172,picasso,same level-1 category as the query class,0.1073,59,0.9322,42,38
+175,basket planter,same level-1 category as the query class,0.0789,564,0.4362,70,59
+176,mexican art,same level-1 category as the query class,0.1073,397,0.7783,23,19
+177,rustic storage cabinet,same level-1 category as the query class,0.3731,378,0.7037,16,15
+178,almost heaven sauna,same level-1 category as the query class,0.0789,74,0.7432,24,24
+180,outdoor lounge cushions,same level-1 category as the query class,0.0789,403,0.732,72,13
+181,e12/candelabra,same level-1 category as the query class,0.0482,122,1.0,104,104
+182,penny round tile,same level-1 category as the query class,0.109,98,1.0,58,58
+183,farmhouse bread box,same level-1 category as the query class,0.0376,78,0.9103,6,5
+184,sugar canister,same level-1 category as the query class,0.0376,185,0.2649,59,9
+185,lunch bag,same level-1 category as the query class,0.0789,124,0.3548,34,31
+188,"bedroom wall decor floral, multicolored with some teal (prints)",same level-1 category as the query class,0.1073,277,0.7545,8,8
+189,big basket for dirty cloths,same level-1 category as the query class,0.0506,73,0.9315,31,31
+190,benjiamino faux leather power lift chair,same level-1 category as the query class,0.3731,792,0.9583,5,5
+198,cake plates with tops,same level-1 category as the query class,0.0376,82,0.6341,10,3
+202,full mattress padded liner,same level-1 category as the query class,0.0434,83,0.8675,45,44
+203,ge top loading washer 4.5,same level-1 category as the query class,0.0071,87,0.9655,5,5
+204,fleur de lis living candle wall sconce bronze,same level-1 category as the query class,0.1073,191,0.3822,7,6
+205,ines shag rug w003096809,same level-1 category as the query class,0.0466,93,0.9892,12,12
+210,love seat wide faux leather tuxedo arm sofa,same level-1 category as the query class,0.3731,1045,0.8191,9,9
+215,king adjustable bed including mattress,same level-1 category as the query class,0.0434,250,0.392,30,14
+216,music plug wall plate,same level-1 category as the query class,0.109,189,0.9577,8,8
+220,sheets for twinxl,same level-1 category as the query class,0.0434,127,0.748,52,52
+221,small space dining table and chairs sets,same level-1 category as the query class,0.3731,1719,0.8127,73,72
+226,power lift chair,same level-1 category as the query class,0.3731,316,0.9968,197,197
+227,owl,same level-1 category as the query class,0.0789,203,0.335,176,47
+228,bee,same level-1 category as the query class,0.0376,244,0.2869,178,66
+229,waterfall faucet,same level-1 category as the query class,0.109,556,0.9712,133,133
+230,gold,same level-1 category as the query class,0.1073,274,0.2591,228,60
+231,anti fatigue mat,same level-1 category as the query class,0.0466,359,0.922,307,304
+232,storage dresser,same level-1 category as the query class,0.3731,2329,0.7024,423,353
+233,kelly clarkson light fixtures,same level-1 category as the query class,0.0482,156,0.7756,81,65
+234,artificial orchid arrangement,same level-1 category as the query class,0.1073,144,0.9931,107,106
+235,bathroom wastebasket,same level-1 category as the query class,0.0106,1368,0.068,133,71
+236,3 piece rug set with runners,same level-1 category as the query class,0.0466,2202,0.0795,29,28
+238,outdoor seat/back cushion,same level-1 category as the query class,0.0789,318,0.7264,54,8
+239,bathroom single faucet,same level-1 category as the query class,0.109,573,0.9983,146,146
+240,eiffel tower wall art,same level-1 category as the query class,0.1073,68,0.8529,33,30
+241,decorative wall clocks,same level-1 category as the query class,0.1073,243,0.9465,148,148
+242,accent leather chair,same level-1 category as the query class,0.3731,283,0.9399,175,173
+243,indoor multi tiered plant stand,same level-1 category as the query class,0.3731,210,0.6476,135,106
+244,pull out sleeper loveseat,same level-1 category as the query class,0.3731,143,0.979,9,6
+245,anchor decor,same level-1 category as the query class,0.1073,485,0.6474,57,47
+246,clear shower curtain,same level-1 category as the query class,0.0434,253,0.9486,12,12
+247,beaded curtains,same level-1 category as the query class,0.1073,961,0.7211,40,40
+248,surge protector,same level-1 category as the query class,0.0482,104,0.2788,39,23
+249,bistro table and chairs,same level-1 category as the query class,0.0789,197,0.731,124,120
+250,multi color rug,same level-1 category as the query class,0.0466,131,0.8855,96,96
+251,coffee container,same level-1 category as the query class,0.0376,1483,0.087,90,35
+252,accent chairs living room,same level-1 category as the query class,0.3731,443,0.8014,100,99
+253,antique brass faucet,same level-1 category as the query class,0.109,117,0.9915,5,5
+254,comfortable accent chair,same level-1 category as the query class,0.3731,201,0.9652,131,131
+255,desk and chair set,same level-1 category as the query class,0.3731,217,0.6498,107,75
+256,high weight capacity bunk beds,same level-1 category as the query class,0.028,138,0.913,68,68
+257,living room coffee table sets,same level-1 category as the query class,0.3731,1834,0.8555,132,129
+258,breakfast bar table,same level-1 category as the query class,0.3731,127,0.9055,58,53
+260,retractable side awning,same level-1 category as the query class,0.0789,68,0.9559,26,26
+261,semi flush foyer light,same level-1 category as the query class,0.0482,175,0.28,125,30
+262,bathroom freestanding cabinet,same level-1 category as the query class,0.0506,138,0.8841,87,87
+263,small curtain rods,same level-1 category as the query class,0.1073,291,0.9794,75,75
+264,cortez pillow,same level-1 category as the query class,0.1073,897,0.7124,15,15
+270,edge chair mat,same level-1 category as the query class,0.3731,95,0.9474,42,42
+275,hinged square ottoman,same level-1 category as the query class,0.3731,127,1.0,13,13
+277,barstool patio sets,same level-1 category as the query class,0.0789,256,0.6328,44,44
+278,parakeet toy,same level-1 category as the query class,0.0038,112,0.4821,7,5
+285,"48"" sliding single track , barn door for laundry",same level-1 category as the query class,0.109,183,0.8743,7,6
+287,cover set for outdoor furniture,same level-1 category as the query class,0.0506,406,0.2562,45,45
+289,coma inducer comforter king set,same level-1 category as the query class,0.0434,251,0.9402,27,27
+291,front door cabinet with doors,same level-1 category as the query class,0.3731,218,0.8945,15,15
+292,decorative white pillow,same level-1 category as the query class,0.1073,204,0.9461,12,12
+293,wood floor protector mat,same level-1 category as the query class,0.3731,103,0.6214,13,13
+295,end table between recliners,same level-1 category as the query class,0.3731,139,0.9784,6,6
+297,seat cushions desk,same level-1 category as the query class,0.3731,487,0.039,8,7
+298,small woven pouf,same level-1 category as the query class,0.3731,98,0.9694,9,9
+302,mattress foam topper queen,same level-1 category as the query class,0.0434,238,0.5756,59,57
+303,hawaii vintage art,same level-1 category as the query class,0.1073,72,0.8889,8,8
+305,ligth bulb,same level-1 category as the query class,0.0482,299,0.9298,193,184
+307,real touch roses floral arrangements in glass vase,same level-1 category as the query class,0.1073,189,0.9312,6,6
+312,coat rack for bedroom,same level-1 category as the query class,0.0037,119,0.9664,10,10
+314,body pillow and case,same level-1 category as the query class,0.0434,145,0.7793,11,11
+325,outdoor waterproof chest,same level-1 category as the query class,0.0506,120,0.5333,46,45
+327,kohler purist brushed bronze,same level-1 category as the query class,0.109,116,0.9828,8,8
+331,upholstered girls bed,same level-1 category as the query class,0.3731,533,0.9756,52,49
+333,stainless steel colander set,same level-1 category as the query class,0.0376,315,0.473,21,21
+334,itchington butterfly,same level-1 category as the query class,0.3731,122,0.7623,6,5
+335,canadian,same level-1 category as the query class,0.1073,81,0.4568,42,20
+339,ruckus chair,same level-1 category as the query class,0.3731,3044,0.7605,6,0
+341,canvas map art,same level-1 category as the query class,0.1073,199,0.9045,22,19
+346,nesting tray set,same level-1 category as the query class,0.1073,110,0.3636,19,15
+349,mud room sign,same level-1 category as the query class,0.1073,98,0.3878,5,3
+352,amarillo,same level-1 category as the query class,0.1073,81,0.4815,29,11
+355,argenteuil,same level-1 category as the query class,0.1073,59,0.9492,30,30
+357,tall free standing pet gate,same level-1 category as the query class,0.0038,355,0.1859,34,34
+359,french molding,same level-1 category as the query class,0.109,203,0.4877,8,8
+361,kisner,same level-1 category as the query class,0.1073,98,0.1327,25,6
+365,gas detector,same level-1 category as the query class,0.109,130,0.2077,9,9
+367,wooden chair outdoor,same level-1 category as the query class,0.0789,202,0.7624,42,38
+368,pasta tools,same level-1 category as the query class,0.0376,143,0.8322,81,80
+371,milk cow chair,same level-1 category as the query class,0.3731,112,0.7946,8,8
+380,gravity feeder,same level-1 category as the query class,0.0038,124,0.371,6,6
+384,dining table vinyl cloth,same level-1 category as the query class,0.0376,687,0.0626,20,20
+389,brush nickel faucet bathroom,same level-1 category as the query class,0.109,337,0.9703,157,157
+391,"writing desk 48""",same level-1 category as the query class,0.3731,229,0.7773,8,6
+398,super bright lights,same level-1 category as the query class,0.0482,107,0.4486,19,13
+401,glass lsmp shades,same level-1 category as the query class,0.0482,55,1.0,18,18
+402,modern farmhouse lighting semi flush mount,same level-1 category as the query class,0.0482,251,0.3586,7,7
+403,wood rack wide,same level-1 category as the query class,0.0506,149,0.4228,31,31
+406,refrigerator with ice an water in door,same level-1 category as the query class,0.0071,98,0.8469,22,22
+407,huge bookcase,same level-1 category as the query class,0.3731,331,0.855,11,10
+408,girl reading statue,same level-1 category as the query class,0.0789,102,0.9118,31,29
+409,teal chair,same level-1 category as the query class,0.3731,3393,0.7415,40,40
+410,pool floats,same level-1 category as the query class,0.0789,281,0.2206,58,39
+411,outdoor clock,same level-1 category as the query class,0.0789,1566,0.2874,85,46
+414,shower hooks,same level-1 category as the query class,0.0434,914,0.3063,165,158
+415,toilet paper stand,same level-1 category as the query class,0.109,151,0.7881,75,71
+417,twin bed frame,same level-1 category as the query class,0.3731,567,0.4127,188,81
+418,writing desk,same level-1 category as the query class,0.3731,1123,0.8139,608,523
+419,living room ideas,same level-1 category as the query class,0.3731,21,0.7143,16,10
+420,tile backsplash,same level-1 category as the query class,0.109,1013,0.9704,766,765
+421,dining room tables,same level-1 category as the query class,0.3731,759,0.9407,649,628
+422,ergonomic chair,same level-1 category as the query class,0.3731,3328,0.7593,428,423
+423,wall shelves,same level-1 category as the query class,0.0506,3034,0.1546,285,269
+425,side table with storage,same level-1 category as the query class,0.3731,743,0.9475,56,54
+426,outdoor storage,same level-1 category as the query class,0.0506,3254,0.2016,223,213
+428,kitchen storage cabinet,same level-1 category as the query class,0.0376,537,0.1099,66,47
+429,gray dresser,same level-1 category as the query class,0.3731,860,0.6209,94,65
+430,30 inch bathroom vanity,same level-1 category as the query class,0.109,662,0.9592,98,98
+431,shoe bench entryway,same level-1 category as the query class,0.0506,160,0.4313,75,29
+432,butcher block island,same level-1 category as the query class,0.3731,176,0.9489,42,41
+433,trundle daybed,same level-1 category as the query class,0.3731,273,0.6996,113,107
+434,bathroom lighting,same level-1 category as the query class,0.0482,3530,0.398,226,220
+436,full bed with trundle,same level-1 category as the query class,0.028,214,0.4393,46,15
+437,kitchen islands with seating,same level-1 category as the query class,0.3731,195,0.9077,47,47
+438,indoor water fountain,same level-1 category as the query class,0.0789,156,0.1603,101,10
+439,parsons chairs,same level-1 category as the query class,0.3731,3276,0.7576,216,216
+440,wood bar stools,same level-1 category as the query class,0.3731,777,0.8945,255,244
+441,desk for kids,same level-1 category as the query class,0.028,1385,0.2419,78,72
+442,above toilet cabinet,same level-1 category as the query class,0.0506,1137,0.2814,70,70
+443,patio design,same level-1 category as the query class,0.0789,409,0.6797,352,271
+444,outdoor lounge chair,same level-1 category as the query class,0.0789,365,0.5562,114,106
+445,chaise lounge couch,same level-1 category as the query class,0.3731,350,0.7143,170,162
+446,card table,same level-1 category as the query class,0.0106,4326,0.0243,57,5
+448,bed side table,same level-1 category as the query class,0.3731,203,0.8571,81,81
+449,living room designs,same level-1 category as the query class,0.3731,172,0.6337,164,105
+453,midcentury tv unit,same level-1 category as the query class,0.3731,118,1.0,25,25
+456,wall design shelf,same level-1 category as the query class,0.0506,221,0.8643,76,75
+459,tye dye duvet cover,same level-1 category as the query class,0.0434,205,0.9854,19,19
+460,small wardrobe grey,same level-1 category as the query class,0.3731,111,0.7117,7,7
+463,bistro sets patio,same level-1 category as the query class,0.0789,274,0.7372,139,136
+469,garage sports storage rack,same level-1 category as the query class,0.0506,161,0.8634,64,64
+470,elephant framed,same level-1 category as the query class,0.1073,638,0.4624,45,28
+472,window wall accent,same level-1 category as the query class,0.1073,108,0.75,47,44
+473,chair pillow cushion,same level-1 category as the query class,0.0789,286,0.5385,126,22
+476,hardwood beds,same level-1 category as the query class,0.3731,2224,0.6542,639,437
+482,48 inch kitchen hood,same level-1 category as the query class,0.0071,104,0.9519,12,12

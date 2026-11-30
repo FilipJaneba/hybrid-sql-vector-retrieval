@@ -1,0 +1,118 @@
+{
+  "decision": "D-026 v2",
+  "metric": "p10",
+  "relevance": "exact",
+  "unit": "query",
+  "tested_types": {
+    "semantic": {
+      "conditions": [
+        "semantic"
+      ],
+      "pairs": [
+        [
+          "keyword",
+          "prefilter"
+        ],
+        [
+          "keyword",
+          "rrf"
+        ],
+        [
+          "prefilter",
+          "rrf"
+        ]
+      ],
+      "queries": 2
+    },
+    "mixed": {
+      "conditions": [
+        "mixed_mild",
+        "mixed_selective"
+      ],
+      "pairs": [
+        [
+          "keyword",
+          "prefilter"
+        ],
+        [
+          "keyword",
+          "postfilter"
+        ],
+        [
+          "keyword",
+          "rrf"
+        ],
+        [
+          "prefilter",
+          "rrf"
+        ],
+        [
+          "postfilter",
+          "rrf"
+        ]
+      ],
+      "queries": 1
+    }
+  },
+  "described_types": {
+    "structured": {
+      "conditions": [
+        "structured"
+      ],
+      "pairs": [
+        [
+          "keyword",
+          "prefilter"
+        ],
+        [
+          "keyword",
+          "postfilter"
+        ],
+        [
+          "keyword",
+          "rrf"
+        ],
+        [
+          "prefilter",
+          "rrf"
+        ],
+        [
+          "postfilter",
+          "rrf"
+        ]
+      ]
+    }
+  },
+  "holm_family": 8,
+  "correction": "Holm",
+  "alpha_fwer": 0.05,
+  "permutations": 100000,
+  "seed": 20261102,
+  "confidence": 0.95,
+  "bands": {
+    "negligible": 0.05,
+    "material": 0.1
+  },
+  "decisions_unchanged": {
+    "upper": {
+      "same": 8,
+      "different": 0
+    },
+    "completed": {
+      "same": 8,
+      "different": 0
+    },
+    "tieaware": {
+      "same": 8,
+      "different": 0
+    }
+  },
+  "tie_aware": {
+    "lists": 20,
+    "lists_changed": 0,
+    "mean_abs_change": 0.0,
+    "max_abs_change": 0.0,
+    "groups_beyond_stored_depth": 0
+  },
+  "git_commit": "1ea848adb4db1c27b33021104acb6805cb4cc7b0-dirty"
+}

@@ -1,0 +1,4 @@
+query_id,query_text,type,mixed,exact,exact_mild,exact_selective,classes_rule,classes_final,named_entity,note
+435,shoe closet,structured,no,47,,,Shoe Storage,Shoe Storage,no,development query (D-018); class chosen by hand to test the structured path of src/evaluation/run.py
+337,iittala bowl,semantic,no,39,,,,,yes,development query (D-018)
+89,whimsical solar lights,semantic,yes,68,38,20,,,no,development query (D-018)

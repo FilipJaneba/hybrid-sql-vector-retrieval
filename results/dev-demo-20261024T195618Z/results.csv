@@ -1,0 +1,241 @@
+query_id,variant,approach,rank,product_id,score,label,name
+337,as written,keyword,1,21214,0.5209598,Exact,miranda glass decorative bowl
+337,as written,keyword,2,19856,0.48634166,Exact,taika 112 fl oz . serving bowl
+337,as written,keyword,3,19857,0.48634166,Exact,taika 92.8 fl oz . serving bowl
+337,as written,keyword,4,21209,0.4819173,Exact,teema 3.5 fl oz . serving bowl
+337,as written,keyword,5,21208,0.47705394,Exact,origo 16 oz . cereal bowl
+337,as written,keyword,6,19854,0.46945482,Exact,taika 10 oz . salad bowl
+337,as written,keyword,7,21207,0.46945482,Exact,kastehelmi glass contemporary decorative bowl
+337,as written,keyword,8,21210,0.46945482,Exact,ultima thule 9 oz . dessert bowl
+337,as written,keyword,9,19855,0.4559453,Exact,taika 20 oz . cereal bowl
+337,as written,keyword,10,19853,0.42554897,Exact,alvar aalto salad bowl
+337,as written,prefilter,1,28432,0.5303383749521756,Partial,accompanist 10 oz . dessert bowl
+337,as written,prefilter,2,8569,0.5186783075332642,Partial,elliani 8 oz . dessert bowl
+337,as written,prefilter,3,7064,0.5139504671096802,Partial,balsam™ 26 oz . melamine square bowl
+337,as written,prefilter,4,9699,0.5114042454120976,Partial,willett 14 oz . sunflower dessert bowl
+337,as written,prefilter,5,9697,0.5094654560089111,Partial,willard sunflower 3-qt . serving bowl
+337,as written,prefilter,6,40875,0.48806023597717285,Partial,meehan metal rustic decorative bowl
+337,as written,prefilter,7,19854,0.468157561531213,Exact,taika 10 oz . salad bowl
+337,as written,prefilter,8,23951,0.46326160430908203,Partial,6.25 oz . dessert bowl
+337,as written,prefilter,9,19852,0.4597835564742361,Exact,ultima thule 56 fl oz . serving bowl
+337,as written,prefilter,10,21219,0.45862550036603533,Exact,taika 20 oz . siimes cereal bowl
+337,as written,postfilter,1,28432,0.5303383749521756,Partial,accompanist 10 oz . dessert bowl
+337,as written,postfilter,2,8569,0.5186783075332642,Partial,elliani 8 oz . dessert bowl
+337,as written,postfilter,3,7064,0.5139504671096802,Partial,balsam™ 26 oz . melamine square bowl
+337,as written,postfilter,4,9699,0.5114042454120976,Partial,willett 14 oz . sunflower dessert bowl
+337,as written,postfilter,5,9697,0.5094654560089111,Partial,willard sunflower 3-qt . serving bowl
+337,as written,postfilter,6,40875,0.48806023597717285,Partial,meehan metal rustic decorative bowl
+337,as written,postfilter,7,19854,0.468157561531213,Exact,taika 10 oz . salad bowl
+337,as written,postfilter,8,23951,0.46326160430908203,Partial,6.25 oz . dessert bowl
+337,as written,postfilter,9,19852,0.4597835564742361,Exact,ultima thule 56 fl oz . serving bowl
+337,as written,postfilter,10,21219,0.45862550036603533,Exact,taika 20 oz . siimes cereal bowl
+337,as written,rrf,1,19854,0.030076888285843508,Exact,taika 10 oz . salad bowl
+337,as written,rrf,2,19857,0.028373015873015873,Exact,taika 92.8 fl oz . serving bowl
+337,as written,rrf,3,21210,0.02821939586645469,Exact,ultima thule 9 oz . dessert bowl
+337,as written,rrf,4,21219,0.028174603174603175,Exact,taika 20 oz . siimes cereal bowl
+337,as written,rrf,5,19856,0.02803379416282642,Exact,taika 112 fl oz . serving bowl
+337,as written,rrf,6,21216,0.027783137179239824,Exact,taika 10 oz . siimes cereal bowl
+337,as written,rrf,7,21221,0.02758751902587519,Exact,taika 16 oz . siimes pasta bowl
+337,as written,rrf,8,21209,0.026041666666666668,Exact,teema 3.5 fl oz . serving bowl
+337,as written,rrf,9,19855,0.025362318840579712,Exact,taika 20 oz . cereal bowl
+337,as written,rrf,10,21208,0.024393624393624393,Exact,origo 16 oz . cereal bowl
+337,mixed: rating >= 4.5,keyword,1,19856,0.48634166,Exact,taika 112 fl oz . serving bowl
+337,mixed: rating >= 4.5,keyword,2,19857,0.48634166,Exact,taika 92.8 fl oz . serving bowl
+337,mixed: rating >= 4.5,keyword,3,21209,0.4819173,Exact,teema 3.5 fl oz . serving bowl
+337,mixed: rating >= 4.5,keyword,4,19854,0.46945482,Exact,taika 10 oz . salad bowl
+337,mixed: rating >= 4.5,keyword,5,21210,0.46945482,Exact,ultima thule 9 oz . dessert bowl
+337,mixed: rating >= 4.5,keyword,6,19855,0.4559453,Exact,taika 20 oz . cereal bowl
+337,mixed: rating >= 4.5,keyword,7,19853,0.42554897,Exact,alvar aalto salad bowl
+337,mixed: rating >= 4.5,keyword,8,21216,0.42554897,Exact,taika 10 oz . siimes cereal bowl
+337,mixed: rating >= 4.5,keyword,9,21221,0.42554897,Exact,taika 16 oz . siimes pasta bowl
+337,mixed: rating >= 4.5,keyword,10,27556,0.37995443,Partial,"melange 12-piece bamboo dinnerware set ( campers kayak ) | shatter-proof and chip-resistant bamboo plates and bowls | | dinner plate , salad plate & soup bowl ( 4 each )"
+337,mixed: rating >= 4.5,prefilter,1,7064,0.5139504671096802,Partial,balsam™ 26 oz . melamine square bowl
+337,mixed: rating >= 4.5,prefilter,2,9699,0.5114042454120976,Partial,willett 14 oz . sunflower dessert bowl
+337,mixed: rating >= 4.5,prefilter,3,9697,0.5094654560089111,Partial,willard sunflower 3-qt . serving bowl
+337,mixed: rating >= 4.5,prefilter,4,40875,0.48806023597717285,Partial,meehan metal rustic decorative bowl
+337,mixed: rating >= 4.5,prefilter,5,19854,0.468157561531213,Exact,taika 10 oz . salad bowl
+337,mixed: rating >= 4.5,prefilter,6,23951,0.46326160430908203,Partial,6.25 oz . dessert bowl
+337,mixed: rating >= 4.5,prefilter,7,19852,0.4597835564742361,Exact,ultima thule 56 fl oz . serving bowl
+337,mixed: rating >= 4.5,prefilter,8,21221,0.45728159460049067,Exact,taika 16 oz . siimes pasta bowl
+337,mixed: rating >= 4.5,prefilter,9,21216,0.4472530484199524,Exact,taika 10 oz . siimes cereal bowl
+337,mixed: rating >= 4.5,prefilter,10,21210,0.4460742505744555,Exact,ultima thule 9 oz . dessert bowl
+337,mixed: rating >= 4.5,postfilter,1,7064,0.5139504671096802,Partial,balsam™ 26 oz . melamine square bowl
+337,mixed: rating >= 4.5,postfilter,2,9699,0.5114042454120976,Partial,willett 14 oz . sunflower dessert bowl
+337,mixed: rating >= 4.5,postfilter,3,9697,0.5094654560089111,Partial,willard sunflower 3-qt . serving bowl
+337,mixed: rating >= 4.5,postfilter,4,40875,0.48806023597717285,Partial,meehan metal rustic decorative bowl
+337,mixed: rating >= 4.5,postfilter,5,19854,0.468157561531213,Exact,taika 10 oz . salad bowl
+337,mixed: rating >= 4.5,postfilter,6,23951,0.46326160430908203,Partial,6.25 oz . dessert bowl
+337,mixed: rating >= 4.5,postfilter,7,19852,0.4597835564742361,Exact,ultima thule 56 fl oz . serving bowl
+337,mixed: rating >= 4.5,postfilter,8,21221,0.45728159460049067,Exact,taika 16 oz . siimes pasta bowl
+337,mixed: rating >= 4.5,postfilter,9,21216,0.4472530484199524,Exact,taika 10 oz . siimes cereal bowl
+337,mixed: rating >= 4.5,postfilter,10,21210,0.4460742505744555,Exact,ultima thule 9 oz . dessert bowl
+337,mixed: rating >= 4.5,rrf,1,19854,0.031009615384615385,Exact,taika 10 oz . salad bowl
+337,mixed: rating >= 4.5,rrf,2,19857,0.029827662395050816,Exact,taika 92.8 fl oz . serving bowl
+337,mixed: rating >= 4.5,rrf,3,21210,0.02967032967032967,Exact,ultima thule 9 oz . dessert bowl
+337,mixed: rating >= 4.5,rrf,4,19856,0.029551337359792925,Exact,taika 112 fl oz . serving bowl
+337,mixed: rating >= 4.5,rrf,5,21216,0.029198635976129584,Exact,taika 10 oz . siimes cereal bowl
+337,mixed: rating >= 4.5,rrf,6,21221,0.029198635976129584,Exact,taika 16 oz . siimes pasta bowl
+337,mixed: rating >= 4.5,rrf,7,21209,0.028068137824235385,Exact,teema 3.5 fl oz . serving bowl
+337,mixed: rating >= 4.5,rrf,8,19855,0.02749719416386083,Exact,taika 20 oz . cereal bowl
+337,mixed: rating >= 4.5,rrf,9,19868,0.026905019862766343,Exact,teema tiimi 11 oz . rice bowl
+337,mixed: rating >= 4.5,rrf,10,19852,0.025342039800995024,Exact,ultima thule 56 fl oz . serving bowl
+435,as written,keyword,1,14379,0.72529083,Partial,"shoe rack , 5-tier shoe storage unit flat & slant adjustable shoe organizer shelf for 16 pairs , durable and stable , for entryway , hallway , closet , dorm room , industrial , rustic brown"
+435,as written,keyword,2,39393,0.72401375,Exact,closet rack shelf organizer 27 pair shoe storage cabinet
+435,as written,keyword,3,41969,0.7216591,Exact,shoe closet storage accessory
+435,as written,keyword,4,39397,0.7051672,Exact,portable closet cover 36 pair shoe storage cabinet
+435,as written,keyword,5,39396,0.70245034,Partial,closet organizer 45 pair shoe storage cabinet
+435,as written,keyword,6,22445,0.6957388,Exact,cube closet 12 pair shoe storage cabinet
+435,as written,keyword,7,29881,0.683918,Irrelevant,fit and stylish shoe closet shoes - print
+435,as written,keyword,8,22446,0.6822293,Exact,modular closet shoe storage cabinet
+435,as written,keyword,9,39404,0.67355496,Exact,organizer closet entryway 15 pair stackable shoe rack
+435,as written,keyword,10,39390,0.67015415,Partial,closet organizer 50 pair stackable shoe rack
+435,as written,prefilter,1,7555,0.6851296612543082,Exact,suitesymphony 23.7 '' w shelving
+435,as written,prefilter,2,39391,0.6845468470724329,Partial,closet organizer 27 pair shoe storage cabinet
+435,as written,prefilter,3,39420,0.6648714542388916,Partial,entryway 4-tier 16 pair shoe rack
+435,as written,prefilter,4,39390,0.6631795167922974,Partial,closet organizer 50 pair stackable shoe rack
+435,as written,prefilter,5,27770,0.6629015207290649,Exact,rebrilliant 9 pair shoe rack
+435,as written,prefilter,6,27451,0.6593885028726767,Partial,32 pair overdoor shoe storage
+435,as written,prefilter,7,39397,0.6551022529602051,Exact,portable closet cover 36 pair shoe storage cabinet
+435,as written,prefilter,8,39396,0.6519697904586792,Partial,closet organizer 45 pair shoe storage cabinet
+435,as written,prefilter,9,26463,0.6507291987755659,Exact,flannigan 24 pair shoe storage cabinet
+435,as written,prefilter,10,19223,0.6499651670455933,Exact,wayfair basics 10 pair hanging shoe organizer
+435,as written,postfilter,1,7555,0.6851296612543082,Exact,suitesymphony 23.7 '' w shelving
+435,as written,postfilter,2,39391,0.6845468470724329,Partial,closet organizer 27 pair shoe storage cabinet
+435,as written,postfilter,3,39420,0.6648714542388916,Partial,entryway 4-tier 16 pair shoe rack
+435,as written,postfilter,4,39390,0.6631795167922974,Partial,closet organizer 50 pair stackable shoe rack
+435,as written,postfilter,5,27770,0.6629015207290649,Exact,rebrilliant 9 pair shoe rack
+435,as written,postfilter,6,27451,0.6593885028726767,Partial,32 pair overdoor shoe storage
+435,as written,postfilter,7,39397,0.6551022529602051,Exact,portable closet cover 36 pair shoe storage cabinet
+435,as written,postfilter,8,39396,0.6519697904586792,Partial,closet organizer 45 pair shoe storage cabinet
+435,as written,postfilter,9,26463,0.6507291987755659,Exact,flannigan 24 pair shoe storage cabinet
+435,as written,postfilter,10,19223,0.6499651670455933,Exact,wayfair basics 10 pair hanging shoe organizer
+435,as written,rrf,1,39397,0.03055037313432836,Exact,portable closet cover 36 pair shoe storage cabinet
+435,as written,rrf,2,39391,0.03021353930031804,Partial,closet organizer 27 pair shoe storage cabinet
+435,as written,rrf,3,39396,0.030090497737556562,Partial,closet organizer 45 pair shoe storage cabinet
+435,as written,rrf,4,39390,0.029910714285714287,Partial,closet organizer 50 pair stackable shoe rack
+435,as written,rrf,5,27451,0.028309409888357256,Partial,32 pair overdoor shoe storage
+435,as written,rrf,6,26463,0.02800626713670192,Exact,flannigan 24 pair shoe storage cabinet
+435,as written,rrf,7,39393,0.027118043247075504,Exact,closet rack shelf organizer 27 pair shoe storage cabinet
+435,as written,rrf,8,19223,0.02694394213381555,Exact,wayfair basics 10 pair hanging shoe organizer
+435,as written,rrf,9,14379,0.026919758412424503,Partial,"shoe rack , 5-tier shoe storage unit flat & slant adjustable shoe organizer shelf for 16 pairs , durable and stable , for entryway , hallway , closet , dorm room , industrial , rustic brown"
+435,as written,rrf,10,3549,0.026153846153846153,Exact,eindhoven 21 pair shoe storage cabinet
+435,mixed: rating >= 4.5,keyword,1,14379,0.72529083,Partial,"shoe rack , 5-tier shoe storage unit flat & slant adjustable shoe organizer shelf for 16 pairs , durable and stable , for entryway , hallway , closet , dorm room , industrial , rustic brown"
+435,mixed: rating >= 4.5,keyword,2,41969,0.7216591,Exact,shoe closet storage accessory
+435,mixed: rating >= 4.5,keyword,3,39397,0.7051672,Exact,portable closet cover 36 pair shoe storage cabinet
+435,mixed: rating >= 4.5,keyword,4,39396,0.70245034,Partial,closet organizer 45 pair shoe storage cabinet
+435,mixed: rating >= 4.5,keyword,5,22445,0.6957388,Exact,cube closet 12 pair shoe storage cabinet
+435,mixed: rating >= 4.5,keyword,6,39404,0.67355496,Exact,organizer closet entryway 15 pair stackable shoe rack
+435,mixed: rating >= 4.5,keyword,7,39391,0.67015415,Partial,closet organizer 27 pair shoe storage cabinet
+435,mixed: rating >= 4.5,keyword,8,31848,0.5316819,Partial,reardon 45.4 '' w closet system
+435,mixed: rating >= 4.5,keyword,9,25005,0.5181724,Partial,grow with me 69 '' w - 95 '' w closet system reach-in sets
+435,mixed: rating >= 4.5,keyword,10,36433,0.51569104,Exact,shoe storage box
+435,mixed: rating >= 4.5,prefilter,1,7555,0.6851296612543082,Exact,suitesymphony 23.7 '' w shelving
+435,mixed: rating >= 4.5,prefilter,2,39391,0.6845468470724329,Partial,closet organizer 27 pair shoe storage cabinet
+435,mixed: rating >= 4.5,prefilter,3,39420,0.6648714542388916,Partial,entryway 4-tier 16 pair shoe rack
+435,mixed: rating >= 4.5,prefilter,4,39397,0.6551022529602051,Exact,portable closet cover 36 pair shoe storage cabinet
+435,mixed: rating >= 4.5,prefilter,5,39396,0.6519697904586792,Partial,closet organizer 45 pair shoe storage cabinet
+435,mixed: rating >= 4.5,prefilter,6,19223,0.6499651670455933,Exact,wayfair basics 10 pair hanging shoe organizer
+435,mixed: rating >= 4.5,prefilter,7,31824,0.6467452049255371,Partial,10 pair hanging shoe organizer
+435,mixed: rating >= 4.5,prefilter,8,16715,0.6453788876533508,Partial,shoe storage bench
+435,mixed: rating >= 4.5,prefilter,9,14983,0.6421107863121768,Partial,10 pair hanging shoe organizer
+435,mixed: rating >= 4.5,prefilter,10,14982,0.6410452555364111,Partial,16 pair hanging shoe organizer
+435,mixed: rating >= 4.5,postfilter,1,7555,0.6851296612543082,Exact,suitesymphony 23.7 '' w shelving
+435,mixed: rating >= 4.5,postfilter,2,39391,0.6845468470724329,Partial,closet organizer 27 pair shoe storage cabinet
+435,mixed: rating >= 4.5,postfilter,3,39420,0.6648714542388916,Partial,entryway 4-tier 16 pair shoe rack
+435,mixed: rating >= 4.5,postfilter,4,39397,0.6551022529602051,Exact,portable closet cover 36 pair shoe storage cabinet
+435,mixed: rating >= 4.5,postfilter,5,39396,0.6519697904586792,Partial,closet organizer 45 pair shoe storage cabinet
+435,mixed: rating >= 4.5,postfilter,6,19223,0.6499651670455933,Exact,wayfair basics 10 pair hanging shoe organizer
+435,mixed: rating >= 4.5,postfilter,7,31824,0.6467452049255371,Partial,10 pair hanging shoe organizer
+435,mixed: rating >= 4.5,postfilter,8,16715,0.6453788876533508,Partial,shoe storage bench
+435,mixed: rating >= 4.5,postfilter,9,14983,0.6421107863121768,Partial,10 pair hanging shoe organizer
+435,mixed: rating >= 4.5,postfilter,10,14982,0.6410452555364111,Partial,16 pair hanging shoe organizer
+435,mixed: rating >= 4.5,rrf,1,39397,0.03149801587301587,Exact,portable closet cover 36 pair shoe storage cabinet
+435,mixed: rating >= 4.5,rrf,2,39391,0.031054405392392875,Partial,closet organizer 27 pair shoe storage cabinet
+435,mixed: rating >= 4.5,rrf,3,39396,0.031009615384615385,Partial,closet organizer 45 pair shoe storage cabinet
+435,mixed: rating >= 4.5,rrf,4,19223,0.02923602219376867,Exact,wayfair basics 10 pair hanging shoe organizer
+435,mixed: rating >= 4.5,rrf,5,14379,0.028588564574170333,Partial,"shoe rack , 5-tier shoe storage unit flat & slant adjustable shoe organizer shelf for 16 pairs , durable and stable , for entryway , hallway , closet , dorm room , industrial , rustic brown"
+435,mixed: rating >= 4.5,rrf,6,39404,0.027809742999616416,Exact,organizer closet entryway 15 pair stackable shoe rack
+435,mixed: rating >= 4.5,rrf,7,22445,0.025588697017268444,Exact,cube closet 12 pair shoe storage cabinet
+435,mixed: rating >= 4.5,rrf,8,31778,0.02541827541827542,Partial,30 pair hanging shoe organizer
+435,mixed: rating >= 4.5,rrf,9,31848,0.025122549019607844,Partial,reardon 45.4 '' w closet system
+435,mixed: rating >= 4.5,rrf,10,31800,0.024934585193166076,Exact,10 tiers 45 pair shoe rack
+89,as written,keyword,1,15698,0.597394,Exact,"solar lights outdoor , 12pack stainless steel outdoor solar lights - waterproof , led landscape lighting solar powered outdoor lights solar garden lights for pathway walkway patio yard & lawn-cool white"
+89,as written,keyword,2,20917,0.5531911,Exact,solar powered led pathway light
+89,as written,keyword,3,37697,0.5246186,Exact,solar garden light mystic gnome fairy house with color changing led solar outdoor garden light
+89,as written,keyword,4,35722,0.51701194,Exact,2 pcs flower solar powered garden stake light multi-color change led light
+89,as written,keyword,5,35723,0.51150244,Exact,lily flower solar powered garden stake light multi-color change led light
+89,as written,keyword,6,24426,0.5087036,Exact,solar path bollard 1 light led bollard light
+89,as written,keyword,7,35241,0.5087036,Exact,110 light solar string lights
+89,as written,keyword,8,41074,0.5075967,Exact,colorful solar lighted mushroom pathway light
+89,as written,keyword,9,24332,0.50368583,Exact,low voltage solar powered led pathway light
+89,as written,keyword,10,11159,0.4935242,Exact,solar 2 light led pathway light
+89,as written,prefilter,1,1224,0.7406445962382736,Partial,solar luminary & pathway lights
+89,as written,prefilter,2,14212,0.7004754543304443,Partial,solar 1 light pathway light
+89,as written,prefilter,3,22393,0.6852300371298208,Partial,solar powered spot light
+89,as written,prefilter,4,20922,0.6767615079879761,Exact,6 light solar luminary and pathway lights
+89,as written,prefilter,5,16530,0.6711094579431256,Exact,yellow solar powerd integrated led pathway light
+89,as written,prefilter,6,30031,0.6672030687332153,Partial,solar powered ribbed plastic led spotlight
+89,as written,prefilter,7,33274,0.6608344316482544,Partial,plastic solar powered integrated led pathway light pack
+89,as written,prefilter,8,40958,0.6553819590351677,Partial,low voltage solar powered integrated led pack
+89,as written,prefilter,9,13838,0.6546471324773363,Partial,white solar powered pathway light
+89,as written,prefilter,10,16075,0.652697741985321,Exact,black solar powered integrated led
+89,as written,postfilter,1,1224,0.7406445962382736,Partial,solar luminary & pathway lights
+89,as written,postfilter,2,14212,0.7004754543304443,Partial,solar 1 light pathway light
+89,as written,postfilter,3,22393,0.6852300371298208,Partial,solar powered spot light
+89,as written,postfilter,4,20922,0.6767615079879761,Exact,6 light solar luminary and pathway lights
+89,as written,postfilter,5,16530,0.6711094579431256,Exact,yellow solar powerd integrated led pathway light
+89,as written,postfilter,6,30031,0.6672030687332153,Partial,solar powered ribbed plastic led spotlight
+89,as written,postfilter,7,33274,0.6608344316482544,Partial,plastic solar powered integrated led pathway light pack
+89,as written,postfilter,8,40958,0.6553819590351677,Partial,low voltage solar powered integrated led pack
+89,as written,postfilter,9,13838,0.6546471324773363,Partial,white solar powered pathway light
+89,as written,postfilter,10,16075,0.652697741985321,Exact,black solar powered integrated led
+89,as written,rrf,1,11159,0.028370221327967807,Exact,solar 2 light led pathway light
+89,as written,rrf,2,15698,0.028298204527712725,Exact,"solar lights outdoor , 12pack stainless steel outdoor solar lights - waterproof , led landscape lighting solar powered outdoor lights solar garden lights for pathway walkway patio yard & lawn-cool white"
+89,as written,rrf,3,24426,0.02813852813852814,Exact,solar path bollard 1 light led bollard light
+89,as written,rrf,4,35722,0.026988636363636364,Exact,2 pcs flower solar powered garden stake light multi-color change led light
+89,as written,rrf,5,25202,0.02541827541827542,Partial,the holiday aisle® solar powered 30 led string light garden path yard decor lamp outdoor waterproof cold white
+89,as written,rrf,6,20922,0.024799311926605505,Exact,6 light solar luminary and pathway lights
+89,as written,rrf,7,14212,0.024676040805073064,Partial,solar 1 light pathway light
+89,as written,rrf,8,35241,0.02463411099840603,Exact,110 light solar string lights
+89,as written,rrf,9,16243,0.024527186761229315,Partial,bronze solar powered integrated led pathway light pack
+89,as written,rrf,10,41074,0.024051676745464542,Exact,colorful solar lighted mushroom pathway light
+89,mixed: rating >= 4.5,keyword,1,20917,0.5531911,Exact,solar powered led pathway light
+89,mixed: rating >= 4.5,keyword,2,37697,0.5246186,Exact,solar garden light mystic gnome fairy house with color changing led solar outdoor garden light
+89,mixed: rating >= 4.5,keyword,3,41074,0.5075967,Exact,colorful solar lighted mushroom pathway light
+89,mixed: rating >= 4.5,keyword,4,24332,0.50368583,Exact,low voltage solar powered led pathway light
+89,mixed: rating >= 4.5,keyword,5,11159,0.4935242,Exact,solar 2 light led pathway light
+89,mixed: rating >= 4.5,keyword,6,24333,0.48742613,Partial,silver solar powered integrated led pathway light pack
+89,mixed: rating >= 4.5,keyword,7,32029,0.48561487,Partial,paw prints solar powered pathway light
+89,mixed: rating >= 4.5,keyword,8,32030,0.48561487,Exact,butterflies solar powered pathway light pack
+89,mixed: rating >= 4.5,keyword,9,7491,0.4852159,Exact,solar low voltage solar powered integrated led fence post cap light
+89,mixed: rating >= 4.5,keyword,10,13536,0.48494574,Partial,sunstep solar powered powered led deck light pack
+89,mixed: rating >= 4.5,prefilter,1,14212,0.7004754543304443,Partial,solar 1 light pathway light
+89,mixed: rating >= 4.5,prefilter,2,16530,0.6711094579431256,Exact,yellow solar powerd integrated led pathway light
+89,mixed: rating >= 4.5,prefilter,3,30031,0.6672030687332153,Partial,solar powered ribbed plastic led spotlight
+89,mixed: rating >= 4.5,prefilter,4,33274,0.6608344316482544,Partial,plastic solar powered integrated led pathway light pack
+89,mixed: rating >= 4.5,prefilter,5,40958,0.6553819590351677,Partial,low voltage solar powered integrated led pack
+89,mixed: rating >= 4.5,prefilter,6,11159,0.6509028077125549,Exact,solar 2 light led pathway light
+89,mixed: rating >= 4.5,prefilter,7,16243,0.6506210565567017,Partial,bronze solar powered integrated led pathway light pack
+89,mixed: rating >= 4.5,prefilter,8,32488,0.6459312035420899,Partial,solar powered integrated led spot light
+89,mixed: rating >= 4.5,prefilter,9,33275,0.6431973172187009,Exact,color-changing led solar hanging lights ( 4 pack )
+89,mixed: rating >= 4.5,prefilter,10,3153,0.6327056884765625,Partial,solar powered led pathway light pack
+89,mixed: rating >= 4.5,postfilter,1,14212,0.7004754543304443,Partial,solar 1 light pathway light
+89,mixed: rating >= 4.5,postfilter,2,16530,0.6711094579431256,Exact,yellow solar powerd integrated led pathway light
+89,mixed: rating >= 4.5,postfilter,3,30031,0.6672030687332153,Partial,solar powered ribbed plastic led spotlight
+89,mixed: rating >= 4.5,postfilter,4,33274,0.6608344316482544,Partial,plastic solar powered integrated led pathway light pack
+89,mixed: rating >= 4.5,postfilter,5,40958,0.6553819590351677,Partial,low voltage solar powered integrated led pack
+89,mixed: rating >= 4.5,postfilter,6,11159,0.6509028077125549,Exact,solar 2 light led pathway light
+89,mixed: rating >= 4.5,postfilter,7,16243,0.6506210565567017,Partial,bronze solar powered integrated led pathway light pack
+89,mixed: rating >= 4.5,postfilter,8,32488,0.6459312035420899,Partial,solar powered integrated led spot light
+89,mixed: rating >= 4.5,postfilter,9,33275,0.6431973172187009,Exact,color-changing led solar hanging lights ( 4 pack )
+89,mixed: rating >= 4.5,postfilter,10,3153,0.6327056884765625,Partial,solar powered led pathway light pack
+89,mixed: rating >= 4.5,rrf,1,11159,0.030536130536130537,Exact,solar 2 light led pathway light
+89,mixed: rating >= 4.5,rrf,2,16243,0.027583600982429624,Partial,bronze solar powered integrated led pathway light pack
+89,mixed: rating >= 4.5,rrf,3,41074,0.027500922849760058,Exact,colorful solar lighted mushroom pathway light
+89,mixed: rating >= 4.5,rrf,4,14212,0.027031740495291244,Partial,solar 1 light pathway light
+89,mixed: rating >= 4.5,rrf,5,24332,0.02673611111111111,Exact,low voltage solar powered led pathway light
+89,mixed: rating >= 4.5,rrf,6,35982,0.02651914295749912,Exact,liekki black solar powered led pathway light
+89,mixed: rating >= 4.5,rrf,7,33274,0.026494565217391304,Partial,plastic solar powered integrated led pathway light pack
+89,mixed: rating >= 4.5,rrf,8,32488,0.026333789329685362,Partial,solar powered integrated led spot light
+89,mixed: rating >= 4.5,rrf,9,24429,0.02631578947368421,Partial,solar powered integrated led pathway light pack
+89,mixed: rating >= 4.5,rrf,10,41059,0.025937081659973226,Partial,westinghouse black solar powered integrated led spot light pack

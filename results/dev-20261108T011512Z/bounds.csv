@@ -1,0 +1,41 @@
+relevance,condition,approach,p5,p5_upper,unjudged5,p10,p10_upper,unjudged10,p20,p20_upper,unjudged20
+exact,mixed_mild,keyword,1.0,1.0,0.0,0.7,0.7,0.0,0.6,0.6,0.0
+exact,mixed_mild,postfilter,0.2,0.2,0.0,0.3,0.3,0.0,0.35,0.35,0.0
+exact,mixed_mild,prefilter,0.2,0.2,0.0,0.3,0.3,0.0,0.35,0.35,0.0
+exact,mixed_mild,rrf,0.6,0.6,0.0,0.4,0.4,0.0,0.55,0.55,0.0
+exact,mixed_selective,keyword,0.8,0.8,0.0,0.6,0.6,0.0,0.5,0.5,0.0
+exact,mixed_selective,postfilter,0.2,0.2,0.0,0.3,0.3,0.0,0.45,0.5,0.05
+exact,mixed_selective,prefilter,0.2,0.2,0.0,0.3,0.3,0.0,0.45,0.5,0.05
+exact,mixed_selective,rrf,0.6,0.6,0.0,0.5,0.5,0.0,0.45,0.45,0.0
+exact,semantic,keyword,1.0,1.0,0.0,1.0,1.0,0.0,0.675,0.675,0.0
+exact,semantic,postfilter,0.2,0.2,0.0,0.3,0.3,0.0,0.375,0.375,0.0
+exact,semantic,prefilter,0.2,0.2,0.0,0.3,0.3,0.0,0.375,0.375,0.0
+exact,semantic,rrf,0.9,0.9,0.0,0.85,0.85,0.0,0.675,0.675,0.0
+exact,structured,keyword,0.6,0.6,0.0,0.6,0.6,0.0,0.55,0.55,0.0
+exact,structured,postfilter,0.2,0.2,0.0,0.4,0.4,0.0,0.25,0.25,0.0
+exact,structured,prefilter,0.2,0.2,0.0,0.4,0.4,0.0,0.25,0.25,0.0
+exact,structured,rrf,0.2,0.2,0.0,0.5,0.5,0.0,0.45,0.45,0.0
+exact_partial,mixed_mild,keyword,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0
+exact_partial,mixed_mild,postfilter,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0
+exact_partial,mixed_mild,prefilter,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0
+exact_partial,mixed_mild,rrf,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0
+exact_partial,mixed_selective,keyword,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0
+exact_partial,mixed_selective,postfilter,1.0,1.0,0.0,1.0,1.0,0.0,0.95,1.0,0.05
+exact_partial,mixed_selective,prefilter,1.0,1.0,0.0,1.0,1.0,0.0,0.95,1.0,0.05
+exact_partial,mixed_selective,rrf,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0
+exact_partial,semantic,keyword,1.0,1.0,0.0,1.0,1.0,0.0,0.975,0.975,0.0
+exact_partial,semantic,postfilter,1.0,1.0,0.0,1.0,1.0,0.0,0.975,0.975,0.0
+exact_partial,semantic,prefilter,1.0,1.0,0.0,1.0,1.0,0.0,0.975,0.975,0.0
+exact_partial,semantic,rrf,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0
+exact_partial,structured,keyword,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0
+exact_partial,structured,postfilter,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0
+exact_partial,structured,prefilter,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0
+exact_partial,structured,rrf,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0
+exact,all (query mean),keyword,0.8444444444444444,0.8444444444444444,0.0,0.7888888888888889,0.7888888888888889,0.0,0.6,0.6,0.0
+exact,all (query mean),postfilter,0.15555555555555556,0.15555555555555556,0.0,0.3333333333333333,0.3333333333333333,0.0,0.35555555555555557,0.3611111111111111,0.005555555555555556
+exact,all (query mean),prefilter,0.15555555555555556,0.15555555555555556,0.0,0.3333333333333333,0.3333333333333333,0.0,0.35555555555555557,0.3611111111111111,0.005555555555555556
+exact,all (query mean),rrf,0.6222222222222222,0.6222222222222222,0.0,0.6777777777777777,0.6777777777777777,0.0,0.6,0.6,0.0
+exact_partial,all (query mean),keyword,1.0,1.0,0.0,1.0,1.0,0.0,0.9833333333333334,0.9833333333333334,0.0
+exact_partial,all (query mean),postfilter,1.0,1.0,0.0,1.0,1.0,0.0,0.9777777777777779,0.9833333333333334,0.005555555555555556
+exact_partial,all (query mean),prefilter,1.0,1.0,0.0,1.0,1.0,0.0,0.9777777777777779,0.9833333333333334,0.005555555555555556
+exact_partial,all (query mean),rrf,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0

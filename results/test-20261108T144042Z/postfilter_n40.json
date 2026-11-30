@@ -1,0 +1,13 @@
+{
+  "decision": "D-030",
+  "script": "src/evaluation/postfilter_budget.py",
+  "budgets": [
+    40,
+    100
+  ],
+  "reproduction_check": "N = 100 equals the main run's post-filter metrics (passed)",
+  "main_run": "test-20261108T144042Z",
+  "main_run_commit": "77a29b37583e8c2adb28df1b180f0475918a857d",
+  "git_commit": "c2e5dd63f44a38d20dcbf1651ad368a0bfdc017e",
+  "conditions_with_predicate": 309
+}

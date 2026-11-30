@@ -1,0 +1,47 @@
+{
+  "run_id": "dev-demo-20261024T195618Z",
+  "purpose": "demo on development queries; not part of the evaluation",
+  "git_commit": "20314709a88d85c75961c0290556750713f9d236",
+  "k": 10,
+  "variants": {
+    "as written": "TRUE",
+    "mixed: rating >= 4.5": "p.average_rating >= 4.5"
+  },
+  "parameters": {
+    "n_candidates": 100,
+    "rrf_k": 60,
+    "rrf_depth": 100
+  },
+  "dev_queries": [
+    337,
+    435,
+    89
+  ],
+  "embeddings_manifest": {
+    "step": "embeddings",
+    "started_utc": "2026-10-24T19:54:57+00:00",
+    "git_commit": "20314709a88d85c75961c0290556750713f9d236",
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "dimension": 384,
+    "max_seq_length": 256,
+    "normalized": true,
+    "device": "cpu",
+    "batch_size": 64,
+    "products": 42994,
+    "queries": 480,
+    "products_truncated_share": 0.0261,
+    "queries_truncated_share": 0.0,
+    "encode_seconds": 66.2,
+    "product_vectors_sha256": "603edbc1966b8149d994e66dd16faaa1ec6c5a0d025a3ddef0727013df6eee33",
+    "query_vectors_sha256": "c323553f09c8bdb9781bf349ff37679dab9ea6f313bf85cf19553586b3eace9b",
+    "versions": {
+      "python": "3.13.13",
+      "sentence_transformers": "6.2.0",
+      "transformers": "5.20.2",
+      "torch": "2.14.1",
+      "numpy": "2.5.4"
+    },
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+  }
+}

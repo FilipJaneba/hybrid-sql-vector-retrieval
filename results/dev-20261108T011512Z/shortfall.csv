@@ -1,0 +1,10 @@
+condition,k,queries,share_short,mean_dp,mean_dr
+mixed_mild,5,1,0.0,0.0,0.0
+mixed_mild,10,1,0.0,0.0,0.0
+mixed_mild,20,1,0.0,0.0,0.0
+mixed_selective,5,1,0.0,0.0,0.0
+mixed_selective,10,1,0.0,0.0,0.0
+mixed_selective,20,1,0.0,0.0,0.0
+structured,5,1,0.0,0.0,0.0
+structured,10,1,0.0,0.0,0.0
+structured,20,1,0.0,0.0,0.0

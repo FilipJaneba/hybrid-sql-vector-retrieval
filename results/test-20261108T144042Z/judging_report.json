@@ -1,0 +1,41 @@
+{
+  "decision": "D-028 v2",
+  "calibration_items": 40,
+  "exact_vs_not": {
+    "both_exact": 11,
+    "filip_exact_wands_not": 9,
+    "wands_exact_filip_not": 5,
+    "neither": 15
+  },
+  "agreement_exact_vs_not": 0.65,
+  "kappa_exact_vs_not": 0.30000000000000004,
+  "agreement_three_labels": 0.55,
+  "agreement_by_wands_label_and_half": {
+    "Exact": {
+      "first_half": 0.6666666666666666,
+      "second_half": 0.7142857142857143
+    },
+    "Partial": {
+      "first_half": 0.6,
+      "second_half": 0.09090909090909091
+    },
+    "Irrelevant": {
+      "first_half": 1.0,
+      "second_half": 0.8571428571428571
+    }
+  },
+  "drift_standardized": {
+    "first_half": 0.7066666666666666,
+    "second_half": 0.49350649350649356
+  },
+  "repeats": 20,
+  "repeat_same_label": 0.75,
+  "repeat_same_exact_vs_not": 0.95,
+  "holes_judged": 117,
+  "holes_by_label": {
+    "Exact": 48,
+    "Irrelevant": 42,
+    "Partial": 27
+  },
+  "git_commit": "2ae9139429a397080540db60d74597eca026410a"
+}

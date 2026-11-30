@@ -1,0 +1,20 @@
+{
+  "decision": "D-028",
+  "k_sheet": 10,
+  "threshold": 0.05,
+  "mean_unjudged10_by_approach": {
+    "keyword": 0.0,
+    "postfilter": 0.0,
+    "prefilter": 0.0,
+    "rrf": 0.0
+  },
+  "blind_judging_needed": false,
+  "sample_size": 3,
+  "seed": 20261102,
+  "sample_query_ids": [
+    89,
+    337,
+    435
+  ],
+  "git_commit": "96078190b5754bef996335f9553547c6805fc4a2-dirty"
+}

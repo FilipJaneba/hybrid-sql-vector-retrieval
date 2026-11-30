@@ -1,0 +1,8 @@
+{
+  "decision": "D-028 v2 (setting BUDGET)",
+  "source_run": "dev-20261108T011512Z",
+  "rows": 82,
+  "left_out_as_examples": 18,
+  "seed": 20261102,
+  "git_commit": "0b0896bebd3d2cc1719abb4c4822b75a4d62e0c4-dirty"
+}

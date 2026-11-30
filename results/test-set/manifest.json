@@ -1,0 +1,7 @@
+{
+  "script": "src/evaluation/describe_test_set.py",
+  "decision": "D-025 (R@K ceilings), D-021 (class filter)",
+  "queries": 273,
+  "rows": 1070,
+  "git_commit": "f620529a1c77c2675236c9bfd763ff7ed350d020-dirty"
+}

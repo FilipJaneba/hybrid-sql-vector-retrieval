@@ -1,0 +1,12 @@
+{
+  "minutes": 15.0,
+  "rows_judged": 82,
+  "seconds_per_row": 11.0,
+  "budget_by_time_limit_h": {
+    "4": 1252,
+    "6": 1907,
+    "8": 2564,
+    "10": 3219
+  },
+  "agreement_exact_vs_not_dev_only": 0.671
+}

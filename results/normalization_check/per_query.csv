@@ -1,0 +1,213 @@
+query_id,query_text,normalization,exact_labels,p10_exact,p10_exact_partial,median_lexemes_top10
+15,black 5 drawer dresser by guilford,0,2,0.0,1.0,60.0
+15,black 5 drawer dresser by guilford,1,2,0.0,1.0,4.0
+16,blk 18x18 seat cushions,0,4,0.0,0.7,95.5
+16,blk 18x18 seat cushions,1,4,0.0,0.9,4.0
+21,living curtains pearl,0,1,0.0,1.0,169.5
+21,living curtains pearl,1,1,0.0,0.0,3.0
+31,burnt orange curtains,0,1,0.0,1.0,170.5
+31,burnt orange curtains,1,1,0.0,0.0,3.5
+32,dark gray dresser,0,3,0.1,0.1,39.0
+32,dark gray dresser,1,3,0.1,0.1,6.0
+38,calvin patio chair,0,1,0.1,0.4,83.5
+38,calvin patio chair,1,1,0.1,0.9,3.0
+42,toddler couch fold out,0,3,0.1,0.5,66.0
+42,toddler couch fold out,1,3,0.0,0.2,5.0
+48,arwen table lamp,0,1,0.1,1.0,57.0
+48,arwen table lamp,1,1,0.1,1.0,4.0
+51,kohen 5 drawer dresser,0,1,0.0,1.0,59.5
+51,kohen 5 drawer dresser,1,1,0.0,1.0,4.0
+55,tollette teal outdoor rug,0,1,0.1,1.0,52.5
+55,tollette teal outdoor rug,1,1,0.1,1.0,7.0
+57,jordanna solid wood rocking,0,1,0.1,1.0,72.0
+57,jordanna solid wood rocking,1,1,0.0,0.1,5.0
+60,capricorn chest,0,3,0.1,1.0,55.0
+60,capricorn chest,1,3,0.1,1.0,3.0
+61,overstreet rustic pub stools,0,1,0.1,1.0,47.5
+61,overstreet rustic pub stools,1,1,0.1,0.1,2.0
+64,zachary 72.5,0,1,0.1,0.5,35.0
+64,zachary 72.5,1,1,0.1,0.5,35.0
+66,novara pergola,0,1,0.1,1.0,61.0
+66,novara pergola,1,1,0.1,1.0,8.5
+70,annex dresser,0,1,0.1,1.0,87.5
+70,annex dresser,1,1,0.0,1.0,4.0
+74,serta kleinmon,0,3,0.3,1.0,32.5
+74,serta kleinmon,1,3,0.3,0.7,16.0
+75,sheffield home bath set,0,4,0.0,0.2,71.5
+75,sheffield home bath set,1,4,0.0,0.3,9.5
+76,46 inch closet door,0,2,0.0,0.7,88.0
+76,46 inch closet door,1,2,0.0,0.4,6.5
+77,sancroft armchair,0,1,0.0,1.0,66.5
+77,sancroft armchair,1,1,0.0,1.0,3.0
+78,dorel vanity,0,3,0.0,0.8,45.0
+78,dorel vanity,1,3,0.0,1.0,4.0
+84,full metal bed rose gold,0,1,0.0,1.0,30.5
+84,full metal bed rose gold,1,1,0.0,0.7,5.0
+88,rose gold lounge,0,1,0.1,0.2,44.0
+88,rose gold lounge,1,1,0.0,0.5,3.0
+89,whimsical solar lights,0,68,1.0,1.0,47.5
+89,whimsical solar lights,1,68,0.3,1.0,5.5
+94,kohler whitehaven farmhouse kitchen sink,0,4,0.1,1.0,64.0
+94,kohler whitehaven farmhouse kitchen sink,1,4,0.1,1.0,57.5
+97,regner power loom red,0,1,0.0,1.0,42.0
+97,regner power loom red,1,1,0.0,1.0,5.0
+101,48 in entry table with side by side drawer,0,4,0.1,1.0,60.5
+101,48 in entry table with side by side drawer,1,4,0.0,0.6,4.0
+114,geralyn upholstered storage platform bed,0,3,0.1,1.0,51.5
+114,geralyn upholstered storage platform bed,1,3,0.1,1.0,5.0
+125,boho bed frame,0,1,0.0,0.8,40.0
+125,boho bed frame,1,1,0.0,1.0,3.0
+134,black hanging bookshelf,0,3,0.0,0.0,61.5
+134,black hanging bookshelf,1,3,0.0,0.0,3.5
+140,wire basket with dividers,0,3,0.2,1.0,40.0
+140,wire basket with dividers,1,3,0.0,1.0,3.0
+141,podium with locking cabinet,0,3,0.0,0.0,62.0
+141,podium with locking cabinet,1,3,0.0,0.1,5.5
+143,queen wingback chair,0,3,0.0,0.8,52.0
+143,queen wingback chair,1,3,0.1,0.9,4.5
+146,laundry vanity cabinet,0,4,0.0,1.0,49.0
+146,laundry vanity cabinet,1,4,0.2,1.0,4.0
+173,bedroom accessories,0,4,0.0,0.0,170.0
+173,bedroom accessories,1,4,0.0,0.9,3.0
+186,board game storage cabinet,0,4,0.0,1.0,67.5
+186,board game storage cabinet,1,4,0.0,1.0,3.0
+195,black freestanding tub  with faucet,0,3,0.1,1.0,31.5
+195,black freestanding tub  with faucet,1,3,0.2,0.7,10.5
+200,ceramic tile sea shell,0,3,0.0,1.0,87.0
+200,ceramic tile sea shell,1,3,0.0,0.8,7.0
+206,grill cover 73,0,2,0.2,1.0,47.0
+206,grill cover 73,1,2,0.0,1.0,5.0
+212,nettie 5 pc bar set,0,2,0.2,1.0,47.5
+212,nettie 5 pc bar set,1,2,0.2,0.5,6.0
+213,kraus kitchen sink faucet oletto kpf 2820 sfs,0,1,0.1,0.9,63.5
+213,kraus kitchen sink faucet oletto kpf 2820 sfs,1,1,0.0,0.9,6.5
+223,wisdom stone river 3-3/4,0,1,0.1,0.1,39.0
+223,wisdom stone river 3-3/4,1,1,0.0,0.1,4.0
+225,white splashproof shiplap wallpaper,0,2,0.2,0.9,33.5
+225,white splashproof shiplap wallpaper,1,2,0.1,0.2,5.0
+237,cloud modular sectional,0,4,0.4,0.9,71.5
+237,cloud modular sectional,1,4,0.0,1.0,7.0
+266,champagne velvet desk chair,0,1,0.0,1.0,35.0
+266,champagne velvet desk chair,1,1,0.0,0.9,4.0
+267,dolomite subway tile,0,2,0.2,1.0,74.0
+267,dolomite subway tile,1,2,0.0,0.9,6.5
+268,betty resin free standing umbrella,0,1,0.1,1.0,52.0
+268,betty resin free standing umbrella,1,1,0.1,1.0,19.5
+271,chinese flower stand,0,1,0.0,1.0,46.0
+271,chinese flower stand,1,1,0.1,0.6,3.5
+273,stainless steel free standing shower caddy,0,4,0.2,1.0,57.0
+273,stainless steel free standing shower caddy,1,4,0.0,1.0,3.0
+274,gowdy height adjustable standing desk,0,1,0.1,0.9,89.0
+274,gowdy height adjustable standing desk,1,1,0.1,0.7,6.0
+279,marlon tufted queen bed,0,1,0.0,0.9,46.5
+279,marlon tufted queen bed,1,1,0.1,1.0,6.0
+281,brunk ship wheel,0,1,0.1,1.0,59.0
+281,brunk ship wheel,1,1,0.1,1.0,9.5
+282,grantola wall mirror,0,1,0.1,1.0,64.5
+282,grantola wall mirror,1,1,0.1,0.6,3.0
+283,gaia driftwood table,0,1,0.1,0.6,44.0
+283,gaia driftwood table,1,1,0.1,0.1,3.0
+296,zakariyah twin platform,0,1,0.1,1.0,47.5
+296,zakariyah twin platform,1,1,0.1,0.9,4.0
+300,animal print handmade tufted wool beige/black area rug by allmodern,0,2,0.1,1.0,25.5
+300,animal print handmade tufted wool beige/black area rug by allmodern,1,2,0.0,1.0,8.0
+301,circle cabinet pulls,0,2,0.0,1.0,44.0
+301,circle cabinet pulls,1,2,0.0,0.9,6.0
+306,mobley zero gravity adjustable bed with wireless remote,0,2,0.2,1.0,101.0
+306,mobley zero gravity adjustable bed with wireless remote,1,2,0.2,1.0,27.0
+308,led 60,0,2,0.1,1.0,57.5
+308,led 60,1,2,0.1,0.9,11.0
+310,meade mirror,0,4,0.4,0.9,43.5
+310,meade mirror,1,4,0.0,1.0,2.5
+311,odum velvet,0,4,0.2,1.0,33.5
+311,odum velvet,1,4,0.0,1.0,4.0
+313,malachi sled,0,3,0.2,0.8,50.0
+313,malachi sled,1,3,0.2,0.8,4.0
+315,medium clips,0,4,0.4,0.9,29.5
+315,medium clips,1,4,0.2,0.9,3.0
+316,rolande heavy duty power lift assist recliner,0,1,0.1,1.0,72.0
+316,rolande heavy duty power lift assist recliner,1,1,0.0,1.0,8.0
+317,hulmeville writing desk with hutch,0,2,0.2,1.0,44.0
+317,hulmeville writing desk with hutch,1,2,0.0,1.0,3.0
+318,sunjoy lantern,0,1,0.0,0.9,66.0
+318,sunjoy lantern,1,1,0.0,1.0,3.0
+319,landis wall mounted bathroom shelves,0,1,0.1,1.0,50.0
+319,landis wall mounted bathroom shelves,1,1,0.0,0.3,6.0
+320,blaylock bookcase headboard,0,1,0.1,1.0,111.0
+320,blaylock bookcase headboard,1,1,0.1,0.4,2.5
+321,hussain handmade tufted magenta rug,0,1,0.1,1.0,27.0
+321,hussain handmade tufted magenta rug,1,1,0.1,1.0,6.5
+323,hub leaning full length mirror,0,1,0.1,1.0,41.5
+323,hub leaning full length mirror,1,1,0.1,0.9,5.0
+324,chase utility laundry cart,0,1,0.1,1.0,47.0
+324,chase utility laundry cart,1,1,0.1,0.9,10.5
+326,bowersville ladder writing desk,0,1,0.1,1.0,40.0
+326,bowersville ladder writing desk,1,1,0.0,1.0,3.0
+328,golub dining table,0,1,0.1,1.0,52.0
+328,golub dining table,1,1,0.0,1.0,3.0
+329,wayfair tension rod,0,2,0.2,1.0,51.0
+329,wayfair tension rod,1,2,0.1,0.9,6.0
+330,kari 2 piece,0,1,0.1,0.2,69.0
+330,kari 2 piece,1,1,0.0,0.1,5.0
+332,attleboro drum coffee table,0,1,0.1,1.0,48.5
+332,attleboro drum coffee table,1,1,0.0,1.0,3.5
+336,mystic swivel,0,1,0.1,0.8,53.5
+336,mystic swivel,1,1,0.1,1.0,4.5
+337,iittala bowl,0,39,1.0,1.0,53.0
+337,iittala bowl,1,39,0.0,1.0,5.0
+338,mahone porch rocking chair,0,1,0.1,1.0,42.0
+338,mahone porch rocking chair,1,1,0.1,0.9,6.0
+340,berenice 4 storage cabinet,0,3,0.2,1.0,62.5
+340,berenice 4 storage cabinet,1,3,0.0,1.0,3.5
+342,brendon counter stool,0,2,0.1,1.0,54.5
+342,brendon counter stool,1,2,0.0,1.0,4.0
+353,pennfield playhouse,0,1,0.1,1.0,53.0
+353,pennfield playhouse,1,1,0.1,1.0,32.0
+358,sliding closet mirror,0,4,0.4,1.0,50.0
+358,sliding closet mirror,1,4,0.0,0.3,3.0
+363,fortunat coffee table,0,1,0.0,0.9,80.5
+363,fortunat coffee table,1,1,0.0,1.0,3.0
+369,wrought tv stand,0,2,0.0,1.0,77.0
+369,wrought tv stand,1,2,0.0,1.0,5.0
+370,rug for teen room,0,1,0.0,0.0,170.0
+370,rug for teen room,1,1,0.0,0.0,3.0
+372,verden callan,0,1,0.1,0.8,26.0
+372,verden callan,1,1,0.1,0.9,15.5
+376,island estate coffee table,0,3,0.3,1.0,26.0
+376,island estate coffee table,1,3,0.1,1.0,4.5
+382,counter top one cup hot water dispenser,0,4,0.1,1.0,54.0
+382,counter top one cup hot water dispenser,1,4,0.0,0.9,4.5
+396,alyse 8 light,0,1,0.1,1.0,45.5
+396,alyse 8 light,1,1,0.1,1.0,7.0
+404,large cushion outdoor chair,0,4,0.0,1.0,53.0
+404,large cushion outdoor chair,1,4,0.0,0.7,3.0
+412,jennie tufted upholstered low profile platform bed,0,1,0.1,0.9,55.5
+412,jennie tufted upholstered low profile platform bed,1,1,0.0,0.8,7.5
+413,burruss patio sectional with cushions,0,1,0.1,0.9,60.0
+413,burruss patio sectional with cushions,1,1,0.0,0.9,4.0
+424,wayfair comforters,0,4,0.2,0.2,51.5
+424,wayfair comforters,1,4,0.0,0.9,3.0
+435,shoe closet,0,47,0.6,0.9,89.5
+435,shoe closet,1,47,0.1,0.8,4.0
+447,tall buffet cabinet,0,3,0.0,1.0,42.0
+447,tall buffet cabinet,1,3,0.0,0.1,3.0
+455,deer coat hooks,0,2,0.0,1.0,51.0
+455,deer coat hooks,1,2,0.1,1.0,5.0
+461,luau string lights,0,4,0.4,1.0,35.0
+461,luau string lights,1,4,0.4,1.0,6.5
+465,white abstract,0,1,0.0,0.0,143.0
+465,white abstract,1,1,0.0,0.0,4.0
+466,rock climbing wall kids,0,1,0.0,0.7,36.5
+466,rock climbing wall kids,1,1,0.0,0.5,6.0
+468,glow in the dark silent wall clock,0,4,0.3,1.0,35.0
+468,glow in the dark silent wall clock,1,4,0.1,0.7,4.0
+471,adjustable height artist stool,0,1,0.1,1.0,56.0
+471,adjustable height artist stool,1,1,0.0,0.8,5.0
+478,worn leather office chair,0,1,0.0,1.0,66.0
+478,worn leather office chair,1,1,0.0,0.9,4.0
+481,emma headboard,0,1,0.0,0.8,58.0
+481,emma headboard,1,1,0.0,0.9,4.5
+483,rustic twig,0,4,0.2,1.0,28.0
+483,rustic twig,1,4,0.0,0.7,3.0
+487,rack glass,0,2,0.0,0.0,43.5
+487,rack glass,1,2,0.0,0.0,5.0

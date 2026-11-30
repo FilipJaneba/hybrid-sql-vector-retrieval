@@ -1,0 +1,274 @@
+query_id,query_text,type,mixed,exact,exact_mild,exact_selective,classes_rule,classes_final,named_entity,note
+0,salon chair,semantic,no,39,,,,,no,
+1,smart coffee table,semantic,yes,8,6,6,,,no,
+2,dinosaur,semantic,no,151,,,,,no,
+3,turquoise pillows,structured,no,55,,,Accent Pillows; Standard Bed Pillows; Teen Accent Pillows,Accent Pillows; Standard Bed Pillows; Teen Accent Pillows,no,
+4,chair and a half recliner,semantic,yes,23,12,8,,,no,
+5,sofa with ottoman,semantic,yes,179,79,51,,,no,
+6,acrylic clear chair,structured,no,43,,,Accent Chairs; Adirondack Chairs; Chair Accessories; Classroom Chairs; Commercial Office Chairs; Dining Chairs; Folding Chairs; Game Chairs; Kids Chairs; Lawn and Beach Chairs; Massage Chairs; Office Chairs; Patio Dining Chairs; Patio Lounge Chairs; Reception Seating Chairs; Rocking Chairs; Stackable Chairs; Teen Desk Chairs; Waiting Room Chairs,Accent Chairs; Adirondack Chairs; Classroom Chairs; Commercial Office Chairs; Dining Chairs; Folding Chairs; Game Chairs; Gliders; Kids Chairs; Lawn and Beach Chairs; Massage Chairs; Office Chairs; Patio Dining Chairs; Patio Lounge Chairs; Patio Rockers & Gliders; Reception Seating Chairs; Recliners; Rocking Chairs; Stackable Chairs; Teen Desk Chairs; Waiting Room Chairs,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: removed Chair Accessories (not chairs); added Recliners (a recliner is a chair; the name lacks 'chair'), as in 151 and 162; catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md), confirmed by Filip 2026-11-02: added Patio Rockers & Gliders and Gliders (rockers and gliders are chairs, like recliners: 108 of 109 and 22 of 22 products are named chair, rocker or glider)"
+7,driftwood mirror,structured,no,23,,,Wall & Accent Mirrors,Wall & Accent Mirrors,no,
+8,home sweet home sign,semantic,no,25,,,,,no,
+9,coffee table fire pit,semantic,yes,74,56,27,,,no,
+10,king poster bed,semantic,no,21,,,,,no,
+11,ombre rug,structured,no,65,,,Area Rugs; Bath Rugs & Mats; Rug Pads,Area Rugs; Bath Rugs & Mats,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: removed Rug Pads (pads under a rug, not rugs); catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md): no change"
+12,large spoon and fork wall decor,semantic,no,27,,,,,no,
+13,outdoor privacy wall,semantic,yes,46,39,10,,,no,
+14,beds that have leds,semantic,yes,20,13,7,,,no,
+17,closet storage with zipper,structured,no,21,,,Closet Storage & Organization,Closet Storage & Organization; Clothing & Garment Racks,no,"Claude proposal 2026-11-02, catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md), confirmed by Filip 2026-11-02: added Clothing & Garment Racks (portable zippered closets and wardrobes are in this class; none in Armoires & Wardrobes)"
+18,chrome bathroom 4 light vanity light,semantic,yes,34,22,7,,,no,
+20,foutains with brick look,semantic,no,12,,,,,no,
+22,light and navy blue decorative pillow,semantic,yes,22,21,9,,,no,
+24,wood coffee table set by storage,semantic,yes,84,44,21,,,no,
+25,sunflower,semantic,yes,227,182,20,,,no,
+26,leather chairs,structured,no,876,,,Accent Chairs; Adirondack Chairs; Chair Accessories; Classroom Chairs; Commercial Office Chairs; Dining Chairs; Folding Chairs; Game Chairs; Kids Chairs; Lawn and Beach Chairs; Massage Chairs; Office Chairs; Patio Dining Chairs; Patio Lounge Chairs; Reception Seating Chairs; Rocking Chairs; Stackable Chairs; Teen Desk Chairs; Waiting Room Chairs,Accent Chairs; Adirondack Chairs; Classroom Chairs; Commercial Office Chairs; Dining Chairs; Folding Chairs; Game Chairs; Gliders; Kids Chairs; Lawn and Beach Chairs; Massage Chairs; Office Chairs; Patio Dining Chairs; Patio Lounge Chairs; Patio Rockers & Gliders; Reception Seating Chairs; Recliners; Rocking Chairs; Stackable Chairs; Teen Desk Chairs; Waiting Room Chairs,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: removed Chair Accessories (not chairs); added Recliners (a recliner is a chair; the name lacks 'chair'), as in 151 and 162; catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md), confirmed by Filip 2026-11-02: added Patio Rockers & Gliders and Gliders (rockers and gliders are chairs, like recliners: 108 of 109 and 22 of 22 products are named chair, rocker or glider)"
+27,outdoor welcome rug,semantic,yes,100,75,18,,,no,
+28,rooster decor,semantic,no,175,,,,,no,
+29,bathroom vanity knobs,semantic,yes,138,125,36,,,no,
+30,3 1/2 inch drawer pull,semantic,yes,88,83,9,,,no,
+33,non slip shower floor tile,semantic,yes,125,105,30,,,no,
+34,bar stool with backrest,semantic,yes,374,288,149,,,no,
+35,enclosed shoe rack,semantic,yes,51,26,21,,,no,
+36,laundry basket with wheels,semantic,yes,37,30,13,,,no,
+37,bar stool 24 inches height,semantic,yes,110,90,42,,,no,
+39,door jewelry organizer,semantic,no,31,,,,,no,
+40,elegant executive chair,semantic,yes,40,28,15,,,no,
+41,closet pull out valet rod,semantic,no,19,,,,,no,
+43,solid teak end table,structured,no,22,,,End Tables,End Tables,no,"Claude proposal 2026-11-02, catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md), confirmed by Filip 2026-11-02: End Tables holds 9 of the 10 teak end/side tables; Nightstands (77 named end table) not added: a nightstand is a bedside table, its class name is not end table"
+44,chrome shower head and valve,semantic,no,33,,,,,no,
+45,70s inspired furniture,semantic,no,20,,,,,no,
+46,beach blue headboard,semantic,no,5,,,,,no,
+50,tufted chair with gold legs,structured,no,28,,,Accent Chairs; Adirondack Chairs; Chair Accessories; Classroom Chairs; Commercial Office Chairs; Dining Chairs; Folding Chairs; Game Chairs; Kids Chairs; Lawn and Beach Chairs; Massage Chairs; Office Chairs; Patio Dining Chairs; Patio Lounge Chairs; Reception Seating Chairs; Rocking Chairs; Stackable Chairs; Teen Desk Chairs; Waiting Room Chairs,Accent Chairs; Adirondack Chairs; Classroom Chairs; Commercial Office Chairs; Dining Chairs; Folding Chairs; Game Chairs; Gliders; Kids Chairs; Lawn and Beach Chairs; Massage Chairs; Office Chairs; Patio Dining Chairs; Patio Lounge Chairs; Patio Rockers & Gliders; Reception Seating Chairs; Recliners; Rocking Chairs; Stackable Chairs; Teen Desk Chairs; Waiting Room Chairs,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: removed Chair Accessories (not chairs); added Recliners (a recliner is a chair; the name lacks 'chair'), as in 151 and 162; catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md), confirmed by Filip 2026-11-02: added Patio Rockers & Gliders and Gliders (rockers and gliders are chairs, like recliners: 108 of 109 and 22 of 22 products are named chair, rocker or glider)"
+54,wayfair sleep zippered,semantic,no,5,,,,,yes,"Claude proposal 2026-11-02, confirmed by Filip 2026-11-02: named entity: Sleep by Wayfair (Wayfair's own brand; the catalogue writes 'wayfair sleep', 92 product names)"
+58,medium size chandelier,semantic,yes,63,48,29,,,no,
+59,broadway lever,semantic,no,43,,,,,yes,"Claude proposal 2026-11-02, confirmed by Filip 2026-11-02 (Wayfair website: Schlage Broadway door levers): named entity: Broadway (product line); 43 product names"
+62,7qt slow cooker,semantic,no,9,,,,,no,
+63,monthly calendar,semantic,no,72,,,,,no,
+65,gnome fairy garden,semantic,yes,38,36,15,,,no,
+68,nautical platters,structured,no,89,,,Serving Dishes & Platters,Serving Dishes & Platters,no,
+69,wall sconce with usb port,semantic,no,13,,,,,no,
+71,infant girl crib bedding,semantic,no,47,,,,,no,
+72,fold in half table,structured,no,85,,,Folding Tables,Folding Tables,no,
+80,7 draw white dresser,semantic,yes,39,28,9,,,no,
+81,orren ellis l shape desk,semantic,yes,75,22,5,,,yes,"Claude proposal 2026-11-02, named entity, confirmed by Filip 2026-11-02: Orren Ellis (brand); catalogue check 2026-11-02 (product names, no labels): the brand is in only 2 product names and 18 descriptions"
+82,bathroom vanity with counter space,semantic,yes,53,41,25,,,no,
+86,aloe vera plant pot,semantic,no,15,,,,,no,
+91,industrial pipe dining  table,semantic,no,8,,,,,no,
+93,outdoor sectional dining,semantic,yes,58,15,9,,,no,
+95,entertainment stand end table,semantic,yes,49,27,8,,,no,
+96,bar room wall decor,semantic,no,75,,,,,no,
+100,tufted upholstered bed diamond,structured,no,211,,,Adjustable Beds; Bed Accessories; Bed Frames; Bed Skirts; Bedding Accessories; Bedding Sets; Beds; Cat Beds; Crib Bedding Accessories; Crib Bedding Sets; Daybeds & Guest Beds; Dog Beds & Mats; Kids Beds; Standard Bed Pillows; Teen Bedding; Teen Beds; Toddler Bedding,Adjustable Beds; Bed Frames; Beds; Daybeds & Guest Beds; Kids Beds; Teen Beds,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: kept the bed furniture classes; removed Bed Accessories, Bed Skirts, Bedding Accessories, Bedding Sets, Crib Bedding Accessories, Crib Bedding Sets, Standard Bed Pillows, Teen Bedding, Toddler Bedding (bedding, not beds) and Cat Beds, Dog Beds & Mats (pet beds); catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md): Headboards not added (a headboard is not a bed)"
+102,flamingo,semantic,no,57,,,,,no,
+103,kitchen anti fatigue mats,structured,no,230,,,Kitchen Mats,Kitchen Mats,no,
+104,flour and sugar containers,semantic,no,12,,,,,no,
+105,outdoor movie screen,semantic,no,62,,,,,no,
+106,bed risers,semantic,no,36,,,,,no,
+107,front porch furniture sets,semantic,yes,43,28,19,,,no,
+108,ayesha curry kitchen,semantic,yes,81,74,13,,,yes,"Claude proposal 2026-11-02, named entity, confirmed by Filip 2026-11-02: Ayesha Curry (brand); catalogue check 2026-11-02 (product names, no labels): 54 product names"
+109,hillsby oriental rug,semantic,yes,39,39,27,,,yes,"Claude proposal 2026-11-02, confirmed by Filip 2026-11-02 (Wayfair website: Hillsby Oriental Indoor Rug by Mistana): named entity: Hillsby (product name); 40 product names"
+111,delta trinsic,semantic,yes,69,61,23,,,yes,"Claude proposal 2026-11-02, confirmed by Filip 2026-11-02 (Wayfair website: Delta Trinsic faucets): named entity: Delta (brand), Trinsic (product line); 66 product names"
+112,pineapple,semantic,yes,266,217,22,,,no,
+113,led light strip,semantic,no,75,,,,,no,
+115,peacock,semantic,yes,202,148,12,,,no,
+117,tall storage cabinet,semantic,yes,128,60,40,,,no,
+118,body pillow case,semantic,yes,94,80,9,,,no,
+119,welcome sign,semantic,yes,158,113,25,,,no,
+120,zodiac pillow,semantic,no,33,,,,,no,
+121,upholstered bed,structured,no,726,,,Adjustable Beds; Bed Accessories; Bed Frames; Bed Skirts; Bedding Accessories; Bedding Sets; Beds; Cat Beds; Crib Bedding Accessories; Crib Bedding Sets; Daybeds & Guest Beds; Dog Beds & Mats; Kids Beds; Standard Bed Pillows; Teen Bedding; Teen Beds; Toddler Bedding,Adjustable Beds; Bed Frames; Beds; Daybeds & Guest Beds; Kids Beds; Teen Beds,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: kept the bed furniture classes; removed Bed Accessories, Bed Skirts, Bedding Accessories, Bedding Sets, Crib Bedding Accessories, Crib Bedding Sets, Standard Bed Pillows, Teen Bedding, Toddler Bedding (bedding, not beds) and Cat Beds, Dog Beds & Mats (pet beds); catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md): Headboards not added (a headboard is not a bed)"
+122,king size bed,semantic,yes,375,264,165,,,no,
+123,entrance table,semantic,yes,187,147,97,,,no,
+124,unique coffee tables,semantic,yes,324,241,74,,,no,
+126,leather dining chairs,structured,no,241,,,Dining Chairs; Patio Dining Chairs,Dining Chairs; Patio Dining Chairs,no,
+127,wine bar,structured,no,159,,,Bar & Wine Tools,Bar & Wine Tools; Bars & Bar Sets,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: added Bars & Bar Sets (a home bar is what the query names; the rule missed it because the name lacks 'wine'); Bar & Wine Tools kept as unsure"
+128,block coffee table,structured,no,113,,,Coffee & Cocktail Tables; Stationery & Coffee Table Books,Coffee & Cocktail Tables,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: removed Stationery & Coffee Table Books (books, not tables); catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md): no change"
+129,wainscoting ideas,semantic,no,28,,,,,no,
+130,entertainment console,semantic,yes,187,129,112,,,no,
+131,kids chair,structured,no,173,,,Kids Chairs,Kids Chairs,no,
+132,farmhouse cabinet,structured,no,42,,,Accent Chests / Cabinets; Cabinet Organization; Cabinet and Drawer Accessories; Cabinet and Drawer Backplates; Cabinet and Drawer Knobs; Cabinet and Drawer Pulls; China Cabinets; Dartboards And Cabinets; Filing Cabinets; Garage Storage Cabinets; Medicine Cabinets; Office Storage Cabinets; Pantry Cabinets; Tool Cabinets; Under Cabinet Lighting,Accent Chests / Cabinets; Cabinetry; China Cabinets; Dartboards And Cabinets; Filing Cabinets; Garage Storage Cabinets; Medicine Cabinets; Office Storage Cabinets; Pantry Cabinets; Tool Cabinets,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: removed Cabinet and Drawer Accessories / Backplates / Knobs / Pulls, Cabinet Organization and Under Cabinet Lighting (hardware, organisers and lights, not cabinets); added Cabinetry (cabinets; the stemmer gives 'cabinetri', so the rule missed it)"
+133,outdoor light fixtures,semantic,yes,170,126,56,,,no,
+135,low profile loveseat recliner,semantic,no,10,,,,,no,
+137,orren ellis l shaped desk,semantic,yes,80,26,6,,,yes,"Claude proposal 2026-11-02, named entity, confirmed by Filip 2026-11-02: Orren Ellis (brand); catalogue check 2026-11-02 (product names, no labels): the brand is in only 2 product names and 18 descriptions"
+138,glass doors for bath,semantic,yes,142,110,20,,,no,
+142,kitchen wooden stand,semantic,no,5,,,,,no,
+144,rug plum,structured,no,116,,,Area Rugs; Bath Rugs & Mats; Rug Pads,Area Rugs; Bath Rugs & Mats,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: removed Rug Pads (pads under a rug, not rugs); catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md): no change"
+145,liberty hardware francisco,semantic,yes,32,32,10,,,yes,"Claude proposal 2026-11-02, named entity, confirmed by Filip 2026-11-02: Liberty Hardware (brand), Francisco (product line); catalogue check 2026-11-02 (product names, no labels): Francisco in 17 product names"
+147,drum picture,structured,no,12,,,Picture & Memory Albums; Picture Frames,Teen Wall Art; Wall Art,no,"Claude proposal 2026-11-02, catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md), confirmed by Filip 2026-11-02: the only pictures of drums are in Wall Art (""green drums graphic art on wrapped canvas""); kept Wall Art, added Teen Wall Art as in 166; removed Picture Frames and Picture & Memory Albums (empty frames and albums, not pictures)"
+148,industrial,semantic,yes,194,157,41,,,no,
+149,mid century modern,semantic,yes,155,111,43,,,no,
+150,dumbbells,semantic,no,21,,,,,no,
+151,leather chair,structured,no,630,,,Accent Chairs; Adirondack Chairs; Chair Accessories; Classroom Chairs; Commercial Office Chairs; Dining Chairs; Folding Chairs; Game Chairs; Kids Chairs; Lawn and Beach Chairs; Massage Chairs; Office Chairs; Patio Dining Chairs; Patio Lounge Chairs; Reception Seating Chairs; Rocking Chairs; Stackable Chairs; Teen Desk Chairs; Waiting Room Chairs,Accent Chairs; Adirondack Chairs; Classroom Chairs; Commercial Office Chairs; Dining Chairs; Folding Chairs; Game Chairs; Gliders; Kids Chairs; Lawn and Beach Chairs; Massage Chairs; Office Chairs; Patio Dining Chairs; Patio Lounge Chairs; Patio Rockers & Gliders; Reception Seating Chairs; Recliners; Rocking Chairs; Stackable Chairs; Teen Desk Chairs; Waiting Room Chairs,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: removed Chair Accessories (not chairs); added Recliners (a recliner is a chair; the name lacks 'chair'); catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md), confirmed by Filip 2026-11-02 (changes a confirmed set, for consistency with 367): added Patio Rockers & Gliders and Gliders (rockers and gliders are chairs, like recliners: 108 of 109 and 22 of 22 products are named chair, rocker or glider)"
+152,wishbone chair,semantic,no,46,,,,,no,"Claude proposal 2026-11-02, catalogue check 2026-11-02 (product names, no labels), confirmed by Filip 2026-11-02: changed to no: no product is named wishbone, the word is in 3 descriptions as a back style; a generic design name like 'parsons chairs' (439) and 'papasan chair' (156), both no"
+153,bohemian,semantic,yes,145,125,27,,,no,
+155,floating bed,semantic,no,8,,,,,no,
+156,papasan chair frame only,semantic,no,19,,,,,no,
+157,velvet chaise,structured,no,51,,,Indoor Chaise Lounges; Patio Chaise Lounges,Indoor Chaise Lounges; Patio Chaise Lounges,no,
+158,led nightstand,semantic,yes,44,13,6,,,no,
+159,meditation,semantic,yes,93,73,6,,,no,
+160,marble,semantic,yes,226,173,27,,,no,
+161,accent chair recliner,semantic,yes,38,27,19,,,no,
+162,turquoise chair,structured,no,23,,,Accent Chairs; Adirondack Chairs; Chair Accessories; Classroom Chairs; Commercial Office Chairs; Dining Chairs; Folding Chairs; Game Chairs; Kids Chairs; Lawn and Beach Chairs; Massage Chairs; Office Chairs; Patio Dining Chairs; Patio Lounge Chairs; Reception Seating Chairs; Rocking Chairs; Stackable Chairs; Teen Desk Chairs; Waiting Room Chairs,Accent Chairs; Adirondack Chairs; Classroom Chairs; Commercial Office Chairs; Dining Chairs; Folding Chairs; Game Chairs; Gliders; Kids Chairs; Lawn and Beach Chairs; Massage Chairs; Office Chairs; Patio Dining Chairs; Patio Lounge Chairs; Patio Rockers & Gliders; Reception Seating Chairs; Recliners; Rocking Chairs; Stackable Chairs; Teen Desk Chairs; Waiting Room Chairs,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: removed Chair Accessories (not chairs); added Recliners (a recliner is a chair; the name lacks 'chair'); catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md), confirmed by Filip 2026-11-02 (changes a confirmed set, for consistency with 367): added Patio Rockers & Gliders and Gliders (rockers and gliders are chairs, like recliners: 108 of 109 and 22 of 22 products are named chair, rocker or glider)"
+163,dual monitor stand,semantic,no,47,,,,,no,
+164,modern outdoor furniture,semantic,yes,128,58,13,,,no,
+165,kitchen storage shelves,semantic,yes,69,44,15,,,no,
+166,feather wall art,structured,no,26,,,Teen Wall Art; Wall Art,Tapestries and Wall Hangings; Teen Wall Art; Wall Art; Wall Décor,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: added Wall Décor and Tapestries and Wall Hangings (wall art in the broad sense); catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md): no change"
+167,camper,semantic,no,87,,,,,no,
+169,coffee bar buffet,semantic,yes,27,13,6,,,no,
+170,zen,semantic,yes,99,72,8,,,no,
+172,picasso,semantic,no,42,,,,,yes,"Claude proposal 2026-11-02, catalogue check 2026-11-02 (product names, no labels), confirmed by Filip 2026-11-02: yes, the artist is the author of the work, like a brand: 41 product names, WANDS attribute artist = 'pablo picasso' on 29 products; Filip's Wayfair search 2026-11-02 shows the filter 'Picasso, Pablo' (unlike places that a picture shows: argenteuil 355, eiffel tower 240, hawaii 303)"
+175,basket planter,semantic,no,70,,,,,no,
+176,mexican art,semantic,no,23,,,,,no,
+177,rustic storage cabinet,structured,no,16,,,Garage Storage Cabinets; Office Storage Cabinets,Accent Chests / Cabinets; Garage Storage Cabinets; Office Storage Cabinets; Pantry Cabinets,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: added Accent Chests / Cabinets and Pantry Cabinets (general storage cabinets; the rule required 'storage' in the class name)"
+178,almost heaven sauna,semantic,no,24,,,,,yes,"Claude proposal 2026-11-02, named entity, confirmed by Filip 2026-11-02: Almost Heaven (brand); catalogue check 2026-11-02 (product names, no labels): a sauna brand; not in the names of the catalogue's saunas"
+180,outdoor lounge cushions,semantic,yes,72,63,26,,,no,
+181,e12/candelabra,semantic,yes,104,89,12,,,no,
+182,penny round tile,structured,no,58,,,Accent Tiles; Carpet Tile; Ceiling Tiles; Floor & Wall Tile; Outdoor Deck Tiles; Peel and Stick Backsplash Tile; Tile Trims,Accent Tiles; Floor & Wall Tile; Peel and Stick Backsplash Tile,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: removed Carpet Tile, Ceiling Tiles, Outdoor Deck Tiles and Tile Trims (penny round is a small mosaic wall and floor tile); catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md): no change"
+183,farmhouse bread box,semantic,no,6,,,,,no,
+184,sugar canister,semantic,no,59,,,,,no,
+185,lunch bag,semantic,no,34,,,,,no,
+188,"bedroom wall decor floral, multicolored with some teal (prints)",semantic,no,8,,,,,no,
+189,big basket for dirty cloths,semantic,yes,31,24,11,,,no,
+190,benjiamino faux leather power lift chair,semantic,no,5,,,,,yes,"Claude proposal 2026-11-02, catalogue check 2026-11-02 (product names, no labels), confirmed by Filip 2026-11-02: yes, a product name: not in the catalogue; Filip's Wayfair search 2026-11-02 only repeats the query as the page title and shows generic lift recliners (Latitude Run, Alcott Hill), so the product is not in today's offering either; kept yes because the query copies Wayfair's naming pattern 'Name + material + product type' and the word is not English"
+197,desk for kids tjat ate 10 year old,semantic,no,23,,,,,no,
+198,cake plates with tops,semantic,no,10,,,,,no,
+202,full mattress padded liner,semantic,yes,45,39,21,,,no,
+203,ge top loading washer 4.5,semantic,yes,5,5,5,,,yes,"Claude proposal 2026-11-02, named entity, confirmed by Filip 2026-11-02: GE (brand); catalogue check 2026-11-02 (product names, no labels): 22 product names ('ge appliances …')"
+204,fleur de lis living candle wall sconce bronze,semantic,no,7,,,,,no,
+205,ines shag rug w003096809,semantic,yes,12,10,8,,,yes,"Claude proposal 2026-11-02, named entity, confirmed by Filip 2026-11-02: Ines (product name) and an item code; catalogue check 2026-11-02 (product names, no labels): 13 product names plus an item code"
+210,love seat wide faux leather tuxedo arm sofa,semantic,no,9,,,,,no,
+215,king adjustable bed including mattress,semantic,yes,30,20,14,,,no,
+216,music plug wall plate,semantic,no,8,,,,,no,
+220,sheets for twinxl,semantic,yes,52,30,7,,,no,
+221,small space dining table and chairs sets,semantic,yes,73,45,20,,,no,
+222,small loving roomtables,semantic,yes,31,28,30,,,no,
+224,twin over full bunk beds cool desins,semantic,yes,22,13,7,,,no,
+226,power lift chair,semantic,yes,197,88,26,,,no,
+227,owl,semantic,yes,176,139,12,,,no,
+228,bee,semantic,yes,178,135,7,,,no,
+229,waterfall faucet,semantic,yes,133,120,17,,,no,
+230,gold,semantic,yes,228,176,53,,,no,
+231,anti fatigue mat,structured,no,307,,,Bath Rugs & Mats; Dog Beds & Mats; Kitchen Mats; Nap Mats & Baby Playmats,Kitchen Mats,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: removed Dog Beds & Mats and Nap Mats & Baby Playmats (pet and baby mats, not anti-fatigue mats); catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md): removed Bath Rugs & Mats (291 of the 293 products named anti-fatigue are in Kitchen Mats, none in Bath Rugs & Mats)"
+232,storage dresser,semantic,yes,423,251,129,,,no,
+233,kelly clarkson light fixtures,semantic,yes,81,80,40,,,yes,"Claude proposal 2026-11-02, named entity, confirmed by Filip 2026-11-02: Kelly Clarkson (brand); catalogue check 2026-11-02 (product names, no labels): Kelly Clarkson Home, in 211 descriptions, no product names"
+234,artificial orchid arrangement,semantic,yes,107,79,7,,,no,
+235,bathroom wastebasket,semantic,yes,133,119,24,,,no,
+236,3 piece rug set with runners,semantic,no,29,,,,,no,
+238,outdoor seat/back cushion,semantic,yes,54,48,28,,,no,
+239,bathroom single faucet,semantic,yes,146,130,48,,,no,
+240,eiffel tower wall art,semantic,no,33,,,,,no,
+241,decorative wall clocks,semantic,yes,148,72,40,,,no,
+242,accent leather chair,structured,no,175,,,Accent Chairs,Accent Chairs,no,
+243,indoor multi tiered plant stand,semantic,yes,135,66,16,,,no,
+244,pull out sleeper loveseat,semantic,no,9,,,,,no,
+245,anchor decor,semantic,no,57,,,,,no,
+246,clear shower curtain,structured,no,12,,,Shower Curtain Hooks and Accessories; Shower Curtain Rods; Shower Curtains,Shower Curtains,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: removed Shower Curtain Rods (rods, not curtains); catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md): removed Shower Curtain Hooks and Accessories (152 of 154 products are hooks or rings; the liners are in Shower Curtains)"
+247,beaded curtains,structured,no,40,,,Curtain Hardware & Accessories; Curtains & Drapes; Shower Curtain Hooks and Accessories; Shower Curtain Rods; Shower Curtains; Valances & Kitchen Curtains,Curtains & Drapes; Shower Curtains; Valances & Kitchen Curtains,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: removed Shower Curtain Rods and Shower Curtain Hooks and Accessories (rods and hooks, not curtains); catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md): removed Curtain Hardware & Accessories (accessories; its beaded products are bead tiebacks, the beaded curtains are in Curtains & Drapes)"
+248,surge protector,semantic,no,39,,,,,no,
+249,bistro table and chairs,semantic,yes,124,89,30,,,no,
+250,multi color rug,semantic,yes,96,71,28,,,no,
+251,coffee container,semantic,yes,90,76,5,,,no,
+252,accent chairs living room,semantic,yes,100,46,21,,,no,
+253,antique brass faucet,structured,no,5,,,Bathroom Sink Faucets; Bidet Faucets; Kitchen Faucets; Shower Faucets & Systems; Tub Faucets,Bathroom Sink Faucets; Bidet Faucets; Kitchen Faucets; Shower Faucets & Systems; Tub Faucets,no,
+254,comfortable accent chair,semantic,yes,131,85,59,,,no,
+255,desk and chair set,semantic,yes,107,60,11,,,no,
+256,high weight capacity bunk beds,semantic,yes,68,45,16,,,no,
+257,living room coffee table sets,semantic,yes,132,101,58,,,no,
+258,breakfast bar table,semantic,yes,58,42,24,,,no,
+260,retractable side awning,semantic,no,26,,,,,no,
+261,semi flush foyer light,semantic,yes,125,103,52,,,no,
+262,bathroom freestanding cabinet,semantic,yes,87,60,29,,,no,
+263,small curtain rods,structured,no,75,,,Shower Curtain Rods,Curtain Hardware & Accessories; Shower Curtain Rods,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: added Curtain Hardware & Accessories (window curtain rods; the rule required 'rod' in the class name); catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md): no change"
+264,cortez pillow,semantic,no,15,,,,,yes,"Claude proposal 2026-11-02, named entity, confirmed by Filip 2026-11-02: Cortez (product name); catalogue check 2026-11-02 (product names, no labels): 17 product names"
+270,edge chair mat,semantic,yes,42,28,5,,,no,
+275,hinged square ottoman,semantic,yes,13,13,10,,,no,
+277,barstool patio sets,semantic,yes,44,28,5,,,no,
+278,parakeet toy,semantic,no,7,,,,,no,
+285,"48"" sliding single track , barn door for laundry",semantic,no,7,,,,,no,
+287,cover set for outdoor furniture,semantic,no,45,,,,,no,
+289,coma inducer comforter king set,semantic,no,27,,,,,yes,"Claude proposal 2026-11-02, named entity, confirmed by Filip 2026-11-02: Coma Inducer (product line); catalogue check 2026-11-02 (product names, no labels): 33 product names"
+291,front door cabinet with doors,semantic,yes,15,14,12,,,no,
+292,decorative white pillow,semantic,yes,12,12,8,,,no,
+293,wood floor protector mat,semantic,no,13,,,,,no,
+295,end table between recliners,semantic,no,6,,,,,no,
+297,seat cushions desk,semantic,no,8,,,,,no,
+298,small woven pouf,semantic,no,9,,,,,no,
+302,mattress foam topper queen,semantic,yes,59,54,36,,,no,
+303,hawaii vintage art,semantic,no,8,,,,,no,
+305,ligth bulb,semantic,yes,193,158,26,,,no,
+307,real touch roses floral arrangements in glass vase,semantic,no,6,,,,,no,
+312,coat rack for bedroom,semantic,yes,10,10,6,,,no,
+314,body pillow and case,semantic,no,11,,,,,no,
+325,outdoor waterproof chest,semantic,yes,46,31,23,,,no,
+327,kohler purist brushed bronze,semantic,no,8,,,,,yes,"Claude proposal 2026-11-02, named entity, confirmed by Filip 2026-11-02: Kohler (brand), Purist (product line); catalogue check 2026-11-02 (product names, no labels): Purist in 60 product names"
+331,upholstered girls bed,semantic,yes,52,35,30,,,no,
+333,stainless steel colander set,semantic,no,21,,,,,no,
+334,itchington butterfly,semantic,no,6,,,,,yes,"Claude proposal 2026-11-02, named entity, confirmed by Filip 2026-11-02: Itchington (product name); catalogue check 2026-11-02 (product names, no labels): 6 product names"
+335,canadian,semantic,no,42,,,,,no,"Claude proposal 2026-11-02, catalogue check 2026-11-02 (product names, no labels), confirmed by Filip 2026-11-02: no: an adjective describing the theme (Canadian Rockies, Canadian cedar), not a name"
+339,ruckus chair,semantic,no,6,,,,,yes,"Claude proposal 2026-11-02, named entity, confirmed by Filip 2026-11-02: Ruckus (product name); catalogue check 2026-11-02 (product names, no labels): 8 product names"
+341,canvas map art,semantic,no,22,,,,,no,
+346,nesting tray set,semantic,no,19,,,,,no,
+349,mud room sign,semantic,no,5,,,,,no,
+352,amarillo,semantic,no,29,,,,,yes,"Claude proposal 2026-11-02, named entity, confirmed by Filip 2026-11-02: Amarillo (proper name, probably a product name); catalogue check 2026-11-02 (product names, no labels): 29 product names across unrelated products (pillows, deck box, prints), i.e. a product name, not the city"
+355,argenteuil,semantic,no,30,,,,,no,"Claude proposal 2026-11-02 (yes), changed to no after Filip's Wayfair search 2026-11-02, confirmed by Filip 2026-11-02: only Monet paintings titled '… at Argenteuil' (Poppies, Basin, The Artist's Garden); in the catalogue only in painting titles: the place a picture shows, not a brand or product name (D-024)"
+357,tall free standing pet gate,semantic,yes,34,28,7,,,no,
+359,french molding,structured,no,8,,,Molding & Millwork,Molding & Millwork,no,
+361,kisner,semantic,no,25,,,,,yes,"Claude proposal 2026-11-02, named entity, confirmed by Filip 2026-11-02: Kisner (product name); catalogue check 2026-11-02 (product names, no labels): 25 product names across unrelated products"
+365,gas detector,semantic,no,9,,,,,no,
+367,wooden chair outdoor,structured,no,42,,,Patio Dining Chairs; Patio Lounge Chairs,Adirondack Chairs; Lawn and Beach Chairs; Patio Dining Chairs; Patio Lounge Chairs; Patio Rockers & Gliders,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: added Adirondack Chairs, Lawn and Beach Chairs and Patio Rockers & Gliders (outdoor chairs whose names lack 'patio' or 'chair'); catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md): no change"
+368,pasta tools,semantic,yes,81,56,7,,,no,
+371,milk cow chair,semantic,no,8,,,,,no,
+380,gravity feeder,semantic,no,6,,,,,no,
+384,dining table vinyl cloth,semantic,yes,20,18,5,,,no,
+389,brush nickel faucet bathroom,semantic,yes,157,151,55,,,no,
+391,"writing desk 48""",semantic,no,8,,,,,no,
+398,super bright lights,semantic,yes,19,13,5,,,no,
+401,glass lsmp shades,semantic,no,18,,,,,no,
+402,modern farmhouse lighting semi flush mount,structured,no,7,,,Flush Mount Lighting,Flush Mount Lighting,no,
+403,wood rack wide,semantic,no,31,,,,,no,
+406,refrigerator with ice an water in door,semantic,yes,22,21,21,,,no,
+407,huge bookcase,semantic,no,11,,,,,no,
+408,girl reading statue,semantic,no,31,,,,,no,
+409,teal chair,structured,no,40,,,Accent Chairs; Adirondack Chairs; Chair Accessories; Classroom Chairs; Commercial Office Chairs; Dining Chairs; Folding Chairs; Game Chairs; Kids Chairs; Lawn and Beach Chairs; Massage Chairs; Office Chairs; Patio Dining Chairs; Patio Lounge Chairs; Reception Seating Chairs; Rocking Chairs; Stackable Chairs; Teen Desk Chairs; Waiting Room Chairs,Accent Chairs; Adirondack Chairs; Classroom Chairs; Commercial Office Chairs; Dining Chairs; Folding Chairs; Game Chairs; Gliders; Kids Chairs; Lawn and Beach Chairs; Massage Chairs; Office Chairs; Patio Dining Chairs; Patio Lounge Chairs; Patio Rockers & Gliders; Reception Seating Chairs; Recliners; Rocking Chairs; Stackable Chairs; Teen Desk Chairs; Waiting Room Chairs,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: removed Chair Accessories (not chairs); added Recliners (a recliner is a chair; the name lacks 'chair'), as in 151 and 162; catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md), confirmed by Filip 2026-11-02: added Patio Rockers & Gliders and Gliders (rockers and gliders are chairs, like recliners: 108 of 109 and 22 of 22 products are named chair, rocker or glider)"
+410,pool floats,semantic,no,58,,,,,no,
+411,outdoor clock,semantic,yes,85,65,8,,,no,
+414,shower hooks,structured,no,165,,,Shower Curtain Hooks and Accessories,Shower Curtain Hooks and Accessories,no,
+415,toilet paper stand,semantic,yes,75,67,27,,,no,
+417,twin bed frame,structured,no,188,,,Bed Frames,Bed Frames; Beds; Kids Beds; Teen Beds,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: added Beds, Kids Beds and Teen Beds (beds are sold as frames, twin is the usual kids and teen size); catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md): no change"
+418,writing desk,semantic,yes,608,360,152,,,no,
+419,living room ideas,semantic,no,16,,,,,no,
+420,tile backsplash,structured,no,766,,,Peel and Stick Backsplash Tile,Accent Tiles; Floor & Wall Tile; Peel and Stick Backsplash Tile,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: added Floor & Wall Tile and Accent Tiles (ordinary wall and accent tiles are used as backsplash; the rule required 'backsplash' in the class name)"
+421,dining room tables,structured,no,649,,,Dining Table Sets; Dining Tables,Dining Table Sets; Dining Tables,no,
+422,ergonomic chair,semantic,yes,428,257,138,,,no,
+423,wall shelves,structured,no,285,,,Wall Mounted Shelves,Wall Mounted Shelves,no,
+425,side table with storage,semantic,yes,56,44,21,,,no,
+426,outdoor storage,semantic,yes,223,121,78,,,no,
+428,kitchen storage cabinet,semantic,yes,66,25,35,,,no,
+429,gray dresser,structured,no,94,,,Dressers & Chests; Kids Dressers & Chests; Teen Dressers,Dressers & Chests; Kids Dressers & Chests; Teen Dressers,no,
+430,30 inch bathroom vanity,semantic,yes,98,73,23,,,no,
+431,shoe bench entryway,semantic,yes,75,60,36,,,no,
+432,butcher block island,structured,no,42,,,Kitchen Islands,Kitchen Islands,no,"Claude proposal 2026-11-02, catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md), confirmed by Filip 2026-11-02: Carts & Stands not added (fewer than 3 products named island)"
+433,trundle daybed,semantic,yes,113,87,46,,,no,
+434,bathroom lighting,semantic,yes,226,170,60,,,no,
+436,full bed with trundle,semantic,yes,46,20,7,,,no,
+437,kitchen islands with seating,semantic,yes,47,32,22,,,no,
+438,indoor water fountain,semantic,yes,101,61,9,,,no,
+439,parsons chairs,semantic,yes,216,128,48,,,no,
+440,wood bar stools,structured,no,255,,,Bar Stools; Patio Bar Stools,Bar Stools; Patio Bar Stools,no,
+441,desk for kids,structured,no,78,,,Kids Desks,Kids Desks,no,
+442,above toilet cabinet,semantic,yes,70,35,35,,,no,
+443,patio design,semantic,yes,352,196,46,,,no,
+444,outdoor lounge chair,structured,no,114,,,Patio Lounge Chairs,Patio Chaise Lounges; Patio Lounge Chairs,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: added Patio Chaise Lounges (an outdoor lounge chair is often a chaise lounge); catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md): no change"
+445,chaise lounge couch,semantic,yes,170,109,43,,,no,
+446,card table,semantic,no,57,,,,,no,
+448,bed side table,semantic,yes,81,59,54,,,no,
+449,living room designs,semantic,yes,164,62,6,,,no,
+453,midcentury tv unit,semantic,yes,25,20,14,,,no,
+456,wall design shelf,semantic,yes,76,57,12,,,no,
+459,tye dye duvet cover,semantic,no,19,,,,,no,
+460,small wardrobe grey,structured,no,7,,,Armoires & Wardrobes,Armoires & Wardrobes; Clothing & Garment Racks; Kids Armoires,no,"Claude proposal 2026-11-02 (class names only), confirmed by Filip 2026-11-02: added Kids Armoires (small wardrobes); catalogue check 2026-11-02 (product names and classes, no labels; queries/class_evidence.md), confirmed by Filip 2026-11-02: added Clothing & Garment Racks (17 of the 62 products named wardrobe, portable wardrobes)"
+463,bistro sets patio,semantic,yes,139,102,33,,,no,
+464,cake cutlery,semantic,no,85,,,,,no,
+469,garage sports storage rack,semantic,yes,64,50,6,,,no,
+470,elephant framed,semantic,no,45,,,,,no,
+472,window wall accent,semantic,no,47,,,,,no,
+473,chair pillow cushion,semantic,yes,126,97,39,,,no,
+476,hardwood beds,semantic,yes,639,324,130,,,no,
+482,48 inch kitchen hood,semantic,no,12,,,,,no,

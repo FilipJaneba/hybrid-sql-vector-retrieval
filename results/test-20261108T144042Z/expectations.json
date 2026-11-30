@@ -1,0 +1,150 @@
+{
+  "source": "queries/expectations.md (frozen)",
+  "metric": "p10, WANDS Exact (main result, D-016)",
+  "brand_queries": 21,
+  "reading": {
+    "E1": "per-query differences in the semantic condition, 95 % t-interval as in significance.py",
+    "E2_E3a": "labels and directions from significance.csv (Holm, D-026 v2)",
+    "E5": "all 5 tested mixed pairs; semantic values of the same 131 queries (post-filter = pre-filter without a predicate); mean |ΔP@10| = mean over the pairs of |mean difference|; a flip counts against E5 when the pair is labelled 'indicated' in the mixed test"
+  },
+  "E1": {
+    "pair": "keyword − prefilter",
+    "queries": 21,
+    "mean_diff": 0.10952380952380951,
+    "ci_low": -0.012536895142534699,
+    "ci_high": 0.23158451419015372,
+    "effect": 0.40844136131431724,
+    "wins": 8,
+    "ties": 10,
+    "losses": 3,
+    "verdict": "potvrzeno"
+  },
+  "E1_context_other_semantic": {
+    "queries": 205,
+    "pair": "keyword − prefilter",
+    "mean_diff": 0.07609756097560974,
+    "ci_low": 0.04182935573507763,
+    "ci_high": 0.11036576621614186,
+    "effect": 0.30579802004880174,
+    "wins": 107,
+    "ties": 57,
+    "losses": 41,
+    "note": "context for E1, not a rule of expectations.md: the same difference on the other semantic queries"
+  },
+  "E2": {
+    "pair": "keyword − prefilter",
+    "mean_diff": 0.0792035398230088,
+    "ci_low": 0.0463989053289394,
+    "ci_high": 0.1120081743170782,
+    "p_holm": 7.999920000799993e-05,
+    "label": "indicated, size uncertain",
+    "verdict": "vyvráceno"
+  },
+  "E3a": {
+    "pairs": [
+      {
+        "pair": "keyword − rrf",
+        "mean_diff": -0.0150442477876106,
+        "p_holm": 0.3026969730302697,
+        "label": "comparable (negligible)",
+        "rrf_loses": false
+      },
+      {
+        "pair": "prefilter − rrf",
+        "mean_diff": -0.0942477876106194,
+        "p_holm": 7.999920000799993e-05,
+        "label": "indicated, at least noticeable",
+        "rrf_loses": false
+      }
+    ],
+    "verdict": "potvrzeno"
+  },
+  "E3b": {
+    "means": {
+      "keyword": 0.6428571428571428,
+      "prefilter": 0.5333333333333333,
+      "rrf": 0.580952380952381
+    },
+    "verdict": "potvrzeno"
+  },
+  "E4": {
+    "pairs": [
+      {
+        "pair": "keyword − prefilter",
+        "mean_diff": 0.0446808510638297,
+        "ci_low": -0.0082713366399088,
+        "ci_high": 0.0976330387675683
+      },
+      {
+        "pair": "keyword − postfilter",
+        "mean_diff": 0.0468085106382978,
+        "ci_low": -0.0058037279851538,
+        "ci_high": 0.0994207492617496
+      },
+      {
+        "pair": "keyword − rrf",
+        "mean_diff": -0.0276595744680851,
+        "ci_low": -0.0626699208937797,
+        "ci_high": 0.0073507719576095
+      },
+      {
+        "pair": "prefilter − rrf",
+        "mean_diff": -0.0723404255319148,
+        "ci_low": -0.1150654549768322,
+        "ci_high": -0.0296153960869975
+      },
+      {
+        "pair": "postfilter − rrf",
+        "mean_diff": -0.0744680851063829,
+        "ci_low": -0.1166483457949333,
+        "ci_high": -0.0322878244178326
+      }
+    ],
+    "pairs_entirely_outside": 0,
+    "verdict": "potvrzeno"
+  },
+  "E5": {
+    "queries": 131,
+    "pairs": [
+      {
+        "pair": "keyword − prefilter",
+        "mean_diff_semantic_same_queries": 0.09770992366412212,
+        "mean_diff_mixed": 0.08091603053435113,
+        "direction_flipped": false,
+        "label_mixed": "indicated, size uncertain"
+      },
+      {
+        "pair": "keyword − postfilter",
+        "mean_diff_semantic_same_queries": 0.09770992366412212,
+        "mean_diff_mixed": 0.08931297709923663,
+        "direction_flipped": false,
+        "label_mixed": "indicated, at least noticeable"
+      },
+      {
+        "pair": "keyword − rrf",
+        "mean_diff_semantic_same_queries": -0.012977099236641216,
+        "mean_diff_mixed": -0.002671755725190842,
+        "direction_flipped": false,
+        "label_mixed": "comparable (negligible)"
+      },
+      {
+        "pair": "prefilter − rrf",
+        "mean_diff_semantic_same_queries": -0.11068702290076338,
+        "mean_diff_mixed": -0.08358778625954198,
+        "direction_flipped": false,
+        "label_mixed": "indicated, at least noticeable"
+      },
+      {
+        "pair": "postfilter − rrf",
+        "mean_diff_semantic_same_queries": -0.11068702290076338,
+        "mean_diff_mixed": -0.09198473282442747,
+        "direction_flipped": false,
+        "label_mixed": "indicated, at least noticeable"
+      }
+    ],
+    "mean_abs_diff_semantic_same_queries": 0.08595419847328244,
+    "mean_abs_diff_mixed": 0.06969465648854961,
+    "verdict": "potvrzeno"
+  },
+  "git_commit": "a9c1b029eb80af5291c70ab90823a2f569b3f827-dirty"
+}

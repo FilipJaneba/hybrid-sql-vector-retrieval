@@ -1,0 +1,24 @@
+{
+  "decision": "D-032 (exploratory, after the freeze)",
+  "script": "src/evaluation/rrf_sensitivity.py",
+  "rrf_k": [
+    1,
+    10,
+    30,
+    60,
+    100,
+    200
+  ],
+  "depth": [
+    20,
+    50,
+    100
+  ],
+  "frozen": {
+    "rrf_k": 60,
+    "depth": 100
+  },
+  "reproduction_check": "k = 60, depth = 100 equals the stored RRF lists for all 535 pairs (passed)",
+  "main_run": "test-20261108T144042Z",
+  "git_commit": "768a5132123dec442fc3ef7113ca1ab7d9c64af9"
+}

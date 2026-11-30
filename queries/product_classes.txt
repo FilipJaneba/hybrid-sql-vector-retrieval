@@ -1,0 +1,603 @@
+# All 601 WANDS product class names (table product_class), for the review of classes_final (D-021).
+# Catalogue vocabulary only: no labels, no approach results.
+Accent Chairs
+Accent Chests / Cabinets
+Accent Pillows
+Accent Stools
+Accent Tiles
+Activity Tables
+Address Plaques & Lettering
+Adirondack Chairs
+Adjustable Beds
+Air Conditioners
+Air Fryers
+Air Mattresses
+Air Purifiers
+Air Treatment Accessories
+Aquariums & Bowls
+Arbors
+Area Rugs
+Armoires & Wardrobes
+Art Room Supplies
+Audio Towers
+Av Component Shelving
+Awnings
+Baby Blankets
+Bakeware Sets
+Baking Dishes
+Baking Sheets
+Bar Carts
+Bar Equipment & Accessories
+Barn Door Hardware
+Bars & Bar Sets
+Bar Stools
+Bar & Wine Tools
+Basketball Games
+Bassinets & Cradles
+Bath Accessories
+Bath Exhaust Fans
+Bathroom Hardware Sets
+Bathroom Sink Faucets
+Bathroom Sinks
+Bathroom Storage
+Bath Rugs & Mats
+Bath Towels
+Bean Bags
+Beauty Organizers
+Bed Accessories
+Bedding Accessories
+Bedding Sets
+Bed Frames
+Bedroom Sets
+Beds
+Bed Skirts
+Beekeeping Supplies
+Beer Pong
+Benches
+Beverage Refrigerators & Coolers
+Beverage Servers
+Bidet Faucets
+Bidets
+Bike And Sport Racks
+Bird Baths
+Bird Cages
+Bird Feeders
+Birdhouses
+Bird Play Stand & Playcenters
+Blankets And Throws
+Blinds and Shades
+Board Accessories
+Bookcases
+Bookends
+Bounce Houses & Inflatable Slides
+Boxes, Bins, Baskets, & Buckets
+Bread & Loaf Pans
+Breakroom Tables
+Brooms and Sweepers
+Buffet Accessories
+Bulletin Boards, Whiteboards, Chalkboards
+Burners & Hot Plates
+Cabinet and Drawer Accessories
+Cabinet and Drawer Backplates
+Cabinet and Drawer Knobs
+Cabinet and Drawer Pulls
+Cabinet Organization
+Cabinetry
+Cable Management
+Cake, Cookie, & Pastry Decoration
+Cake Pans
+Camping Tents & Shelters
+Candle Holders
+Candles
+Canisters & Jars
+Can Openers
+Canopies & Gazebos
+Carpet Tile
+Cart Accessories & Parts
+Carts & Stands
+Cash Handling
+Cat Beds
+Cat Cages & Playpens
+Cat Condos & Cat Trees
+Ceiling Fan Light Kits
+Ceiling Fan Parts and Accessories
+Ceiling Fans
+Ceiling Tiles
+Chair Accessories
+Chairmats
+Chandeliers
+Changing Tables
+Changing Table Toppers
+Chess, Checkers, and Backgammon
+Chicken Coop Accessories
+China Cabinets
+Christmas Stockings & Holders
+Christmas Trees
+Christmas Tree Skirts & Collars
+Classroom Chairs
+Classroom Decorations
+Classroom Desks
+Classroom Storage
+Climbing Toys & Slides
+Clips/Clamps
+Closet Organizer Accessories
+Closet Storage & Organization
+Clothing & Garment Racks
+Coasters & Trivets
+Coat Racks and Hooks
+Coffee & Cocktail Tables
+Coffee & Espresso Accessories
+Coffee Grinders
+Coffee Makers
+Coffee Pods & K-Cups
+Comforters & Duvet Fills
+Commercial Accent Lighting
+Commercial Ceiling Lighting
+Commercial Desks
+Commercial Floor Care
+Commercial Office Chairs
+Commercial Outdoor Lighting
+Commercial Playground Equipment
+Commercial Plumbing Parts & Accessories
+Commercial Wall Lighting
+Commercial Work Tables
+Compact & Mini Fridges
+Computer Mounts
+Computer & Training Tables
+Conference Tables
+Cooking Utensils
+Cooktops
+Cookware Sets
+Coolers
+Covers & Carry Bags
+Craft & Sewing Tables
+Crates and Carriers
+Creamers & Sugar Bowls
+Crib Bedding Accessories
+Crib Bedding Sets
+Crib Conversion Rails
+Crib Mattresses
+Cribs
+Crib Sheets
+Cupolas & Weathervanes
+Curtain Hardware & Accessories
+Curtains & Drapes
+Cutting Boards
+Dartboards And Cabinets
+Daybeds & Guest Beds
+Deadbolts
+Deck Boxes
+Decorative Boxes
+Decorative Objects
+Decorative Plates & Bowls
+Decorative Torches
+Decorative Trays
+Dehumidifiers
+Desk Parts
+Desks
+Desktop Organizers & Desk Pads
+Dining Bowls
+Dining Chairs
+Dining Linens
+Dining Tables
+Dining Table Sets
+Dinnerware Sets & Place Settings
+Display Cases
+Disposable Party Supplies
+Dog and Cat Bowls, Feeders & Accessories
+Dog Beds & Mats
+Dog Blankets
+Dollhouses
+Dollies
+Door Bells & Chimes
+Door Hardware Accessories
+Door Hinges
+Door Knobs
+Door Levers
+Doormats
+Door Stops
+Drains
+Drawer Organizers
+Dressers & Chests
+Dryers
+Drying Racks
+Dutch Ovens & Braisers
+Electric & Alternative Fuel Fireplaces
+Electric Grills & Skillets
+End Tables
+Entry Sets
+Ergonomic Accessories
+Espresso Machines
+Eye Wash Stations
+Fabric
+Faux Florals
+Faux Plants and Trees
+Fencing & Accessories
+Filing Cabinets
+Fireplace Screens & Doors
+Fitness & Recreational Flooring
+Fixture Parts And Components
+Flags
+Flatware & Silverware Serving Pieces
+Flatware & Silverware Sets
+Flatware & Silverware Single Pieces
+Floor Installation Accessories
+Floor Lamps
+Floor & Wall Tile
+Flush Mount Lighting
+Foam and Latex Mattresses
+Folding Chairs
+Folding Tables
+Food Service Racks & Shelving
+Food Storage & Dispensers
+Foosball Tables
+Fountain Accessories
+Fountains
+Furniture Covers
+Furniture Cushions
+Furniture Parts
+Futon Frames
+Futon Mattresses
+Futons
+Game Chairs
+Game Table Accessories
+Garage Storage Cabinets
+Garden Accents
+Garden Statues
+Garlands & Swag
+Gas Fireplaces
+Gas Grills
+Glassware & Barware
+Gliders
+Globes
+Grab Bars
+Greenhouse Accessories
+Greenhouses
+Grilling & Heating Fuels
+Grilling Tools & Accessories
+Grill Pans & Griddles
+Grill Parts
+Hall Trees
+Hammocks
+Hammock Stands and Accessories
+Hampers & Baskets
+Hangers
+Hardwood Flooring
+Headboards
+Holiday Accents & Decor
+Holiday Decor Storage
+Holiday Lighting
+Home Theater Seating
+Hooks
+Hostess Stands
+Hot / Cold Tea Accessories
+Hot Tub Accessories
+Hot Tubs
+Hybrid Mattresses
+Ice Buckets, Beverage Tubs & Chillers
+Indoor Chaise Lounges
+Indoor Gardening
+Innerspring Mattresses
+Institutional Furniture Parts & Accessories
+Interior Doors
+Ironing Boards, Covers & Pads
+Jewelry Armoires
+Jewelry Boxes
+Key Organizers
+Kids Armoires
+Kids Beds
+Kids Bookcases
+Kids Chairs
+Kids Desks
+Kids Dressers & Chests
+Kids Headboards
+Kids Nightstands
+Kids Tables and Sets
+Kids Wall Décor
+Kitchen Aprons
+Kitchen Faucets
+Kitchen Gadgets
+Kitchen Islands
+Kitchen Mats
+Kitchen Sink Accessories
+Kitchen Sinks
+Kitchen Sink Storage
+Kitchen Towels
+Knife Sets
+Landscape Lighting
+Landscaping Screens & Bridges
+Large Appliance Accessories
+Laundry Accessories
+Laundry Accessories & Storage
+Lawn and Beach Chairs
+Lawn Games
+Le Creuset - Shop By Color
+Lecterns & Podiums
+Licensed Products
+Lids & Covers
+Life Size Cutouts
+Light Bulbs
+Lighting Accessories
+Lighting Replacement Glass
+Lighting Shades
+Live Plants and Trees
+Living Room Sets
+Living Room Table Sets
+Locker Accessories
+Lockers
+Log Storage
+Luggage Racks
+Mailboxes
+Mailroom Tables
+Makeup Vanities
+Mantels
+Mantel & Tabletop Clocks
+Maps & Atlases
+Massage Chairs
+Massage Therapy Products
+Mattress Covers and Protectors
+Mattress Foundations
+Mattress Toppers and Pads
+Measuring Cups, Spoons, Scoops & Funnels
+Medicine Cabinets
+Memo Boards
+Microfridge Combo Units
+Milk Frothers
+Mixers & Mixer Accessories
+Mixing Bowls
+Mobiles
+Molding & Millwork
+Muffin & Cupcake Pans
+Mugs & Teacups
+Multi Game Tables
+Multimedia Storage
+Napkin Holders & Paper Towel Holders
+Napkin Rings, Place Card Holders & Food Markers
+Nap Mats & Baby Playmats
+Night Lights
+Nightstands
+Novelty Lighting
+Nursery Furniture Sets
+Office Chairs
+Office Partitions
+Office Sets
+Office Stools
+Office Storage Cabinets
+Open Stock Knives and Kitchen Scissors
+Ornaments & Tree Décor
+Ottomans
+Outdoor Conversation Sets
+Outdoor Deck Tiles
+Outdoor Decorations
+Outdoor Fireplaces
+Outdoor Flush Mounts
+Outdoor Hanging Lights
+Outdoor Kitchens
+Outdoor Lanterns & Lamps
+Outdoor Sinks & Bar Centers
+Outdoor Wall Decor
+Outdoor Wall Lights
+Pantry Cabinets
+Partition & Panel Hardware Accessories
+Pasta Makers & Accessories
+Patio Bar Sets
+Patio Bar Stools
+Patio Benches
+Patio Chaise Lounges
+Patio Dining Chairs
+Patio Dining Sets
+Patio Lounge Chairs
+Patio Ottomans
+Patio Rockers & Gliders
+Patio Sofas
+Patio Tables
+Patio Umbrella Accessories
+Patio Umbrellas
+Patio Umbrella Stands & Bases
+Pavers & Cobblestones
+Peel and Stick Backsplash Tile
+Pendant Lights
+Pergolas
+Pet Crate & Carrier Accessories
+Pet Gates
+Pet Grooming Furniture
+Physical Education Equipment
+Picnic Baskets & Coolers
+Picture Frames
+Picture & Memory Albums
+Pizza Stones, Pans & Peels
+Placemats, Chargers, & Napkins
+Planter Accessories
+Planters
+Plant & Telephone Tables
+Plates & Saucers
+Playhouses & Play Tents
+Play Kitchen Sets
+Poker & Casino Tables
+Porch Swings
+Portable Electronic Mounts
+Portable Fans
+Post Lanterns
+Potholders
+Pot Racks
+Potting Benches & Tables
+Poultry & Meat Preparation Tools
+Projectors
+Projector Screens
+Protection Plans
+Pub/Bar Tables & Sets
+Rackmounts & Rackmount Accessories
+Rain Barrels
+Ramps
+Range Hoods
+Ranges
+Reception Benches
+Reception Desks
+Reception Seating Chairs
+Reception Sets
+Reception Sofas & Loveseats
+Recessed Lighting Kits
+Recliners
+Refrigerators
+Restaurant Table Bases
+Restaurant Tables
+Restaurant Table Tops
+Rice Cookers and Food Steamers
+Ride-On Toys
+Roasting Pans
+Rocking Chairs
+Rocking Horses
+Rolling Pins
+Room Dividers
+Rug Pads
+Safes
+Safety Gates
+Salt And Pepper Shakers / Grinders (Mills)
+Sandboxes & Sand Toys
+Saucepans And Sauciers
+Sauna Accessories
+Saunas
+Saute Pans
+Scents & Diffusers
+Science Tables
+Screen Accessories
+Sectionals
+Security Lighting
+Serving Bowls
+Serving Dishes & Platters
+Shade Accessories
+Sheds
+Sheets And Sheet Sets
+Shelving Accessories
+Shelving & Racks
+Shoe Storage
+Shower and Bathtub Enclosures
+Shower Benches
+Shower Curtain Hooks and Accessories
+Shower Curtain Rods
+Shower Curtains
+Shower Faucets & Systems
+Shower Heads
+Shower Panels
+Shower & Tub Accessories
+Shower & Tub Doors
+Sideboards & Buffets
+Signs & Sign Holders
+Skillets & Fry Pans
+Slatwall & Pegboard Accessories
+Slatwalls & Pegboards
+Slicers, Peelers And Graters
+Slides
+Slipcovers
+Slow Cookers
+Smart & Electronic Door Locks
+Smoke & CO Detectors
+Sofa & Console Tables
+Sofas
+Soft Play
+Soft Seating
+Space Heaters
+Specialty Filing & Filing Accessories
+Specialty Serving
+Spice Jars & Racks
+Stackable Chairs
+Stage Accessories
+Stained Glass Panels
+Stair Treads
+Stanchions
+Standard Bed Pillows
+Stationery & Coffee Table Books
+Steam
+Stock Pots, Soup Pots and Multi-Pots
+Storage Drawers
+Stovetop & Electric Tea Kettles
+Strainers, Colanders, & Salad Spinners
+String Lights
+Swing Set Accessories
+Swing Sets & Playgrounds
+Switches, Dimmers & Outlets
+Table Accessories
+Table Lamps
+Table Tennis Tables
+Table Top Games & Accessories
+Tailgating Wagons
+Tapestries and Wall Hangings
+Teacher Resources
+Teapots & Teapot Sets
+Teen Accent Pillows
+Teen Bedding
+Teen Beds
+Teen Bookcases
+Teen Desk Chairs
+Teen Desks
+Teen Dressers
+Teen Lounge Furniture
+Teen Nightstands
+Teen Novelty Lighting
+Teens Headboards
+Teen Wall Art
+Teen Wall Décor
+Therapeutic Cushions
+Tile Trims
+Toddler Bedding
+Toilet Brushes & Plungers
+Toilet Paper Holders
+Toilet Seat Decals
+Tool Cabinets
+Tool Holders
+Towel Bars, Racks, and Stands
+Towel Rings
+Towel & Robe Hooks
+Towel Warmers
+Toy Boxes and Organizers
+Track Lighting Tracks, Rails & Connectors
+Trash Cans & Recycling
+Trellises
+Trunks
+Tub Faucets
+Tubs And Whirlpools
+Turf Flooring
+TV Mount Accessories
+TV Mounts
+TV Stand Accessories
+TV Stands & Entertainment Centers
+TV Trays
+Under Cabinet Lighting
+Utensil Crocks, Caddies, Chests and Spoon Rests
+Vacuums & Steamers
+Valances & Kitchen Curtains
+Valves
+Vanities
+Vanity Bases
+Vanity Lighting
+Vanity Tops
+Vases, Urns, Jars, & Bottles
+Vinyl Flooring
+Waiting Room Chairs
+Wall & Accent Mirrors
+Wall Art
+Wall Clocks
+Wall Décor
+Wall Mounted Shelves
+Wall Organizers, Wall Baskets, and Key Organizers
+Wall Paneling
+Wallpaper
+Wall Plates
+Wall Sconces
+Wall Stickers
+Washer and Dryer Sets
+Washing Machines
+Water Bottles, Travel Mugs & Tumblers
+Water Coolers & Dispensers
+Water Filter Pitchers
+Water Filtration
+Watering Cans
+Weather Instruments
+Wedding
+Wine and Champagne Glasses
+Wine Bottle Carriers
+Wine Racks
+Wine Refrigerators
+Woks
+Workbenches
+Wreaths

@@ -1,0 +1,189 @@
+{
+  "decision": "D-038",
+  "script": "src/evaluation/breakeven.py",
+  "exploratory": true,
+  "assumption": "in scenario S the expected share of Exact among the holes of an approach with weight 1 is p, 0 for an approach with weight 0; a simplification, not an estimate",
+  "scenarios": {
+    "A": {
+      "name": "common rate for all approaches",
+      "weights": {
+        "keyword": 1,
+        "prefilter": 1,
+        "postfilter": 1,
+        "rrf": 1
+      }
+    },
+    "B": {
+      "name": "only the holes of the vector approaches",
+      "weights": {
+        "keyword": 0,
+        "prefilter": 1,
+        "postfilter": 1,
+        "rrf": 1
+      }
+    },
+    "C": {
+      "name": "only the holes of keyword search",
+      "weights": {
+        "keyword": 1,
+        "prefilter": 0,
+        "postfilter": 0,
+        "rrf": 0
+      }
+    }
+  },
+  "grid": {
+    "from": 0.0,
+    "to": 1.0,
+    "step": 0.01,
+    "values": 101
+  },
+  "metric": "p10",
+  "relevance": "exact",
+  "seed": 20261102,
+  "permutations": 100000,
+  "holm_family": 8,
+  "tolerance": 1e-09,
+  "checks": [
+    {
+      "check": "1 p=0 A: numbers = significance.csv",
+      "values": 65,
+      "max_abs_diff": 9.71445146547012e-17,
+      "passed": true
+    },
+    {
+      "check": "1 p=0 A: indicated = significance.csv",
+      "values": 8,
+      "mismatches": 0,
+      "passed": true
+    },
+    {
+      "check": "1 p=0 A: label = significance.csv",
+      "values": 13,
+      "mismatches": 0,
+      "passed": true
+    },
+    {
+      "check": "1 p=0 B: numbers = significance.csv",
+      "values": 65,
+      "max_abs_diff": 9.71445146547012e-17,
+      "passed": true
+    },
+    {
+      "check": "1 p=0 B: indicated = significance.csv",
+      "values": 8,
+      "mismatches": 0,
+      "passed": true
+    },
+    {
+      "check": "1 p=0 B: label = significance.csv",
+      "values": 13,
+      "mismatches": 0,
+      "passed": true
+    },
+    {
+      "check": "1 p=0 C: numbers = significance.csv",
+      "values": 65,
+      "max_abs_diff": 9.71445146547012e-17,
+      "passed": true
+    },
+    {
+      "check": "1 p=0 C: indicated = significance.csv",
+      "values": 8,
+      "mismatches": 0,
+      "passed": true
+    },
+    {
+      "check": "1 p=0 C: label = significance.csv",
+      "values": 13,
+      "mismatches": 0,
+      "passed": true
+    },
+    {
+      "check": "2 p=1 A: numbers = *_upper of significance.csv",
+      "values": 78,
+      "max_abs_diff": 9.71445146547012e-17,
+      "passed": true
+    },
+    {
+      "check": "2 p=1 A: indicated = indicated_upper",
+      "values": 8,
+      "mismatches": 0,
+      "passed": true
+    },
+    {
+      "check": "2 p=1 A: label = label_upper",
+      "values": 13,
+      "mismatches": 0,
+      "passed": true
+    },
+    {
+      "check": "2 p=1 A: mean p10 + unjudged10 = bounds.csv p10_upper",
+      "values": 16,
+      "max_abs_diff": 0.0,
+      "passed": true
+    },
+    {
+      "check": "3 linearity: mean_diff(p) = mean_diff_main + p \u00b7 mean_unjudged_diff",
+      "values": 3939,
+      "max_abs_diff": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "check": "4 B = A for pairs without keyword (mean_diff, raw p)",
+      "values": 1010,
+      "max_abs_diff": 0.0,
+      "passed": true
+    },
+    {
+      "check": "4 C = main for pairs without keyword (mean_diff, raw p)",
+      "values": 1010,
+      "max_abs_diff": 0.0,
+      "passed": true
+    }
+  ],
+  "sample_rate": {
+    "exact": 48,
+    "judged": 117,
+    "r": 0.41025641025641024,
+    "exact_in_query_with_most_exact": 24,
+    "judged_in_query_with_most_exact": 31,
+    "r_without_query_with_most_exact": 0.27906976744186046,
+    "queries_with_judged_holes": 16,
+    "per_approach_pooled": {
+      "keyword": {
+        "rate": 0.36363636363636365,
+        "judged_hole_occurrences": 33
+      },
+      "postfilter": {
+        "rate": 0.43661971830985913,
+        "judged_hole_occurrences": 71
+      },
+      "prefilter": {
+        "rate": 0.4266666666666667,
+        "judged_hole_occurrences": 75
+      },
+      "rrf": {
+        "rate": 0.5641025641025641,
+        "judged_hole_occurrences": 39
+      }
+    },
+    "kappa_exact_vs_not": 0.30000000000000004,
+    "note": "r counts distinct query\u2013product pairs; the per-approach rates count hole occurrences in lists"
+  },
+  "reading_threshold": 0.41025641025641024,
+  "caveats": [
+    "one assessor (Filip)",
+    "kappa Exact vs not against WANDS 0.30 on the calibration pairs",
+    "text-only judging, 'neov\u011b\u0159iteln\u00e9 \u2192 Partial' (stricter than WANDS, whose annotators saw images)",
+    "30 sampled queries, holes judged in 16 of them, not 273",
+    "few judged holes per approach",
+    "holes clustered in queries, so no simple interval for r"
+  ],
+  "main_run": "test-20261108T144042Z",
+  "sha256": {
+    "metrics.csv": "c35d1dadf7960fc15af46261baf00e9662ef5d5a98cbeee8c3a7e2f972fae416",
+    "significance.csv": "74316b2ba81108c528e7533cd4452ad74c128e8520ec8f6edebb853077b6129b"
+  },
+  "git_commit": "b74f108e5b85b414d9d89e4434c658c48e4e044a"
+}

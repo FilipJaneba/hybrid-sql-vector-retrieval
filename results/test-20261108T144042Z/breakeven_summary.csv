@@ -1,0 +1,40 @@
+scenario,query_type,approach_a,approach_b,tested,mean_diff_main,mean_unjudged_diff,p_star_raw,p_star,label_main,p_first_change,changes_back,p_raw_at_change,p_holm_at_change,decision_at_1,p_first_label_change,reading
+A,semantic,keyword,prefilter,True,0.07920353982300884,-0.10176991150442478,0.7782608695652173,0.7782608695652173,"indicated, size uncertain",0.37,False,0.01050989490105099,0.05254947450525495,undecided,0.37,depends on the holes
+A,semantic,keyword,rrf,True,-0.015044247787610618,-0.016371681415929203,-0.9189189189189189,none,comparable (negligible),0.73,False,0.006019939800601994,0.04815951840481595,"indicated, size uncertain",0.73,changes above r
+A,semantic,prefilter,rrf,True,-0.09424778761061947,0.08539823008849558,1.1036269430051813,none,"indicated, at least noticeable",0.69,False,0.006299937000629994,0.05039949600503995,comparable (negligible),0.25,changes above r
+A,mixed,keyword,prefilter,True,0.08091603053435113,-0.1561068702290076,0.5183374083129585,0.5183374083129585,"indicated, size uncertain",0.25,False,0.01972980270197298,0.05918940810591894,"indicated, size uncertain",0.25,depends on the holes
+A,mixed,keyword,postfilter,True,0.08931297709923663,-0.14580152671755725,0.6125654450261779,0.6125654450261779,"indicated, at least noticeable",0.3,False,0.014199858001419987,0.056799432005679946,undecided,0.02,depends on the holes
+A,mixed,keyword,rrf,True,-0.002671755725190842,-0.03320610687022901,-0.08045977011494258,none,comparable (negligible),0.83,False,0.006899931000689993,0.04829951700482995,"indicated, size uncertain",0.78,changes above r
+A,mixed,prefilter,rrf,True,-0.08358778625954198,0.12290076335877861,0.6801242236024845,0.6801242236024845,"indicated, at least noticeable",0.4,False,0.008869911300886992,0.053219467805321954,"indicated, size uncertain",0.05,depends on the holes
+A,mixed,postfilter,rrf,True,-0.09198473282442747,0.11259541984732825,0.8169491525423728,0.8169491525423728,"indicated, at least noticeable",0.49,False,0.007639923600763992,0.053479465205347944,undecided,0.13,changes above r
+A,structured,keyword,prefilter,False,0.04468085106382978,-0.017021276595744678,2.625,none,described only,,,,,,,described only
+A,structured,keyword,postfilter,False,0.046808510638297864,-0.017021276595744678,2.75,none,described only,,,,,,,described only
+A,structured,keyword,rrf,False,-0.0276595744680851,0.006382978723404256,4.333333333333332,none,described only,,,,,,,described only
+A,structured,prefilter,rrf,False,-0.07234042553191489,0.023404255319148932,3.0909090909090913,none,described only,,,,,,,described only
+A,structured,postfilter,rrf,False,-0.07446808510638298,0.023404255319148932,3.181818181818182,none,described only,,,,,,,described only
+B,semantic,keyword,prefilter,True,0.07920353982300884,-0.14469026548672567,0.547400611620795,0.547400611620795,"indicated, size uncertain",0.28,False,0.02017979820201798,0.06053939460605394,"indicated, size uncertain",0.28,depends on the holes
+B,semantic,keyword,rrf,True,-0.015044247787610618,-0.05929203539823009,-0.25373134328358204,none,comparable (negligible),0.13,False,0.024949750502494976,0.04989950100498995,"indicated, size uncertain",0.13,depends on the holes
+B,semantic,prefilter,rrf,True,-0.09424778761061947,0.08539823008849558,1.1036269430051813,none,"indicated, at least noticeable",0.73,False,0.014779852201477985,0.05911940880591194,comparable (negligible),0.25,changes above r
+B,mixed,keyword,prefilter,True,0.08091603053435113,-0.23625954198473278,0.34248788368336025,0.34248788368336025,"indicated, size uncertain",0.17,False,0.02788972110278897,0.05577944220557794,"indicated, material",0.17,depends on the holes
+B,mixed,keyword,postfilter,True,0.08931297709923663,-0.22595419847328246,0.39527027027027023,0.39527027027027023,"indicated, at least noticeable",0.2,False,0.021569784302156978,0.06470935290647094,"indicated, at least noticeable",0.01,depends on the holes
+B,mixed,keyword,rrf,True,-0.002671755725190842,-0.11335877862595421,-0.023569023569023587,none,comparable (negligible),0.22,False,0.014989850101498985,0.04496955030449695,"indicated, at least noticeable",0.22,depends on the holes
+B,mixed,prefilter,rrf,True,-0.08358778625954198,0.12290076335877861,0.6801242236024845,0.6801242236024845,"indicated, at least noticeable",0.42,False,0.014779852201477985,0.05911940880591194,"indicated, size uncertain",0.05,changes above r
+B,mixed,postfilter,rrf,True,-0.09198473282442747,0.11259541984732825,0.8169491525423728,0.8169491525423728,"indicated, at least noticeable",0.5,False,0.01018989810101899,0.050949490505094945,undecided,0.13,changes above r
+B,structured,keyword,prefilter,False,0.04468085106382978,-0.057446808510638304,0.7777777777777776,0.7777777777777776,described only,,,,,,,described only
+B,structured,keyword,postfilter,False,0.046808510638297864,-0.057446808510638304,0.8148148148148145,0.8148148148148145,described only,,,,,,,described only
+B,structured,keyword,rrf,False,-0.0276595744680851,-0.03404255319148936,-0.8124999999999999,none,described only,,,,,,,described only
+B,structured,prefilter,rrf,False,-0.07234042553191489,0.023404255319148932,3.0909090909090913,none,described only,,,,,,,described only
+B,structured,postfilter,rrf,False,-0.07446808510638298,0.023404255319148932,3.181818181818182,none,described only,,,,,,,described only
+C,semantic,keyword,prefilter,True,0.07920353982300884,0.04292035398230088,-1.8453608247422681,none,"indicated, size uncertain",none,False,,,"indicated, at least noticeable",0.09,stable
+C,semantic,keyword,rrf,True,-0.015044247787610618,0.04292035398230088,0.35051546391752575,0.35051546391752575,comparable (negligible),0.94,False,0.04996950030499695,0.04996950030499695,"indicated, size uncertain",0.93,changes above r
+C,semantic,prefilter,rrf,True,-0.09424778761061947,0.0,,none,"indicated, at least noticeable",none,False,,,"indicated, at least noticeable",none,stable
+C,mixed,keyword,prefilter,True,0.08091603053435113,0.08015267175572519,-1.0095238095238095,none,"indicated, size uncertain",none,False,,,"indicated, material",0.08,stable
+C,mixed,keyword,postfilter,True,0.08931297709923663,0.08015267175572519,-1.1142857142857143,none,"indicated, at least noticeable",none,False,,,"indicated, material",0.64,stable
+C,mixed,keyword,rrf,True,-0.002671755725190842,0.08015267175572519,0.03333333333333336,0.03333333333333336,comparable (negligible),0.37,False,0.024899751002489975,0.04979950200497995,"indicated, size uncertain",0.37,depends on the holes
+C,mixed,prefilter,rrf,True,-0.08358778625954198,0.0,,none,"indicated, at least noticeable",none,False,,,"indicated, at least noticeable",none,stable
+C,mixed,postfilter,rrf,True,-0.09198473282442747,0.0,,none,"indicated, at least noticeable",none,False,,,"indicated, at least noticeable",none,stable
+C,structured,keyword,prefilter,False,0.04468085106382978,0.04042553191489361,-1.1052631578947367,none,described only,,,,,,,described only
+C,structured,keyword,postfilter,False,0.046808510638297864,0.04042553191489361,-1.157894736842105,none,described only,,,,,,,described only
+C,structured,keyword,rrf,False,-0.0276595744680851,0.04042553191489361,0.6842105263157894,0.6842105263157894,described only,,,,,,,described only
+C,structured,prefilter,rrf,False,-0.07234042553191489,0.0,,none,described only,,,,,,,described only
+C,structured,postfilter,rrf,False,-0.07446808510638298,0.0,,none,described only,,,,,,,described only

@@ -1,0 +1,586 @@
+{
+  "products": {
+    "rows": 42994,
+    "product_id_unique": true,
+    "missing_share": {
+      "product_id": 0.0,
+      "product_name": 0.0,
+      "product_class": 0.0663,
+      "category hierarchy": 0.0362,
+      "product_description": 0.1397,
+      "product_features": 0.0,
+      "rating_count": 0.2198,
+      "average_rating": 0.2198,
+      "review_count": 0.2198
+    },
+    "empty_description_share": 0.1397,
+    "duplicate_name_and_description": 41,
+    "product_class_unique": 601,
+    "products_with_multiple_classes": 2247,
+    "product_class_top15": {
+      "Accent Chairs": 1426,
+      "Area Rugs": 1320,
+      "Beds": 1261,
+      "Coffee & Cocktail Tables": 1138,
+      "Floor & Wall Tile": 862,
+      "Dining Chairs": 803,
+      "Bar Stools": 794,
+      "Desks": 752,
+      "End Tables": 746,
+      "Accent Pillows": 708,
+      "Dining Tables": 624,
+      "Wall Art": 619,
+      "Dressers & Chests": 605,
+      "Bedding Sets": 605,
+      "Curtains & Drapes": 553
+    },
+    "category_depth": {
+      "0": 1556,
+      "1": 89,
+      "2": 1734,
+      "3": 16297,
+      "4": 16256,
+      "5": 6453,
+      "6": 608,
+      "8": 1
+    },
+    "category_level1": {
+      "Furniture": 16039,
+      "Home Improvement": 4686,
+      "Décor & Pillows": 4612,
+      "Outdoor": 3394,
+      "Storage & Organization": 2175,
+      "Lighting": 2072,
+      "Rugs": 2002,
+      "Bed & Bath": 1865,
+      "Kitchen & Tabletop": 1615,
+      "Baby & Kids": 1204,
+      "School Furniture and Supplies": 455,
+      "Appliances": 307,
+      "Holiday Décor": 212,
+      "Commercial Business Furniture": 177,
+      "Pet": 164,
+      "Contractor": 160,
+      "Sale": 80,
+      "Foodservice": 36,
+      "Shop Product Type": 33,
+      "Browse By Brand": 24,
+      "Reception Area": 17,
+      "Bed Accessories": 17,
+      "Clips": 14,
+      "Protection Plans": 12,
+      "Institutional Furniture Parts & Accessories": 6,
+      "Buffet Accessories": 6,
+      "Specialty Serving": 5,
+      "Ergonomic Accessories": 5,
+      "Faux Plants and Trees": 5,
+      "Furniture Cushions": 4,
+      "Early Education": 3,
+      "Fountains": 2,
+      "Landscaping Screens & Bridges": 2,
+      "Accommodations": 2,
+      "Key Organizers": 2,
+      "Learning Resources": 2,
+      "Desk Parts": 2,
+      "Shower Curtain Rods": 2,
+      "Stages, Risers and Accessories": 2,
+      "Slicers, Peelers And Graters": 1,
+      "Display Cases": 1,
+      "Slow Cookers": 1,
+      "Bath Rugs & Mats": 1,
+      "Physical Education Equipment": 1,
+      "Serving Dishes & Platters": 1,
+      "Water Filter Pitchers": 1,
+      "Table Accessories": 1,
+      "Sandboxes & Sand Toys": 1,
+      "Meeting & Collaborative Spaces": 1,
+      "Desktop Organizers & Desk Pads": 1,
+      "Napkin Rings, Place Card Holders & Food Markers": 1,
+      "Partition & Panel Hardware Accessories": 1,
+      "Cash Handling": 1,
+      "Hooks": 1,
+      "Novelty Lighting": 1
+    },
+    "category_level2_unique": 170,
+    "average_rating": {
+      "n": 33542,
+      "mean": 4.53,
+      "p0": 1.0,
+      "p25": 4.5,
+      "p50": 4.5,
+      "p75": 5.0,
+      "p90": 5.0,
+      "p99": 5.0,
+      "p100": 5.0
+    },
+    "rating_count": {
+      "n": 33542,
+      "mean": 430.27,
+      "p0": 1.0,
+      "p25": 8.0,
+      "p50": 42.0,
+      "p75": 195.0,
+      "p90": 748.0,
+      "p99": 6123.85,
+      "p100": 109226.0
+    },
+    "review_count": {
+      "n": 33542,
+      "mean": 284.25,
+      "p0": 0.0,
+      "p25": 6.0,
+      "p50": 31.0,
+      "p75": 131.0,
+      "p90": 495.0,
+      "p99": 3955.13,
+      "p100": 61362.0
+    },
+    "no_reviews_share": 0.2325,
+    "name_words": {
+      "n": 42994,
+      "mean": 6.75,
+      "p0": 1.0,
+      "p25": 4.0,
+      "p50": 6.0,
+      "p75": 8.0,
+      "p90": 11.0,
+      "p99": 20.0,
+      "p100": 49.0
+    },
+    "description_words": {
+      "n": 42994,
+      "mean": 71.42,
+      "p0": 0.0,
+      "p25": 33.0,
+      "p50": 65.0,
+      "p75": 96.0,
+      "p90": 134.0,
+      "p99": 282.0,
+      "p100": 791.0
+    },
+    "name_plus_description_est_tokens": {
+      "n": 42994,
+      "mean": 101.63,
+      "p0": 1.3,
+      "p25": 50.7,
+      "p50": 93.6,
+      "p75": 133.9,
+      "p90": 183.3,
+      "p99": 379.6,
+      "p100": 1071.2
+    },
+    "share_over_model_limit": 0.0393,
+    "share_over_128_tokens": 0.2838,
+    "description_is_lowercase_share": 1.0,
+    "description_has_html_share": 0.0,
+    "features_per_product": {
+      "n": 42994,
+      "mean": 51.45,
+      "p0": 0.0,
+      "p25": 34.0,
+      "p50": 50.0,
+      "p75": 66.0,
+      "p90": 82.0,
+      "p99": 109.0,
+      "p100": 148.0
+    },
+    "products_with_keyless_feature_values_share": 0.8138,
+    "feature_keys_unique": 7961,
+    "feature_keys_top30_coverage": {
+      "overallproductweight": 0.926,
+      "countryoforigin": 0.791,
+      "supplierintendedandapproveduse": 0.756,
+      "overallheight-toptobottom": 0.736,
+      "overallwidth-sidetoside": 0.73,
+      "commercialwarranty": 0.71,
+      "productwarranty": 0.679,
+      "overalldepth-fronttoback": 0.645,
+      "purposefuldistressingtype": 0.612,
+      "uniformpackagingandlabelingregulationsuplrcompliant": 0.596,
+      "adultassemblyrequired": 0.587,
+      "canadaproductrestriction": 0.54,
+      "producttype": 0.536,
+      "compositewoodproductcwp": 0.507,
+      "warrantylength": 0.49,
+      "dsprimaryproductstyle": 0.424,
+      "dssecondaryproductstyle": 0.411,
+      "naturalvariationtype": 0.403,
+      "levelofassembly": 0.394,
+      "style": 0.387,
+      "fullorlimitedwarranty": 0.386,
+      "generalcertificateofconformitygcc": 0.369,
+      "color": 0.354,
+      "weightcapacity": 0.326,
+      "productcare": 0.315,
+      "installationrequired": 0.292,
+      "countryoforigin-additionaldetails": 0.272,
+      "californiaproposition65warningrequired": 0.27,
+      "upholstered": 0.25,
+      "primarymaterial": 0.241
+    },
+    "feature_keys_color_material_style": {
+      "dsprimaryproductstyle": {
+        "coverage": 0.424,
+        "distinct_values": 16,
+        "top_values": {
+          "modern": 6781,
+          "traditional": 4357,
+          "glam": 1655,
+          "country / farmhouse": 1410,
+          "industrial": 1093,
+          "coastal": 1024
+        }
+      },
+      "dssecondaryproductstyle": {
+        "coverage": 0.411,
+        "distinct_values": 37,
+        "top_values": {
+          "transitional modern": 3116,
+          "transitional traditional": 2731,
+          "mid-century modern": 1696,
+          "ultra-modern": 1639,
+          "contemporary glam": 989,
+          "american traditional": 841
+        }
+      },
+      "style": {
+        "coverage": 0.387,
+        "distinct_values": 65,
+        "top_values": {
+          "modern & contemporary": 8099,
+          "traditional": 3745,
+          "farmhouse / country": 1000,
+          "rustic": 868,
+          "coastal": 623,
+          "industrial": 522
+        }
+      },
+      "color": {
+        "coverage": 0.354,
+        "distinct_values": 2826,
+        "top_values": {
+          "white": 1438,
+          "black": 1361,
+          "gray": 1053,
+          "brown": 987,
+          "blue": 557,
+          "silver": 329
+        }
+      },
+      "primarymaterial": {
+        "coverage": 0.241,
+        "distinct_values": 245,
+        "top_values": {
+          "metal": 3167,
+          "plastic": 822,
+          "manufactured wood": 678,
+          "wood": 489,
+          "glass": 471,
+          "brass": 421
+        }
+      },
+      "framematerial": {
+        "coverage": 0.221,
+        "distinct_values": 68,
+        "top_values": {
+          "metal": 2187,
+          "solid + manufactured wood": 2012,
+          "solid wood": 1902,
+          "manufactured wood": 986,
+          "steel": 571,
+          "wood": 566
+        }
+      },
+      "material": {
+        "coverage": 0.192,
+        "distinct_values": 162,
+        "top_values": {
+          "polyester": 910,
+          "metal": 815,
+          "polypropylene": 634,
+          "manufactured wood": 621,
+          "microfiber / polyester": 567,
+          "plastic": 371
+        }
+      },
+      "upholsterymaterial": {
+        "coverage": 0.151,
+        "distinct_values": 101,
+        "top_values": {
+          "faux leather": 1538,
+          "100 % polyester": 925,
+          "velvet": 894,
+          "polyester blend": 660,
+          "genuine leather": 307,
+          "linen blend": 272
+        }
+      },
+      "basematerial": {
+        "coverage": 0.149,
+        "distinct_values": 85,
+        "top_values": {
+          "solid wood": 1481,
+          "manufactured wood": 1171,
+          "metal": 1155,
+          "solid + manufactured wood": 1147,
+          "steel": 319,
+          "iron": 253
+        }
+      },
+      "containsflameretardantmaterials": {
+        "coverage": 0.128,
+        "distinct_values": 2,
+        "top_values": {
+          "no": 4705,
+          "yes": 783
+        }
+      },
+      "basecolor": {
+        "coverage": 0.124,
+        "distinct_values": 1026,
+        "top_values": {
+          "black": 1041,
+          "brown": 499,
+          "white": 465,
+          "gray": 220,
+          "silver": 180,
+          "gold": 177
+        }
+      },
+      "materialdetails": {
+        "coverage": 0.123,
+        "distinct_values": 1412,
+        "top_values": {
+          "100 % polyester": 358,
+          "100 % polypropylene": 287,
+          "steel": 274,
+          "mdf": 125,
+          "stainless steel": 103,
+          "100 % pvc": 97
+        }
+      }
+    }
+  },
+  "queries": {
+    "rows": 480,
+    "query_words": {
+      "n": 480,
+      "mean": 3.38,
+      "p0": 1.0,
+      "p25": 2.0,
+      "p50": 3.0,
+      "p75": 4.0,
+      "p90": 5.0,
+      "p99": 8.0,
+      "p100": 10.0
+    },
+    "query_class_unique": 188,
+    "query_class_missing": 6,
+    "query_class_top10": {
+      "Wall Art": 20,
+      "Accent Chairs": 16,
+      "Beds": 15,
+      "Area Rugs": 15,
+      "Coffee & Cocktail Tables": 10,
+      "Dressers & Chests": 10,
+      "Desks": 9,
+      "Accent Pillows": 8,
+      "Wall Décor": 8,
+      "End Tables": 8
+    },
+    "examples": [
+      [
+        "certified international melamine",
+        "Plates & Saucers"
+      ],
+      [
+        "tile backsplash",
+        "Floor & Wall Tile"
+      ],
+      [
+        "small ladies rocker swivel recliner",
+        "Recliners"
+      ],
+      [
+        "brunk ship wheel",
+        "Decorative Objects"
+      ],
+      [
+        "queen ann style living room chair",
+        "Accent Chairs"
+      ],
+      [
+        "bedroom accessories",
+        "Bath Accessories"
+      ],
+      [
+        "oliver parsons",
+        "Dining Chairs"
+      ],
+      [
+        "farmhouse hood vent",
+        "Range Hoods"
+      ],
+      [
+        "sancroft armchair",
+        "Accent Chairs"
+      ],
+      [
+        "bed side table",
+        "End Tables"
+      ],
+      [
+        "coffee table fire pit",
+        "Outdoor Fireplaces"
+      ],
+      [
+        "48\" sliding single track , barn door for laundry",
+        "Barn Door Hardware"
+      ],
+      [
+        "parsons chairs",
+        "Dining Chairs"
+      ],
+      [
+        "hawaii vintage art",
+        "Wall Art"
+      ],
+      [
+        "3 1/2 inch drawer pull",
+        "Cabinet and Drawer Pulls"
+      ]
+    ]
+  },
+  "labels": {
+    "rows": 233448,
+    "label_counts": {
+      "Partial": 146633,
+      "Irrelevant": 61201,
+      "Exact": 25614
+    },
+    "duplicate_pairs": 1467,
+    "duplicate_pairs_with_conflicting_labels": 14,
+    "exact_per_query": {
+      "n": 480,
+      "mean": 53.36,
+      "p0": 0.0,
+      "p25": 1.0,
+      "p50": 10.0,
+      "p75": 63.0,
+      "p90": 149.2,
+      "p99": 631.89,
+      "p100": 878.0
+    },
+    "partial_per_query": {
+      "n": 480,
+      "mean": 305.49,
+      "p0": 0.0,
+      "p25": 67.75,
+      "p50": 126.0,
+      "p75": 294.5,
+      "p90": 713.4,
+      "p99": 2986.45,
+      "p100": 3438.0
+    },
+    "irrelevant_per_query": {
+      "n": 480,
+      "mean": 127.5,
+      "p0": 0.0,
+      "p25": 3.0,
+      "p50": 18.5,
+      "p75": 73.25,
+      "p90": 301.2,
+      "p99": 2033.99,
+      "p100": 2940.0
+    },
+    "judged_per_query": {
+      "n": 480,
+      "mean": 486.35,
+      "p0": 1.0,
+      "p25": 122.75,
+      "p50": 216.5,
+      "p75": 523.75,
+      "p90": 1233.2,
+      "p99": 3412.64,
+      "p100": 4329.0
+    },
+    "queries_with_0_exact": 101,
+    "queries_with_lt5_exact": 203,
+    "queries_with_lt10_exact": 237,
+    "products_with_any_label_share": 0.9998,
+    "products_with_exact_label_share": 0.4826,
+    "recall_at_k_upper_bound_mean": {
+      "10": 0.514,
+      "20": 0.633,
+      "50": 0.81,
+      "100": 0.914
+    }
+  },
+  "mixed": {
+    "average_rating >= 4.5": {
+      "products_passing_share": 0.661,
+      "exact_kept_per_query": {
+        "n": 480,
+        "mean": 36.55,
+        "p0": 0.0,
+        "p25": 1.0,
+        "p50": 6.5,
+        "p75": 41.25,
+        "p90": 108.1,
+        "p99": 378.48,
+        "p100": 595.0
+      },
+      "queries_with_ge5_exact_kept": 255,
+      "queries_with_ge10_exact_kept": 226
+    },
+    "review_count >= 10": {
+      "products_passing_share": 0.541,
+      "exact_kept_per_query": {
+        "n": 480,
+        "mean": 30.59,
+        "p0": 0.0,
+        "p25": 0.0,
+        "p50": 4.5,
+        "p75": 34.0,
+        "p90": 91.0,
+        "p99": 354.19,
+        "p100": 468.0
+      },
+      "queries_with_ge5_exact_kept": 240,
+      "queries_with_ge10_exact_kept": 200
+    },
+    "rating_count >= 50": {
+      "products_passing_share": 0.368,
+      "exact_kept_per_query": {
+        "n": 480,
+        "mean": 20.29,
+        "p0": 0.0,
+        "p25": 0.0,
+        "p50": 2.0,
+        "p75": 22.0,
+        "p90": 60.0,
+        "p99": 224.89,
+        "p100": 339.0
+      },
+      "queries_with_ge5_exact_kept": 205,
+      "queries_with_ge10_exact_kept": 171
+    },
+    "average_rating >= 4.5 AND review_count >= 10": {
+      "products_passing_share": 0.484,
+      "exact_kept_per_query": {
+        "n": 480,
+        "mean": 27.28,
+        "p0": 0.0,
+        "p25": 0.0,
+        "p50": 4.0,
+        "p75": 29.0,
+        "p90": 82.3,
+        "p99": 304.66,
+        "p100": 418.0
+      },
+      "queries_with_ge5_exact_kept": 233,
+      "queries_with_ge10_exact_kept": 195
+    },
+    "exact_product_class_equals_query_class_share": 0.686
+  }
+}

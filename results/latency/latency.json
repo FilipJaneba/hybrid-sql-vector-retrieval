@@ -1,0 +1,81 @@
+{
+  "purpose": "back the 'exact search is fast enough' statement in chapter 3 (D-017); not a benchmark",
+  "queries": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    17,
+    18,
+    20,
+    22,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    33,
+    34,
+    35,
+    36
+  ],
+  "repeats": 5,
+  "k": 10,
+  "products": 42994,
+  "summary": {
+    "no predicate": {
+      "keyword": {
+        "median_ms": 7.5,
+        "max_ms": 25.1
+      },
+      "prefilter": {
+        "median_ms": 99.8,
+        "max_ms": 101.8
+      },
+      "postfilter": {
+        "median_ms": 33.9,
+        "max_ms": 35.2
+      },
+      "rrf": {
+        "median_ms": 79.4,
+        "max_ms": 133.9
+      }
+    },
+    "review_count >= 100": {
+      "keyword": {
+        "median_ms": 2.2,
+        "max_ms": 10.0
+      },
+      "prefilter": {
+        "median_ms": 26.0,
+        "max_ms": 26.6
+      },
+      "postfilter": {
+        "median_ms": 34.3,
+        "max_ms": 35.3
+      },
+      "rrf": {
+        "median_ms": 22.4,
+        "max_ms": 30.1
+      }
+    }
+  },
+  "postgresql": "18.6 (Debian 18.6-1.pgdg13+2)",
+  "pgvector": "0.8.7",
+  "host": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.13",
+  "git_commit": "cc5e040d0987498250499500b8cb8cf3c67c8096-dirty"
+}

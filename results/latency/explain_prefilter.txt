@@ -1,0 +1,17 @@
+-- pre-filter, query 435, predicate p.review_count >= 100
+Limit (actual time=25.889..25.890 rows=10.00 loops=1)
+  Buffers: shared hit=81523
+  ->  Sort (actual time=25.888..25.889 rows=10.00 loops=1)
+        Sort Key: ((embedding <=> '<query vector>'::vector)), product_id
+        Sort Method: top-N heapsort  Memory: 26kB
+        Buffers: shared hit=81523
+        ->  Bitmap Heap Scan on product p (actual time=0.581..25.300 rows=9743.00 loops=1)
+              Recheck Cond: (review_count >= 100)
+              Heap Blocks: exact=4862
+              Buffers: shared hit=81523
+              ->  Bitmap Index Scan on product_review_count_idx (actual time=0.231..0.231 rows=9743.00 loops=1)
+                    Index Cond: (review_count >= 100)
+                    Index Searches: 1
+                    Buffers: shared hit=29
+Planning Time: 0.039 ms
+Execution Time: 25.898 ms

@@ -1,0 +1,19 @@
+# Secrets and local config
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Data: WANDS is downloaded by src.data.download, never committed
+data/raw/
+data/processed/
+
+# Outputs of src.evaluation.figures
+thesis/figures/
+
+# Model caches, OS
+.cache/
+models/
+.DS_Store

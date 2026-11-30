@@ -1,0 +1,63 @@
+{
+  "run_id": "dev-20261102T215601Z",
+  "purpose": "development queries, pipeline test; not reported (D-018)",
+  "started_utc": "20261102T215601Z",
+  "git_commit": "96078190b5754bef996335f9553547c6805fc4a2-dirty",
+  "freeze_tag": null,
+  "query_file": {
+    "path": "queries/dev_test_queries.csv",
+    "sha256": "b2617d5b759134aa85a0d60d326aff39302338def36d67887d041dedd230a51a",
+    "queries": 3
+  },
+  "ks": [
+    5,
+    10,
+    20
+  ],
+  "primary": "P@10 and R@10, relevance = exact (D-025)",
+  "predicates": {
+    "structured": "product class IN classes_final (D-021)",
+    "mixed_mild": "p.average_rating >= 4.5",
+    "mixed_selective": "p.review_count >= 100"
+  },
+  "parameters": {
+    "n_candidates": 100,
+    "rrf_k": 60,
+    "rrf_depth": 100,
+    "ts_rank_normalization": 0
+  },
+  "versions": {
+    "python": "3.13.13",
+    "psycopg": "3.3.6",
+    "pandas": "3.0.6",
+    "postgresql": "18.6 (Debian 18.6-1.pgdg13+2)",
+    "pgvector": "0.8.7"
+  },
+  "embeddings_manifest": {
+    "step": "embeddings",
+    "started_utc": "2026-10-24T19:54:57+00:00",
+    "git_commit": "20314709a88d85c75961c0290556750713f9d236",
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "dimension": 384,
+    "max_seq_length": 256,
+    "normalized": true,
+    "device": "cpu",
+    "batch_size": 64,
+    "products": 42994,
+    "queries": 480,
+    "products_truncated_share": 0.0261,
+    "queries_truncated_share": 0.0,
+    "encode_seconds": 66.2,
+    "product_vectors_sha256": "603edbc1966b8149d994e66dd16faaa1ec6c5a0d025a3ddef0727013df6eee33",
+    "query_vectors_sha256": "c323553f09c8bdb9781bf349ff37679dab9ea6f313bf85cf19553586b3eace9b",
+    "versions": {
+      "python": "3.13.13",
+      "sentence_transformers": "6.2.0",
+      "transformers": "5.20.2",
+      "torch": "2.14.1",
+      "numpy": "2.5.4"
+    },
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+  }
+}

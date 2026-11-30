@@ -1,0 +1,52 @@
+query_id,query_text,group,word,exact,match,other_value,missing,other_value_word_in_text,missing_word_in_text
+3,turquoise pillows,color,turquoise,55,8,26,21,7,0
+6,acrylic clear chair,material,acrylic,43,13,30,0,8,0
+22,light and navy blue decorative pillow,color,blue,22,7,7,8,0,1
+22,light and navy blue decorative pillow,color,navy,22,4,10,8,0,1
+24,wood coffee table set by storage,material,wood,84,81,3,0,2,0
+26,leather chairs,material,leather,876,714,157,5,54,2
+43,solid teak end table,material,teak,22,0,22,0,21,0
+46,beach blue headboard,color,blue,5,2,2,1,0,0
+50,tufted chair with gold legs,color,gold,28,20,6,2,5,1
+68,nautical platters,style,nautical,89,21,44,24,12,2
+80,7 draw white dresser,color,white,39,23,10,6,0,0
+91,industrial pipe dining  table,style,industrial,8,6,0,2,0,2
+126,leather dining chairs,material,leather,241,212,29,0,16,0
+132,farmhouse cabinet,style,farmhouse,42,24,8,10,5,3
+138,glass doors for bath,material,glass,142,0,16,126,9,95
+142,kitchen wooden stand,material,wood,5,4,1,0,0,0
+148,industrial,style,industrial,194,97,42,55,39,53
+149,mid century modern,style,century,155,101,47,7,41,7
+149,mid century modern,style,modern,155,135,13,7,8,7
+151,leather chair,material,leather,630,566,62,2,31,2
+153,bohemian,style,bohemian,145,7,109,29,103,28
+157,velvet chaise,material,velvet,51,42,9,0,5,0
+160,marble,material,marble,226,52,169,5,159,5
+162,turquoise chair,color,turquoise,23,0,18,5,2,0
+164,modern outdoor furniture,style,modern,128,58,56,14,11,3
+177,rustic storage cabinet,style,rustic,16,4,9,3,6,1
+183,farmhouse bread box,style,farmhouse,6,3,2,1,0,1
+188,"bedroom wall decor floral, multicolored with some teal (prints)",color,teal,8,2,6,0,1,0
+190,benjiamino faux leather power lift chair,material,leather,5,5,0,0,0,0
+204,fleur de lis living candle wall sconce bronze,color,bronze,7,1,3,3,0,0
+210,love seat wide faux leather tuxedo arm sofa,material,leather,9,9,0,0,0,0
+230,gold,color,gold,228,131,46,51,37,28
+242,accent leather chair,material,leather,175,170,5,0,4,0
+253,antique brass faucet,material,brass,5,4,1,0,1,0
+292,decorative white pillow,color,white,12,6,2,4,0,0
+293,wood floor protector mat,material,wood,13,0,10,3,2,0
+303,hawaii vintage art,style,vintage,8,0,7,1,7,1
+307,real touch roses floral arrangements in glass vase,material,glass,6,5,1,0,1,0
+327,kohler purist brushed bronze,color,bronze,8,0,0,8,0,0
+333,stainless steel colander set,material,steel,21,21,0,0,0,0
+341,canvas map art,material,canvas,22,19,3,0,2,0
+367,wooden chair outdoor,material,wood,42,38,4,0,3,0
+384,dining table vinyl cloth,material,vinyl,20,20,0,0,0,0
+401,glass lsmp shades,material,glass,18,18,0,0,0,0
+402,modern farmhouse lighting semi flush mount,style,farmhouse,7,0,7,0,1,0
+402,modern farmhouse lighting semi flush mount,style,modern,7,1,6,0,0,0
+403,wood rack wide,material,wood,31,2,29,0,14,0
+409,teal chair,color,teal,40,5,32,3,0,0
+429,gray dresser,color,gray,94,49,35,10,1,0
+440,wood bar stools,material,wood,255,234,19,2,9,2
+460,small wardrobe grey,color,gray,7,0,1,6,0,0

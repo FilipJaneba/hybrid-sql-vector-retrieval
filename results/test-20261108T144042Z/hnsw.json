@@ -1,0 +1,37 @@
+{
+  "decision": "D-032 (exploratory, after the freeze)",
+  "script": "src/evaluation/hnsw_exploratory.py",
+  "index": "HNSW, vector_cosine_ops, m = 16, ef_construction = 64 (pgvector defaults), no parallel build",
+  "variants": {
+    "ef40_off": [
+      40,
+      "off"
+    ],
+    "ef40_relaxed": [
+      40,
+      "relaxed_order"
+    ],
+    "ef40_strict": [
+      40,
+      "strict_order"
+    ],
+    "ef100_off": [
+      100,
+      "off"
+    ]
+  },
+  "limit": 20,
+  "build_seconds": {
+    "1": 7.4,
+    "2": 8.1,
+    "3": 7.7,
+    "4": 7.7,
+    "5": 7.4
+  },
+  "median_build_seconds": 7.7,
+  "pgvector": "0.8.7",
+  "postgresql": "18.6 (Debian 18.6-1.pgdg13+2)",
+  "check": "the exact pre-filter computed here equals the stored pre-filter top 20 of the main run for every query \u00d7 condition",
+  "main_run": "test-20261108T144042Z",
+  "git_commit": "8c04486b997c0a5f99e4b90e2eeba11f4d202aac"
+}
