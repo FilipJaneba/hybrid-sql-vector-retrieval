@@ -6,10 +6,10 @@ table tbl:p10. Without a predicate (semantic condition) post-filtering returns t
 Figure 2 (obr-hnsw.png): exploratory analysis D-032, selective condition (review_count >= 100, 131 queries):
 P@10 and the share of queries with fewer than 10 results for the exact pre-filter and the plain query with an
 HNSW index under four settings; bars = mean over the index builds (the range between builds is at most a few
-thousandths and is given in the note below the figure, not drawn: whiskers that short read as a glitch).
+thousandths and is given in the note below the figure, not drawn: whiskers that short would not be visible).
 
-Colours: the validated reference palette of the dataviz method (slots 1–4: blue, orange, aqua, yellow; adjacent
-CVD ΔE ≥ 9.1); identity is never colour alone: marker shapes, a legend and the tables in the text.
+Colours: a colour-blind-safe palette (blue, orange, aqua, yellow); approaches are also told apart by marker shape
+and the legend, and the numbers are in the tables in the text.
 
 Usage:  python -m src.evaluation.figures results/<run_id>
 Output: thesis/figures/obr-p10-podminky.png, thesis/figures/obr-hnsw.png (300 dpi)

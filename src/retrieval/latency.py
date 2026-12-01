@@ -1,6 +1,6 @@
 """Query latency of the four approaches and the plan of the pre-filter query (stored, for chapter 3).
 
-Not a performance benchmark (out of scope, CLAUDE.md §4). It only backs the statement in chapter 3 that
+Not a performance benchmark (out of scope of the thesis). It only backs the statement in chapter 3 that
 exact vector search (no ANN index, D-017) is fast enough for the experiment, which until 8. 11. 2026 rested
 on a one-off measurement of 24. 10. that was not stored.
 

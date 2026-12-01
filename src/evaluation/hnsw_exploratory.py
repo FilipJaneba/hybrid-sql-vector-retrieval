@@ -10,7 +10,7 @@ Setup (the frozen table `product` is not touched): a copy `product_ann` of `prod
 the predicate columns (sql/02_indexes.sql: average_rating, review_count; the class predicate goes through
 product_product_class) and an HNSW index on the embedding with pgvector's defaults (m = 16, ef_construction = 64,
 vector_cosine_ops), built without parallel workers. The planner is free to choose the index or not, as it would be
-for a user; the chosen plan is recorded per query (EXPLAIN, no ANALYZE). The index is built twice (`--builds`) and
+for a user; the chosen plan is recorded per query (EXPLAIN, no ANALYZE). The index is built five times (`--builds`) and
 the results of the builds are compared, because an HNSW graph is not guaranteed to be identical between builds
 (pgvector assigns graph levels at random): the thesis reports the mean over the builds and the range.
 
@@ -25,7 +25,7 @@ purpose, without re-sorting, because that is what the user gets. The rankings ar
 comes from EXPLAIN of the same statement on a connection without server-side prepared statements, so it describes
 the plan that was executed.
 
-Usage (database running):  python -m src.evaluation.hnsw_exploratory results/<run_id> [--builds 2] [--keep]
+Usage (database running):  python -m src.evaluation.hnsw_exploratory results/<run_id> [--builds 5] [--keep]
 Output: results/<run_id>/hnsw.csv (per build × variant × query × condition), hnsw_results.csv (the rankings),
         hnsw_summary.csv, hnsw.md, hnsw.json
 """

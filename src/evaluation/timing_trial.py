@@ -1,8 +1,8 @@
-"""Timed judging trial on the development queries: how many seconds Filip needs per sheet row (D-028 v2).
+"""Timed judging trial on the development queries: how many seconds the author needs per sheet row (D-028 v2).
 
 Why: unjudged.py judges all holes up to BUDGET pairs, and BUDGET is frozen with the tag queries-frozen.
-Nobody has measured the judging rate (the repo holds three different guesses), so a short timed trial
-on pairs that are never test queries (the 3 development queries, D-018) sets BUDGET from Filip's own
+The judging rate had not been measured, so a short timed trial
+on pairs that are never test queries (the 3 development queries, D-018) sets BUDGET from the author's own
 time limit:   BUDGET = time limit in hours × 3,600 / seconds per row − 60   (40 calibration + 20 repeats).
 
 The sheet looks like the real one: the products in the top 10 of any approach in a development run,
@@ -33,7 +33,7 @@ from src.evaluation.unjudged import (EXAMPLES_PER_LABEL, LABELS, SEED, WIDTHS, K
 OUT = ROOT / "results" / "judging-trial"
 SHEET, KEY = "timing_sheet.xlsx", "timing_key.csv"
 HIDDEN_ROWS = 60                 # 40 calibration + 20 repeats on the real sheet (unjudged.py)
-TIME_LIMITS_H = (4, 6, 8, 10)    # options shown to Filip; he picks one before the tag
+TIME_LIMITS_H = (4, 6, 8, 10)    # the author picks one of these before the tag
 
 
 def example_pairs(cur) -> set[tuple[int, int]]:

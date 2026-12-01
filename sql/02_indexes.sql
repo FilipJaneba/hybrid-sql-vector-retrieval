@@ -1,5 +1,6 @@
 -- Indexes for filters and full-text search; run after loading.
--- The vector index (exact scan vs. HNSW) is decided after embeddings exist and lives in its own file.
+-- No vector index: vector search is exact (thesis 3.4.6); the HNSW index of the exploratory analysis is built on
+-- a copy of the table by src/evaluation/hnsw_exploratory.py.
 
 CREATE INDEX product_search_tsv_idx     ON product USING gin (search_tsv);
 CREATE INDEX product_attributes_idx     ON product USING gin (attributes jsonb_path_ops);

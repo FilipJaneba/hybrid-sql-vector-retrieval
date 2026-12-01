@@ -1,7 +1,7 @@
 """Exploratory: how much does one sampled query move the corrected P@10? (leave one query out)
 
 Not pre-registered. Written on 8. 11. 2026 after the judging, when one query ("comfortable accent chair",
-id 254) turned out to give 24 of the 48 holes Filip judged Exact. The corrected P@10 of the fallback sample
+id 254) turned out to give 24 of the 48 holes the author judged Exact. The corrected P@10 of the fallback sample
 (D-028 v2, `unjudged.corrected`) is descriptive anyway; this script only shows how stable it is.
 
 For "none" (all 30 sampled queries) and for each sampled query left out in turn, the corrected P@10 is

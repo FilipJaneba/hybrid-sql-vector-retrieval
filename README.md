@@ -137,7 +137,7 @@ thesis considered and rejected; they are not needed for the replication.
 
 ## Notes
 
-- Comments in the code refer to decision records (`D-NNN`), `CLAUDE.md` and other notes of the author's
+- Comments in the code refer to decision records (`D-NNN`) and other notes of the author's
   development repository, which is not public. The thesis (methodology chapter and appendices B–E) describes the
   decisions; appendix E also describes the use of generative AI tools in the code.
 - `queries/expectations.md` and the other frozen files are kept byte for byte as frozen.

@@ -4,7 +4,7 @@ Announced before the tag `queries-frozen` (D-030), computed after it, whatever t
 Holm family and outside the C5 decisions; in the thesis "doplňková analýza ohlášená před během".
 
 Why N = 40: with an HNSW index pgvector applies the filter after the index scan, and the default
-`hnsw.ef_search` is 40 (pgvector README, filtering section; Filip reads it before citing). Approach 3 in
+`hnsw.ef_search` is 40 (pgvector README v0.8.7, section Filtering; Kane, 2026). Approach 3 in
 the main run keeps N = 100 exact candidates (D-025). This script runs the SAME SQL of approach 3
 (`approaches.POSTFILTER`, exact distances) with its own `n_candidates`, for every test query under every
 condition with a predicate (structured, mixed_mild, mixed_selective), with the same predicates and WANDS

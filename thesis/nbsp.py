@@ -1,4 +1,4 @@
-"""Czech typography for the thesis Markdown: non-breaking spaces (CLAUDE.md §7).
+"""Czech typography for the thesis Markdown: non-breaking spaces.
 
 Inserts U+00A0 (Pandoc keeps it in the DOCX)
 - after the one-letter prepositions and conjunctions k, s, v, z, o, u, a, i (also capitalised),

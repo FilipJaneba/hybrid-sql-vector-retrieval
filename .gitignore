@@ -17,3 +17,7 @@ thesis/figures/
 .cache/
 models/
 .DS_Store
+
+# Local tool settings and Word lock files
+.claude/
+~$*

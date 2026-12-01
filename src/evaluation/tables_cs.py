@@ -1,8 +1,8 @@
 """Result tables for the thesis in Czech format (decimal comma, Czech names), from the run's output files.
 
-Every number in chapter 4 is taken from this file, never typed by hand (CLAUDE.md §8). The tables are
+Every number in chapter 4 is taken from this file, never typed by hand. The tables are
 Pandoc pipe tables with a pandoc-crossref caption (`: … {#tbl:…}`) above and the note below, as the FIS
-template wants (CLAUDE.md §7). Same number of decimals in a column; minus sign U+2212. Every table gets the
+template wants. Same number of decimals in a column; minus sign U+2212. Every table gets the
 Czech non-breaking spaces of thesis/nbsp.py, so that the copies in the drafts stay identical to the output.
 
 Also computes the VO3 measure fixed before the run (D-029): for each RRF top-10 product, whether it is in
@@ -79,8 +79,8 @@ def table(caption: str, ident: str, header: list[str], rows: list[list[str]], no
 
 
 def main_tables(summary: pd.DataFrame, ceilings: pd.DataFrame) -> str:
-    """The main result as two tables, P@10 and R@10 with its ceiling (split on 23. 11. 2026 at Filip's request:
-    the former single table had 11 columns and its header words broke in the FIS template; same numbers)."""
+    """The main result as two tables, P@10 and R@10 with its ceiling (two tables instead of one
+    11-column table, whose header did not fit the FIS template; same numbers)."""
     s = summary[summary["relevance"] == "exact"].set_index(["condition", "approach"])
     p_rows, r_rows = [], []
     for c in ORDER:

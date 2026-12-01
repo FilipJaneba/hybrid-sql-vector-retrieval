@@ -1,4 +1,5 @@
-"""Exploratory error analysis (D-032, after the freeze): why full text or vectors win on a query. Coded by Filip.
+"""Exploratory error analysis (D-032, after the freeze): why full text or vectors win on a query. Designed but not
+carried out: the selection and the coding sheet exist, no query was coded (thesis, appendix D.7).
 
 Selection rule, fixed before any coding: every test query in its base condition (semantic queries without a
 predicate, structured queries with their class predicate) whose P@10 (WANDS Exact) differs between the keyword
@@ -7,8 +8,8 @@ baseline and the vector pre-filter by at least 0.3. No sampling, no look at the 
 Two steps:
   sheet    writes results/<run>/error_analysis_sheet.xlsx: one row per selected query (text, type, named entity,
            P@10 of both approaches, which one wins) with empty coding columns, a sheet with both top-10 lists
-           (product name, class, WANDS label or "neohodnoceno"), and the codebook (kódovník). Filip finalises the
-           codebook BEFORE coding, codes without AI tools and records the time spent.
+           (product name, class, WANDS label or "neohodnoceno"), and the codebook (kódovník). The coder was to
+           finalise the codebook BEFORE coding, code without AI tools and record the time spent.
   summary  reads the coded sheet and writes results/<run>/error_analysis.md and error_analysis_summary.csv:
            counts of the primary cause by winner, and the share of queries where the cause is "artefakt
            hodnocení" (K7). Descriptive only; outside Holm and C5. The coder is not blind to the winner (the P@10
@@ -28,9 +29,10 @@ from src.db import connect
 
 THRESHOLD = 0.3
 SHEET = "error_analysis_sheet.xlsx"
-# Codebook v2 (9. 11. 2026, after the review): categories are properties of the query or of the losing list, so
+# Codebook v2 (9. 11. 2026): categories are properties of the query or of the losing list, so
 # that each can occur for either approach; a priority order makes the choice of the primary cause unique.
-# Proposed by Claude; Filip finalises it BEFORE coding (sheet "kódovník").
+# Draft proposed with an AI assistant (thesis, appendix E); to be finalised by the author BEFORE coding
+# (sheet "kódovník").
 CODEBOOK = [
     ("K7", "Artefakt hodnocení",
      "Rozdíl vzniká hlavně neohodnocenými produkty nebo hranicí Exact/Partial, ne skutečnou kvalitou.",

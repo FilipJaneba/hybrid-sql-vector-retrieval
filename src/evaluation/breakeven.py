@@ -23,9 +23,9 @@ grid value at which significance.same_decision is false is the "first change". T
 labelling of the holes: the only reading is "if every hole counted as p of a hit, would the D-026 v2 rule give
 the same answer?".
 
-Comparison value r = share of Exact among the holes Filip judged in the fallback sample (judging_report.json),
+Comparison value r = share of Exact among the holes the author judged in the fallback sample (judging_report.json),
 also without the sampled query with the most Exact, and per approach pooled from corrected.csv.
-Reading per scenario and tested pair (rule of the design written before the run; to be recorded as D-038):
+Reading per scenario and tested pair (written before the computation, D-038):
     stable                 no decision change on the grid
     changes above r        first change at a grid p > r
     depends on the holes   first change at a grid p <= r
