@@ -112,7 +112,7 @@ Exploratory analyses after the freeze (outside the pre-registered plan) and test
 .venv/bin/python -m src.evaluation.rrf_sensitivity $RUN        # RRF for other k and fusion depths
 .venv/bin/python -m src.evaluation.hnsw_exploratory $RUN       # plain query with an HNSW index, 5 index builds (needs the database)
 .venv/bin/python -m src.evaluation.error_analysis sheet $RUN   # sheet for the designed error analysis (not carried out)
-.venv/bin/python -m src.evaluation.breakeven $RUN              # break-even share of relevant unjudged products
+.venv/bin/python -m src.evaluation.breakeven $RUN --force      # break-even share of relevant unjudged products (outputs are stored; --force overwrites them)
 .venv/bin/python -m src.evaluation.figures $RUN                # figures 4.1 and 4.2 → thesis/figures/
 .venv/bin/python thesis/schema_figure.py                       # figure 3.1 (schema diagram, SVG) → thesis/figures/
 .venv/bin/python -m tests.test_significance
