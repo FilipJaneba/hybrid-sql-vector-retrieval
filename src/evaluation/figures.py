@@ -9,7 +9,9 @@ HNSW index under four settings; bars = mean over the index builds (the range bet
 thousandths and is given in the note below the figure, not drawn: whiskers that short would not be visible).
 
 Colours: a colour-blind-safe palette (blue, orange, aqua, yellow); approaches are also told apart by marker shape
-and the legend, and the numbers are in the tables in the text.
+and the legend, and the numbers are in the tables in the text. In Figure 2 the colours mean query settings, not
+approaches (grey = exact pre-filter without an index, the reference; orange = pgvector default; blue = changed
+settings), so the figure has its own legend.
 
 Usage:  python -m src.evaluation.figures results/<run_id>
 Output: thesis/figures/obr-p10-podminky.png, thesis/figures/obr-hnsw.png (300 dpi)
@@ -25,6 +27,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
+from matplotlib.patches import Patch  # noqa: E402
 from matplotlib.ticker import FuncFormatter  # noqa: E402
 from scipy import stats  # noqa: E402
 
@@ -36,6 +39,7 @@ APPROACHES = [("keyword", "základní přístup", "#2a78d6", "o"), ("prefilter",
 CONDITIONS = [("semantic", "sémantické"), ("mixed_mild", "smíšené,\nmírná podmínka"),
               ("mixed_selective", "smíšené,\npřísná podmínka"), ("structured", "strukturované")]
 INK, MUTED, GRID = "#0b0b0b", "#52514e", "#e4e3df"
+REF, DEFAULT, TUNED = "#9b9a96", "#eb6834", "#2a78d6"   # Figure 2: reference / pgvector default / changed settings
 WIDTH = 15.5 / 2.54                       # text block of the FIS template, inches
 
 
@@ -86,20 +90,23 @@ def figure_hnsw(hnsw: pd.DataFrame, metrics: pd.DataFrame) -> Path:
     h = hnsw[hnsw["condition"] == "mixed_selective"]
     exact = metrics[(metrics["relevance"] == "exact") & (metrics["condition"] == "mixed_selective")
                     & (metrics["approach"] == "prefilter")]
-    rows = [("přesná předběžná filtrace\n(bez indexu)", exact["p10"].mean(), (exact["returned"] < 10).mean())]
-    names = {"ef40_off": "index, výchozí nastavení\n(ef_search 40)", "ef40_relaxed": "index, iterativní\nrelaxed_order",
-             "ef40_strict": "index, iterativní\nstrict_order", "ef100_off": "index, ef_search 100"}
-    for v, name in names.items():
+    rows = [("přesná předběžná filtrace\n(bez indexu)", exact["p10"].mean(), (exact["returned"] < 10).mean(), REF)]
+    names = {"ef40_off": ("index, výchozí nastavení\n(ef_search 40)", DEFAULT),
+             "ef40_relaxed": ("index, iterativní\nrelaxed_order", TUNED),
+             "ef40_strict": ("index, iterativní\nstrict_order", TUNED),
+             "ef100_off": ("index, ef_search 100", TUNED)}
+    for v, (name, color) in names.items():
         g = h[h["variant"] == v]
-        rows.append((name, g["p10"].mean(), g["share_below_10"].mean()))
-    labels = [r[0] for r in rows][::-1]
+        rows.append((name, g["p10"].mean(), g["share_below_10"].mean(), color))
+    rows = rows[::-1]                                  # first row on top
+    labels = [r[0] for r in rows]
     y = np.arange(len(rows))
-    fig, (left, right) = plt.subplots(1, 2, figsize=(WIDTH, 3.0), sharey=True)
-    colors = ["#2a78d6" if i != 1 else "#eb6834" for i in range(len(rows))][::-1]   # the default stands out
+    fig, (left, right) = plt.subplots(1, 2, figsize=(WIDTH, 3.35), sharey=True)
+    colors = [r[3] for r in rows]
     for ax, col, fmt, title, lim in ((left, 1, lambda x: comma(x, None, 3), "P@10", 0.6),
                                      (right, 2, lambda x: comma(100 * x, None, 1) + "\u00a0%",
                                       "dotazy s méně než 10 výsledky", 1.0)):
-        vals = [r[col] for r in rows][::-1]
+        vals = [r[col] for r in rows]
         ax.barh(y, vals, height=0.55, color=colors, edgecolor="white", linewidth=1)
         for yi, v in zip(y, vals):
             ax.text(v + lim * 0.015, yi, fmt(v), va="center", fontsize=8, color=INK)
@@ -109,7 +116,12 @@ def figure_hnsw(hnsw: pd.DataFrame, metrics: pd.DataFrame) -> Path:
             (lambda x, p: comma(x, p, 1)) if col == 1 else (lambda x, p: comma(100 * x, p, 0) + " %")))
         ax.grid(axis="y", visible=False)
     left.set_yticks(y, labels)
-    fig.tight_layout()
+    handles = [Patch(color=REF, label="bez indexu (reference)"),
+               Patch(color=DEFAULT, label="index, výchozí nastavení pgvectoru"),
+               Patch(color=TUNED, label="index, upravené nastavení")]
+    fig.legend(handles=handles, ncol=3, loc="lower center", bbox_to_anchor=(0.5, 0.0), handlelength=1.2,
+               handletextpad=0.4, columnspacing=1.2, fontsize=8)
+    fig.tight_layout(rect=(0, 0.08, 1, 1))
     path = OUT / "obr-hnsw.png"
     fig.savefig(path)
     plt.close(fig)

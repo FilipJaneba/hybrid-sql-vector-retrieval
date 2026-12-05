@@ -11,7 +11,7 @@ Kód a podrobná dokumentace níže jsou v angličtině.
 | Část práce | Kde v repozitáři |
 |---|---|
 | kap. 2 Metodika: testovací dotazy, očekávání E1–E5 | `queries/test_queries.csv`, `queries/expectations.md` |
-| kap. 3 Návrh a implementace: čtyři přístupy jako SQL | `src/retrieval/approaches.py`, `sql/01_schema.sql` |
+| kap. 3 Návrh a implementace: čtyři přístupy jako SQL, obrázek 3.1 | `src/retrieval/approaches.py`, `sql/01_schema.sql`, `thesis/schema_figure.py` |
 | kap. 4 Výsledky: tabulky, testy, obrázky 4.1 a 4.2 | `results/test-20261108T144042Z/` (`tables_cs.md`, `summary.csv`, `significance.csv`), `src/evaluation/figures.py` |
 | příloha C: hodnocení relevance a výsledky běhů | `results/test-20261108T144042Z/` |
 | příloha D: postup reprodukce a zmrazení | oddíl *Reproduce* níže, `FREEZE.md` |
@@ -58,6 +58,7 @@ Appendix D of the thesis describes the reproduction; the numbers in chapter 4 co
 | `results/` | all runs; `test-20261108T144042Z` is the main run reported in the thesis |
 | `tests/` | tests of metrics, permutation test, unjudged bounds and SQL of the approaches |
 | `thesis/nbsp.py` | Czech typography helper used by `src/evaluation/tables_cs.py` |
+| `thesis/schema_figure.py` | diagram of the database schema (figure 3.1, SVG) |
 | `FREEZE.md` | the freeze of the test queries and analysis files before the first run |
 
 ## Reproduce
@@ -113,6 +114,7 @@ Exploratory analyses after the freeze (outside the pre-registered plan) and test
 .venv/bin/python -m src.evaluation.error_analysis sheet $RUN   # sheet for the designed error analysis (not carried out)
 .venv/bin/python -m src.evaluation.breakeven $RUN              # break-even share of relevant unjudged products
 .venv/bin/python -m src.evaluation.figures $RUN                # figures 4.1 and 4.2 → thesis/figures/
+.venv/bin/python thesis/schema_figure.py                       # figure 3.1 (schema diagram, SVG) → thesis/figures/
 .venv/bin/python -m tests.test_significance
 .venv/bin/python -m tests.test_unjudged
 .venv/bin/python -m tests.test_metrics
